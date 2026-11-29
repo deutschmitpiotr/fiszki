@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fiszki DE">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="theme-color" content="#f5f6f8">
 <title>Fiszki niemiecki</title>
 <style>
 :root{
-  --bg:#f6f4ef; --surface:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#e4e1d8;
+  --bg:#f5f6f8; --surface:#ffffff; --text:#1d1d1f; --muted:#6b6b70; --line:#e6e8ec;
   --accent:#2f5d50; --accent-soft:#e3ece8;
   --der:#2563c9; --die:#d6409f; --das:#2e8b57;
   --bad:#c8344a; --good:#2e8b57;
+  --hello-bg:#dce7fd; --hello-line:#c9d8f8;
   --shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.06);
 }
 @media (prefers-color-scheme: dark){
@@ -21,6 +22,7 @@
     --accent:#7cc4ad; --accent-soft:#24332e;
     --der:#6ea4ff; --die:#ff8cc8; --das:#5fcf8f;
     --bad:#ff7a8c; --good:#5fcf8f;
+    --hello-bg:#1f2a40; --hello-line:#2c3b58;
     --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);
   }
 }
@@ -35,7 +37,8 @@ header h1{font-size:17px;margin:0;font-weight:600;flex:1;white-space:nowrap;over
 .big-title{font-size:28px;font-weight:700;margin:8px 0 4px}
 .sub{color:var(--muted);margin:0 0 20px}
 .list{display:flex;flex-direction:column;gap:10px}
-.item{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.item{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+/* Design rule: banners (.hello) and list cards (.item) never cast a shadow on the cream background */
 .item:active{transform:scale(.99)}
 .badge{flex:none;width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700}
 .item .t{font-weight:600}
@@ -44,6 +47,16 @@ header h1{font-size:17px;margin:0;font-weight:600;flex:1;white-space:nowrap;over
 .bar i{display:block;height:100%;background:var(--good);border-radius:4px}
 .chev{margin-left:auto;color:var(--muted);font-size:22px}
 .item .grow{flex:1;min-width:0}
+
+/* TikTok: banner on home + invite on end screen */
+.hello{position:relative;display:flex;gap:12px;align-items:flex-start;background:var(--hello-bg);border:1px solid var(--hello-line);border-radius:14px;padding:14px;margin:8px 0 20px;text-align:left}
+.hello img{flex:none;width:48px;height:48px;border-radius:50%;object-fit:cover;background:var(--line)}
+.hello .t{font-weight:650}
+.hello p{margin:2px 0 10px;font-size:14px;color:var(--muted)}
+.tt{display:inline-block;background:var(--text);color:var(--bg);text-decoration:none;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;transition:opacity .12s,transform .08s}
+@media (hover:hover){.tt:hover{opacity:.85}}
+.tt:active{transform:scale(.96)}
+.done .hello{margin:28px 0 0}
 
 /* study */
 .topline{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px;margin-bottom:8px}
@@ -117,9 +130,18 @@ function route(){
 }
 window.addEventListener('hashchange', route);
 
+const TIKTOK = 'https://www.tiktok.com/@polishedmanners';
+const ttButton = label => `<a class="tt" href="${TIKTOK}" target="_blank" rel="noopener">${label}</a>`;
+
 function levels(){
   app.innerHTML = `
     <div class="big-title">Fiszki niemiecki</div>
+    <div class="hello">
+      <img src="piotr.jpg" alt="Piotr" width="48" height="48">
+      <div><div class="t">Cześć, jestem Piotr! 👋</div>
+        <p>Udostępniam te fiszki za darmo, bo lubię dzielić się wiedzą. Więcej ciekawostek o niemieckim znajdziesz na moim TikToku.</p>
+        ${ttButton('Obczaj TikToka')}</div>
+    </div>
     <p class="sub">Wybierz poziom</p>
     <div class="list">${DATA.levels.map(l => `
       <button class="item" data-go="#/${l.id}">
@@ -283,6 +305,12 @@ function study(level, lesson){
           ${missing.length ? `<button class="btn" id="again">Powtórz nieznane (${missing.length})</button>` : ''}
           <button class="btn ${missing.length ? 'ghost' : ''}" id="all">Wszystkie od nowa</button>
           <button class="btn ghost" data-go="#/${level.id}">Wróć do lekcji</button>
+        </div>
+        <div class="hello">
+          <img src="piotr.jpg" alt="Piotr" width="48" height="48">
+          <div><div class="t">Chcesz więcej niemieckiego?</div>
+            <p>Ciekawostki i wskazówki do nauki niemieckiego wrzucam na TikToka.</p>
+            ${ttButton('Obczaj TikToka')}</div>
         </div>
       </div>`);
     const again = document.getElementById('again');
