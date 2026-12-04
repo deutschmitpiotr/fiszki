@@ -41,6 +41,7 @@ header h1{font-size:17px;margin:0;font-weight:600;flex:1;white-space:nowrap;over
 /* Design rule: banners (.hello) and list cards (.item) never cast a shadow on the cream background */
 .item:active{transform:scale(.99)}
 .badge{flex:none;width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700}
+.badge.thumb{display:block;object-fit:contain;padding:0;background:none;border-radius:0}
 .item .t{font-weight:600}
 .item .m{color:var(--muted);font-size:14px}
 .bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:6px}
@@ -165,7 +166,7 @@ function lessons(level, isRoot){
       const pct = Math.round(known / ls.cards.length * 100);
       return `
       <button class="item" data-go="#/${level.id}/${ls.id}">
-        <div class="badge">${esc(ls.id)}</div>
+        ${ls.img ? `<img class="badge thumb" src="${esc(ls.img)}" alt="" width="48" height="48" loading="lazy">` : `<div class="badge">${esc(ls.id)}</div>`}
         <div class="grow"><div class="t">Lekcja ${esc(ls.id)}: ${esc(ls.title)}</div>
           <div class="m">${ls.cards.length} ${pluralWord(ls.cards.length)} · umiesz ${known}</div>
           <div class="bar"><i style="width:${pct}%"></i></div></div>
