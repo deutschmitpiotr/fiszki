@@ -379,7 +379,8 @@ window.FISZKI = {
        "art": "das",
        "plural": "Wörter"
       }
-     ]
+     ],
+     "img": "img/a1-1/1.png"
     },
     {
      "id": "2",
@@ -725,7 +726,8 @@ window.FISZKI = {
        "de": "zu",
        "ex": "Das ist jetzt leider zu spät."
       }
-     ]
+     ],
+     "img": "img/a1-1/2.png"
     },
     {
      "id": "3",
@@ -1189,7 +1191,8 @@ window.FISZKI = {
        "de": "zusammen",
        "ex": "Wir gehen zusammen ins Kino."
       }
-     ]
+     ],
+     "img": "img/a1-1/3.png"
     },
     {
      "id": "4",
@@ -1867,7 +1870,8 @@ window.FISZKI = {
        "art": "die",
        "plural": "Zwiebeln"
       }
-     ]
+     ],
+     "img": "img/a1-1/4.png"
     },
     {
      "id": "5",
@@ -2218,7 +2222,8 @@ window.FISZKI = {
        "de": "zu Hause",
        "ex": "Ich bin zu Hause."
       }
-     ]
+     ],
+     "img": "img/a1-1/5.png"
     },
     {
      "id": "6",
@@ -2939,7 +2944,8 @@ window.FISZKI = {
        "pl": "pieszo",
        "de": "zu Fuß"
       }
-     ]
+     ],
+     "img": "img/a1-1/6.png"
     }
    ]
   },
@@ -3532,7 +3538,8 @@ window.FISZKI = {
        "pl": "między",
        "de": "zwischen"
       }
-     ]
+     ],
+     "img": "img/a1-2/7.png"
     },
     {
      "id": "8",
@@ -4067,7 +4074,8 @@ window.FISZKI = {
        "pl": "najpierw",
        "de": "zuerst"
       }
-     ]
+     ],
+     "img": "img/a1-2/8.png"
     },
     {
      "id": "9",
@@ -4629,7 +4637,8 @@ window.FISZKI = {
        "pl": "obecnie; w tej chwili",
        "de": "zurzeit"
       }
-     ]
+     ],
+     "img": "img/a1-2/9.png"
     },
     {
      "id": "10",
@@ -4872,7 +4881,8 @@ window.FISZKI = {
        "de": "Wetter",
        "art": "das"
       }
-     ]
+     ],
+     "img": "img/a1-2/10.png"
     },
     {
      "id": "11",
@@ -5224,7 +5234,8 @@ window.FISZKI = {
        "pl": "z powrotem",
        "de": "zurück"
       }
-     ]
+     ],
+     "img": "img/a1-2/11.png"
     },
     {
      "id": "12",
@@ -5752,7 +5763,8 @@ window.FISZKI = {
        "pl": "dlaczego",
        "de": "wieso"
       }
-     ]
+     ],
+     "img": "img/a1-2/12.png"
     }
    ]
   },
@@ -6172,7 +6184,8 @@ window.FISZKI = {
        "pl": "przyglądać się; oglądać",
        "de": "zuschauen"
       }
-     ]
+     ],
+     "img": "img/a2-1/1.png"
     },
     {
      "id": "2",
@@ -6561,7 +6574,8 @@ window.FISZKI = {
        "art": "der",
        "plural": "Zoos"
       }
-     ]
+     ],
+     "img": "img/a2-1/2.png"
     },
     {
      "id": "3",
@@ -7130,7 +7144,8 @@ window.FISZKI = {
        "pl": "plus; z doliczeniem",
        "de": "zuzüglich"
       }
-     ]
+     ],
+     "img": "img/a2-1/3.png"
     },
     {
      "id": "4",
@@ -7581,7 +7596,8 @@ window.FISZKI = {
        "pl": "właściwy; odpowiedzialny (za coś)",
        "de": "zuständig"
       }
-     ]
+     ],
+     "img": "img/a2-1/4.png"
     },
     {
      "id": "5",
@@ -7999,7 +8015,8 @@ window.FISZKI = {
        "pl": "zadowolony",
        "de": "zufrieden"
       }
-     ]
+     ],
+     "img": "img/a2-1/5.png"
     },
     {
      "id": "6",
@@ -8350,7 +8367,8 @@ window.FISZKI = {
        "pl": "niezawodny; solidny; godny zaufania",
        "de": "zuverlässig"
       }
-     ]
+     ],
+     "img": "img/a2-1/6.png"
     }
    ]
   }
