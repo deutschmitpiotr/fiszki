@@ -8371,6 +8371,9931 @@ window.FISZKI = {
      "img": "img/a2-1/6.png"
     }
    ]
+  },
+  {
+   "id": "a2-2",
+   "name": "A2.2",
+   "subtitle": "Auf jeden Fall! A2.2",
+   "lessons": [
+    {
+     "id": "7",
+     "title": "Nowe mieszkanie, nowe szczęście",
+     "cards": [
+      {
+       "pl": "męczący; wyczerpujący",
+       "de": "anstrengend"
+      },
+      {
+       "pl": "po prawej / lewej stronie",
+       "de": "auf der rechten / linken Seite"
+      },
+      {
+       "pl": "rozpakowywać",
+       "de": "auspacken"
+      },
+      {
+       "pl": "wyprowadzać się",
+       "de": "ausziehen"
+      },
+      {
+       "pl": "wygodny",
+       "de": "bequem"
+      },
+      {
+       "pl": "temat (w nagłówku e-maila lub pisma)",
+       "de": "Betreff",
+       "art": "der",
+       "plural": "Betreffe"
+      },
+      {
+       "pl": "biblioteka",
+       "de": "Bibliothek",
+       "art": "die",
+       "plural": "Bibliotheken"
+      },
+      {
+       "pl": "segregować śmieci",
+       "de": "den Müll trennen"
+      },
+      {
+       "pl": "bezpośrednio; tuż (np. tuż przy parku)",
+       "de": "direkt"
+      },
+      {
+       "pl": "dokument",
+       "de": "Dokument",
+       "art": "das",
+       "plural": "Dokumente"
+      },
+      {
+       "pl": "przeciętnie; średnio",
+       "de": "durchschnittlich"
+      },
+      {
+       "pl": "róg; kąt",
+       "de": "Ecke",
+       "art": "die",
+       "plural": "Ecken"
+      },
+      {
+       "pl": "pakować",
+       "de": "einpacken"
+      },
+      {
+       "pl": "wprowadzać się",
+       "de": "einziehen"
+      },
+      {
+       "pl": "wprowadzenie się (do mieszkania)",
+       "de": "Einzug",
+       "art": "der",
+       "plural": "Einzüge"
+      },
+      {
+       "pl": "formalny; oficjalny",
+       "de": "formell"
+      },
+      {
+       "pl": "całkiem; cały",
+       "de": "ganz"
+      },
+      {
+       "pl": "garaż",
+       "de": "Garage",
+       "art": "die",
+       "plural": "Garagen"
+      },
+      {
+       "pl": "urządzenie; sprzęt",
+       "de": "Gerät",
+       "art": "das",
+       "plural": "Geräte"
+      },
+      {
+       "pl": "wieszać; wisieć",
+       "de": "hängen"
+      },
+      {
+       "pl": "zwierzę domowe",
+       "de": "Haustier (auch: Tier)",
+       "art": "das",
+       "plural": "Haustiere"
+      },
+      {
+       "pl": "Mieszkam w mieszkaniu jednopokojowym / trzypokojowym.",
+       "de": "Ich lebe in einer Ein-Zimmer-/Drei-Zimmer-Wohnung."
+      },
+      {
+       "pl": "informować",
+       "de": "informieren"
+      },
+      {
+       "pl": "ogłoszenie (np. w internecie, w gazecie)",
+       "de": "Inserat",
+       "art": "das",
+       "plural": "Inserate"
+      },
+      {
+       "pl": "wózek dziecięcy",
+       "de": "Kinderwagen",
+       "art": "der",
+       "plural": "Kinderwagen"
+      },
+      {
+       "pl": "hałas",
+       "de": "Lärm",
+       "art": "der"
+      },
+      {
+       "pl": "kłaść",
+       "de": "legen"
+      },
+      {
+       "pl": "Moim zdaniem …",
+       "de": "Meiner Meinung nach …"
+      },
+      {
+       "pl": "umowa najmu",
+       "de": "Mietvertrag",
+       "art": "der",
+       "plural": "Mietverträge"
+      },
+      {
+       "pl": "współlokator",
+       "de": "Mitbewohner",
+       "art": "der",
+       "plural": "Mitbewohner"
+      },
+      {
+       "pl": "współlokatorka",
+       "de": "Mitbewohnerin",
+       "art": "die",
+       "plural": "Mitbewohnerinnen"
+      },
+      {
+       "pl": "umeblowany",
+       "de": "möbliert"
+      },
+      {
+       "pl": "wiadomość",
+       "de": "Nachricht",
+       "art": "die",
+       "plural": "Nachrichten"
+      },
+      {
+       "pl": "cisza nocna",
+       "de": "Nachtruhe",
+       "art": "die"
+      },
+      {
+       "pl": "denerwujący; irytujący",
+       "de": "nervig"
+      },
+      {
+       "pl": "pomieszczenie; przestrzeń",
+       "de": "Raum",
+       "art": "der",
+       "plural": "Räume"
+      },
+      {
+       "pl": "wyremontowany",
+       "de": "renoviert"
+      },
+      {
+       "pl": "dzień wolny (np. gdy lokal jest zamknięty)",
+       "de": "Ruhetag",
+       "art": "der",
+       "plural": "Ruhetage"
+      },
+      {
+       "pl": "czysty",
+       "de": "sauber"
+      },
+      {
+       "pl": "klucz",
+       "de": "Schlüssel",
+       "art": "der",
+       "plural": "Schlüssel"
+      },
+      {
+       "pl": "semestr",
+       "de": "Semester",
+       "art": "das",
+       "plural": "Semester"
+      },
+      {
+       "pl": "seminarium (zajęcia na uczelni)",
+       "de": "Seminar",
+       "art": "das",
+       "plural": "Seminare"
+      },
+      {
+       "pl": "sadzać; stawiać (kogoś gdzieś)",
+       "de": "setzen",
+       "ex": "Ich setze die Katze vor die Tür."
+      },
+      {
+       "pl": "natychmiast; od razu",
+       "de": "sofort"
+      },
+      {
+       "pl": "specjalny; szczególny",
+       "de": "speziell"
+      },
+      {
+       "pl": "park miejski",
+       "de": "Stadtpark",
+       "art": "der",
+       "plural": "Stadtparks"
+      },
+      {
+       "pl": "piętro",
+       "de": "Stockwerk",
+       "art": "das",
+       "plural": "Stockwerke"
+      },
+      {
+       "pl": "akademik; dom studencki",
+       "de": "Studierendenwohnheim",
+       "art": "das",
+       "plural": "Studierendenwohnheime"
+      },
+      {
+       "pl": "techniczny",
+       "de": "technisch"
+      },
+      {
+       "pl": "częściowo",
+       "de": "teilweise"
+      },
+      {
+       "pl": "temat (rozmowy, tekstu)",
+       "de": "Thema",
+       "art": "das",
+       "plural": "Themen"
+      },
+      {
+       "pl": "klatka schodowa",
+       "de": "Treppenhaus",
+       "art": "das",
+       "plural": "Treppenhäuser"
+      },
+      {
+       "pl": "podpis",
+       "de": "Unterschrift",
+       "art": "die",
+       "plural": "Unterschriften"
+      },
+      {
+       "pl": "umawiać (np. termin); uzgadniać",
+       "de": "vereinbaren"
+      },
+      {
+       "pl": "wynajmować (komuś)",
+       "de": "vermieten"
+      },
+      {
+       "pl": "wykład",
+       "de": "Vorlesung",
+       "art": "die",
+       "plural": "Vorlesungen"
+      },
+      {
+       "pl": "ściana",
+       "de": "Wand",
+       "art": "die",
+       "plural": "Wände"
+      },
+      {
+       "pl": "pranie; bielizna (do prania)",
+       "de": "Wäsche",
+       "art": "die"
+      },
+      {
+       "pl": "umiarkowana głośność (niesłyszalna u sąsiadów)",
+       "de": "Zimmerlautstärke",
+       "art": "die"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "title": "Dzieciństwo – cyfrowe?",
+     "cards": [
+      {
+       "pl": "zmieniać (się)",
+       "de": "(sich) ändern"
+      },
+      {
+       "pl": "inny; inaczej",
+       "de": "anders"
+      },
+      {
+       "pl": "wyłączać",
+       "de": "ausschalten"
+      },
+      {
+       "pl": "wymowa",
+       "de": "Aussprache",
+       "art": "die"
+      },
+      {
+       "pl": "wymawiać",
+       "de": "aussprechen"
+      },
+      {
+       "pl": "budować",
+       "de": "bauen"
+      },
+      {
+       "pl": "ekran",
+       "de": "Bildschirm",
+       "art": "der",
+       "plural": "Bildschirme"
+      },
+      {
+       "pl": "list",
+       "de": "Brief",
+       "art": "der",
+       "plural": "Briefe"
+      },
+      {
+       "pl": "czatować",
+       "de": "chatten"
+      },
+      {
+       "pl": "być za (czymś)",
+       "de": "dafür sein"
+      },
+      {
+       "pl": "być przeciw (czemuś)",
+       "de": "dagegen sein"
+      },
+      {
+       "pl": "randka",
+       "de": "Date",
+       "art": "das",
+       "plural": "Dates"
+      },
+      {
+       "pl": "plik",
+       "de": "Datei",
+       "art": "die",
+       "plural": "Dateien"
+      },
+      {
+       "pl": "dyskutować",
+       "de": "diskutieren"
+      },
+      {
+       "pl": "książka elektroniczna",
+       "de": "E-Book",
+       "art": "das",
+       "plural": "E-Books"
+      },
+      {
+       "pl": "mieć prawo do (czegoś)",
+       "de": "ein Recht haben auf",
+       "ex": "Kinder ab dem ersten Lebensjahr haben ein Recht auf einen Platz in einer Kinderbetreuung."
+      },
+      {
+       "pl": "zdać egzamin",
+       "de": "eine Prüfung bestehen"
+      },
+      {
+       "pl": "włączać",
+       "de": "einschalten"
+      },
+      {
+       "pl": "pojedynczy; pojedynczo",
+       "de": "einzeln"
+      },
+      {
+       "pl": "przedmiot (szkolny); przegródka",
+       "de": "Fach",
+       "art": "das",
+       "plural": "Fächer"
+      },
+      {
+       "pl": "telefon stacjonarny",
+       "de": "Festnetztelefon",
+       "art": "das",
+       "plural": "Festnetztelefone"
+      },
+      {
+       "pl": "pracowity",
+       "de": "fleißig"
+      },
+      {
+       "pl": "język obcy",
+       "de": "Fremdsprache",
+       "art": "die",
+       "plural": "Fremdsprachen"
+      },
+      {
+       "pl": "działać; funkcjonować",
+       "de": "funktionieren"
+      },
+      {
+       "pl": "wiersz",
+       "de": "Gedicht",
+       "art": "das",
+       "plural": "Gedichte"
+      },
+      {
+       "pl": "szkoła podstawowa",
+       "de": "Grundschule",
+       "art": "die",
+       "plural": "Grundschulen"
+      },
+      {
+       "pl": "liceum (szkoła kończąca się maturą)",
+       "de": "Gymnasium",
+       "art": "das",
+       "plural": "Gymnasien"
+      },
+      {
+       "pl": "pobierać; ściągać (z internetu)",
+       "de": "herunterladen"
+      },
+      {
+       "pl": "mam nadzieję, że…; oby",
+       "de": "hoffentlich"
+      },
+      {
+       "pl": "inteligentny",
+       "de": "intelligent"
+      },
+      {
+       "pl": "wywiad",
+       "de": "Interview",
+       "art": "das",
+       "plural": "Interviews"
+      },
+      {
+       "pl": "kabel",
+       "de": "Kabel",
+       "art": "das",
+       "plural": "Kabel"
+      },
+      {
+       "pl": "opieka nad dziećmi",
+       "de": "Kinderbetreuung",
+       "art": "die",
+       "plural": "Kinderbetreuungen"
+      },
+      {
+       "pl": "dzieciństwo",
+       "de": "Kindheit",
+       "art": "die"
+      },
+      {
+       "pl": "przedszkole; żłobek (placówka opieki nad dziećmi)",
+       "de": "Kita (Kindertagesstätte)",
+       "art": "die",
+       "plural": "Kitas"
+      },
+      {
+       "pl": "dzwonić (np. o dzwonku, budziku)",
+       "de": "klingeln"
+      },
+      {
+       "pl": "telefon komórkowy",
+       "de": "Mobiltelefon",
+       "art": "das",
+       "plural": "Mobiltelefone"
+      },
+      {
+       "pl": "hasło (np. do konta)",
+       "de": "Passwort",
+       "art": "das",
+       "plural": "Passwörter"
+      },
+      {
+       "pl": "komputer osobisty",
+       "de": "PC",
+       "art": "der",
+       "plural": "PCs"
+      },
+      {
+       "pl": "fizyka",
+       "de": "Physik",
+       "art": "die"
+      },
+      {
+       "pl": "dać radę; zdołać (coś zrobić)",
+       "de": "schaffen"
+      },
+      {
+       "pl": "patrzeć; oglądać",
+       "de": "schauen"
+      },
+      {
+       "pl": "krzyczeć (na kogoś); besztać",
+       "de": "schimpfen"
+      },
+      {
+       "pl": "sam; samemu (np. sam to zrobiłem)",
+       "de": "selbst"
+      },
+      {
+       "pl": "rzadko",
+       "de": "selten"
+      },
+      {
+       "pl": "pamiętać; przypominać sobie",
+       "de": "sich erinnern"
+      },
+      {
+       "pl": "smartfon",
+       "de": "Smartphone",
+       "art": "das",
+       "plural": "Smartphones"
+      },
+      {
+       "pl": "zapisywać (np. plik)",
+       "de": "speichern"
+      },
+      {
+       "pl": "uruchamiać; startować",
+       "de": "starten"
+      },
+      {
+       "pl": "kłócić się",
+       "de": "(sich) streiten"
+      },
+      {
+       "pl": "surowy; wymagający",
+       "de": "streng"
+      },
+      {
+       "pl": "student; studentka",
+       "de": "Studierende (auch: die Studierende)",
+       "art": "der",
+       "plural": "Studierenden"
+      },
+      {
+       "pl": "telefonować; rozmawiać przez telefon",
+       "de": "telefonieren"
+      },
+      {
+       "pl": "zabraniać",
+       "de": "verbieten"
+      },
+      {
+       "pl": "używać; stosować",
+       "de": "verwenden"
+      },
+      {
+       "pl": "rezygnować (z czegoś)",
+       "de": "verzichten"
+      },
+      {
+       "pl": "wideokonferencja",
+       "de": "Videokonferenz",
+       "art": "die",
+       "plural": "Videokonferenzen"
+      },
+      {
+       "pl": "uczyć się słówek",
+       "de": "Vokabeln lernen"
+      },
+      {
+       "pl": "czytać na głos",
+       "de": "vorlesen"
+      },
+      {
+       "pl": "strona internetowa",
+       "de": "Webseite",
+       "art": "die",
+       "plural": "Webseiten"
+      },
+      {
+       "pl": "słownik (też internetowy)",
+       "de": "Wörterbuch (auch: Online-Wörterbuch)",
+       "art": "das",
+       "plural": "Wörterbücher"
+      },
+      {
+       "pl": "liczba",
+       "de": "Zahl",
+       "art": "die",
+       "plural": "Zahlen"
+      },
+      {
+       "pl": "świadectwo (szkolne)",
+       "de": "Zeugnis",
+       "art": "das",
+       "plural": "Zeugnisse"
+      },
+      {
+       "pl": "słuchać (uważnie, kogoś)",
+       "de": "zuhören"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "title": "Kochane pieniądze",
+     "cards": [
+      {
+       "pl": "abonament; prenumerata",
+       "de": "Abo (Abonnement)",
+       "art": "das",
+       "plural": "Abos"
+      },
+      {
+       "pl": "dostawca; usługodawca (np. ubezpieczyciel)",
+       "de": "Anbieter",
+       "art": "der",
+       "plural": "Anbieter"
+      },
+      {
+       "pl": "pracodawca",
+       "de": "Arbeitgeber",
+       "art": "der",
+       "plural": "Arbeitgeber"
+      },
+      {
+       "pl": "ubezpieczenie od bezrobocia",
+       "de": "Arbeitslosenversicherung",
+       "art": "die",
+       "plural": "Arbeitslosenversicherungen"
+      },
+      {
+       "pl": "zezwolenie na pobyt",
+       "de": "Aufenthaltserlaubnis",
+       "art": "die",
+       "plural": "Aufenthaltserlaubnisse"
+      },
+      {
+       "pl": "wydatek",
+       "de": "Ausgabe",
+       "art": "die",
+       "plural": "Ausgaben"
+      },
+      {
+       "pl": "karta bankowa",
+       "de": "Bankkarte (auch: Karte)",
+       "art": "die",
+       "plural": "Bankkarten"
+      },
+      {
+       "pl": "bankowiec (kobieta)",
+       "de": "Bankkauffrau",
+       "art": "die",
+       "plural": "Bankkauffrauen"
+      },
+      {
+       "pl": "bankowiec (wykwalifikowany pracownik banku)",
+       "de": "Bankkaufmann",
+       "art": "der",
+       "plural": "Bankkaufleute"
+      },
+      {
+       "pl": "gotówka",
+       "de": "Bargeld",
+       "art": "das"
+      },
+      {
+       "pl": "potrzebować",
+       "de": "benötigen"
+      },
+      {
+       "pl": "termin konsultacji (np. w banku)",
+       "de": "Beratungstermin",
+       "art": "der",
+       "plural": "Beratungstermine"
+      },
+      {
+       "pl": "kwota",
+       "de": "Betrag",
+       "art": "der",
+       "plural": "Beträge"
+      },
+      {
+       "pl": "obywatel",
+       "de": "Bürger",
+       "art": "der",
+       "plural": "Bürger"
+      },
+      {
+       "pl": "obywatelka",
+       "de": "Bürgerin",
+       "art": "die",
+       "plural": "Bürgerinnen"
+      },
+      {
+       "pl": "pokrywać koszty",
+       "de": "die Kosten übernehmen"
+      },
+      {
+       "pl": "dane osobowe",
+       "de": "die persönlichen Daten"
+      },
+      {
+       "pl": "otworzyć konto",
+       "de": "ein Konto eröffnen"
+      },
+      {
+       "pl": "wziąć kredyt",
+       "de": "einen Kredit aufnehmen"
+      },
+      {
+       "pl": "wyrządzić szkodę",
+       "de": "einen Schaden verursachen"
+      },
+      {
+       "pl": "oddział (np. banku); filia",
+       "de": "Filiale",
+       "art": "die",
+       "plural": "Filialen"
+      },
+      {
+       "pl": "wypłacać pieniądze (z konta, z bankomatu)",
+       "de": "Geld abheben"
+      },
+      {
+       "pl": "wydawać pieniądze",
+       "de": "Geld ausgeben"
+      },
+      {
+       "pl": "wpłacać pieniądze (na konto)",
+       "de": "Geld einzahlen"
+      },
+      {
+       "pl": "oszczędzać pieniądze",
+       "de": "Geld sparen"
+      },
+      {
+       "pl": "bankomat",
+       "de": "Geldautomat",
+       "art": "der",
+       "plural": "Geldautomaten"
+      },
+      {
+       "pl": "banknot",
+       "de": "Geldschein (auch: Schein)",
+       "art": "der",
+       "plural": "Geldscheine"
+      },
+      {
+       "pl": "obecnie; w dzisiejszych czasach",
+       "de": "heutzutage"
+      },
+      {
+       "pl": "zepsuć; zniszczyć",
+       "de": "kaputtmachen"
+      },
+      {
+       "pl": "kontrola",
+       "de": "Kontrolle",
+       "art": "die",
+       "plural": "Kontrollen"
+      },
+      {
+       "pl": "kontrolować; sprawdzać",
+       "de": "kontrollieren"
+      },
+      {
+       "pl": "kasa chorych (ubezpieczyciel zdrowotny)",
+       "de": "Krankenkasse",
+       "art": "die",
+       "plural": "Krankenkassen"
+      },
+      {
+       "pl": "być ubezpieczonym (zdrowotnie)",
+       "de": "krankenversichert sein (auch: versichert sein)"
+      },
+      {
+       "pl": "ubezpieczenie zdrowotne (ustawowe / prywatne)",
+       "de": "Krankenversicherung (gesetzliche / private)",
+       "art": "die",
+       "plural": "Krankenversicherungen"
+      },
+      {
+       "pl": "pożyczać (komuś lub od kogoś)",
+       "de": "leihen"
+      },
+      {
+       "pl": "członek (np. kasy chorych, klubu)",
+       "de": "Mitglied",
+       "art": "das",
+       "plural": "Mitglieder"
+      },
+      {
+       "pl": "moneta",
+       "de": "Münze",
+       "art": "die",
+       "plural": "Münzen"
+      },
+      {
+       "pl": "wada; minus",
+       "de": "Nachteil",
+       "art": "der",
+       "plural": "Nachteile"
+      },
+      {
+       "pl": "bankowość internetowa",
+       "de": "Onlinebanking",
+       "art": "das"
+      },
+      {
+       "pl": "ubezpieczenie pielęgnacyjne (na wypadek potrzeby opieki)",
+       "de": "Pflegeversicherung",
+       "art": "die",
+       "plural": "Pflegeversicherungen"
+      },
+      {
+       "pl": "regularny; regularnie",
+       "de": "regelmäßig"
+      },
+      {
+       "pl": "emerytura",
+       "de": "Rente",
+       "art": "die",
+       "plural": "Renten"
+      },
+      {
+       "pl": "ubezpieczenie emerytalne",
+       "de": "Rentenversicherung",
+       "art": "die",
+       "plural": "Rentenversicherungen"
+      },
+      {
+       "pl": "bezpieczeństwo",
+       "de": "Sicherheit",
+       "art": "die"
+      },
+      {
+       "pl": "ubezpieczenie społeczne",
+       "de": "Sozialversicherung",
+       "art": "die",
+       "plural": "Sozialversicherungen"
+      },
+      {
+       "pl": "książeczka oszczędnościowa",
+       "de": "Sparbuch",
+       "art": "das",
+       "plural": "Sparbücher"
+      },
+      {
+       "pl": "codziennie / co miesiąc / co roku",
+       "de": "täglich / monatlich / jährlich"
+      },
+      {
+       "pl": "wymieniać się (czymś z kimś); zamieniać",
+       "de": "tauschen"
+      },
+      {
+       "pl": "przelewać (pieniądze)",
+       "de": "überweisen"
+      },
+      {
+       "pl": "przelew",
+       "de": "Überweisung",
+       "art": "die",
+       "plural": "Überweisungen"
+      },
+      {
+       "pl": "ubezpieczenie od następstw wypadków",
+       "de": "Unfallversicherung",
+       "art": "die",
+       "plural": "Unfallversicherungen"
+      },
+      {
+       "pl": "różnica",
+       "de": "Unterschied",
+       "art": "der",
+       "plural": "Unterschiede"
+      },
+      {
+       "pl": "badanie (np. lekarskie)",
+       "de": "Untersuchung",
+       "art": "die",
+       "plural": "Untersuchungen"
+      },
+      {
+       "pl": "porównywać",
+       "de": "vergleichen"
+      },
+      {
+       "pl": "tracić; gubić",
+       "de": "verlieren",
+       "ex": "Man muss dann nicht so große Angst haben, wenn man seine Arbeit verliert."
+      },
+      {
+       "pl": "przez przypadek; niechcący",
+       "de": "versehentlich"
+      },
+      {
+       "pl": "ubezpieczenie",
+       "de": "Versicherung",
+       "art": "die",
+       "plural": "Versicherungen"
+      },
+      {
+       "pl": "chować; ukrywać",
+       "de": "verstecken"
+      },
+      {
+       "pl": "zabezpieczenie (na przyszłość); profilaktyka",
+       "de": "Vorsorge",
+       "art": "die"
+      },
+      {
+       "pl": "zaleta; korzyść",
+       "de": "Vorteil",
+       "art": "der",
+       "plural": "Vorteile"
+      },
+      {
+       "pl": "wybierać; głosować",
+       "de": "wählen",
+       "ex": "Man darf den Anbieter frei wählen."
+      },
+      {
+       "pl": "wymieniać (pieniądze); rozmieniać",
+       "de": "wechseln"
+      },
+      {
+       "pl": "płacić",
+       "de": "zahlen"
+      },
+      {
+       "pl": "przyszłość",
+       "de": "Zukunft",
+       "art": "die"
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "title": "Z punktu A do punktu B",
+     "cards": [
+      {
+       "pl": "skręcać",
+       "de": "abbiegen"
+      },
+      {
+       "pl": "spaliny",
+       "de": "Abgase (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "zamiar",
+       "de": "Absicht",
+       "art": "die",
+       "plural": "Absichten"
+      },
+      {
+       "pl": "Uwaga!",
+       "de": "Achtung!"
+      },
+      {
+       "pl": "alternatywny; alternatywnie",
+       "de": "alternativ"
+      },
+      {
+       "pl": "przesiadka (pociąg, na który się przesiadamy)",
+       "de": "Anschluss (auch: Anschlusszug)",
+       "art": "der",
+       "plural": "Anschlüsse"
+      },
+      {
+       "pl": "irytujący; przykry (o sytuacji)",
+       "de": "ärgerlich"
+      },
+      {
+       "pl": "poza (czymś); za (np. za miastem)",
+       "de": "außerhalb"
+      },
+      {
+       "pl": "informacja (np. na dworcu)",
+       "de": "Auskunft",
+       "art": "die",
+       "plural": "Auskünfte"
+      },
+      {
+       "pl": "autostrada",
+       "de": "Autobahn",
+       "art": "die",
+       "plural": "Autobahnen"
+      },
+      {
+       "pl": "kolej; pociąg",
+       "de": "Bahn",
+       "art": "die",
+       "plural": "Bahnen"
+      },
+      {
+       "pl": "budowa; roboty drogowe",
+       "de": "Baustelle",
+       "art": "die",
+       "plural": "Baustellen"
+      },
+      {
+       "pl": "benzyna",
+       "de": "Benzin",
+       "art": "das"
+      },
+      {
+       "pl": "zajęty",
+       "de": "besetzt",
+       "ex": "Alle Sitzplätze waren schon besetzt."
+      },
+      {
+       "pl": "rozmowa kwalifikacyjna",
+       "de": "Bewerbungsgespräch",
+       "art": "das",
+       "plural": "Bewerbungsgespräche"
+      },
+      {
+       "pl": "Zgadza się! To prawda!",
+       "de": "Das stimmt!"
+      },
+      {
+       "pl": "spóźnić się na autobus / samolot / pociąg",
+       "de": "den Bus / Flug / Zug verpassen"
+      },
+      {
+       "pl": "zdążyć na samolot / dotrzeć do celu / zdążyć na pociąg",
+       "de": "den Flug / das Ziel / den Zug erreichen"
+      },
+      {
+       "pl": "komunikat (np. na dworcu)",
+       "de": "Durchsage",
+       "art": "die",
+       "plural": "Durchsagen"
+      },
+      {
+       "pl": "rower elektryczny",
+       "de": "E-Bike",
+       "art": "das",
+       "plural": "E-Bikes"
+      },
+      {
+       "pl": "kończyć się",
+       "de": "enden",
+       "ex": "Die Fahrt beginnt und endet auf dem Wasser."
+      },
+      {
+       "pl": "oddalony (o)",
+       "de": "entfernt",
+       "ex": "Die Linie 9 hält fünf Minuten vom Museum entfernt."
+      },
+      {
+       "pl": "udany; odnoszący sukcesy",
+       "de": "erfolgreich"
+      },
+      {
+       "pl": "prom",
+       "de": "Fähre",
+       "art": "die",
+       "plural": "Fähren"
+      },
+      {
+       "pl": "bilet (na przejazd)",
+       "de": "Fahrkarte",
+       "art": "die",
+       "plural": "Fahrkarten"
+      },
+      {
+       "pl": "kask rowerowy",
+       "de": "Fahrradhelm (auch: Helm)",
+       "art": "der",
+       "plural": "Fahrradhelme"
+      },
+      {
+       "pl": "jazda; przejazd; podróż",
+       "de": "Fahrt",
+       "art": "die",
+       "plural": "Fahrten"
+      },
+      {
+       "pl": "lot",
+       "de": "Flug",
+       "art": "der",
+       "plural": "Flüge"
+      },
+      {
+       "pl": "Czy nie ma innej możliwości?",
+       "de": "Gibt es keine andere Möglichkeit?"
+      },
+      {
+       "pl": "powód",
+       "de": "Grund",
+       "art": "der",
+       "plural": "Gründe"
+      },
+      {
+       "pl": "być ważnym (np. o bilecie)",
+       "de": "gültig sein"
+      },
+      {
+       "pl": "zatrzymywać się (np. o autobusie); trzymać",
+       "de": "halten"
+      },
+      {
+       "pl": "klinika; szpital",
+       "de": "Klinik",
+       "art": "die",
+       "plural": "Kliniken"
+      },
+      {
+       "pl": "odjeżdżać; ruszać",
+       "de": "losfahren"
+      },
+      {
+       "pl": "silnik",
+       "de": "Motor",
+       "art": "der",
+       "plural": "Motoren"
+      },
+      {
+       "pl": "teraz; no więc",
+       "de": "nun"
+      },
+      {
+       "pl": "korzystać (z czegoś); używać",
+       "de": "nutzen"
+      },
+      {
+       "pl": "komunikacja publiczna (lokalna)",
+       "de": "ÖPNV (der öffentliche Personennahverkehr)",
+       "art": "der"
+      },
+      {
+       "pl": "parkować",
+       "de": "parken"
+      },
+      {
+       "pl": "obowiązek (np. zapinania pasów, noszenia kasku)",
+       "de": "Pflicht (auch: Gurtpflicht, Helmpflicht)",
+       "art": "die",
+       "plural": "Pflichten"
+      },
+      {
+       "pl": "zmniejszać; ograniczać",
+       "de": "reduzieren"
+      },
+      {
+       "pl": "opona",
+       "de": "Reifen",
+       "art": "der",
+       "plural": "Reifen"
+      },
+      {
+       "pl": "statek",
+       "de": "Schiff",
+       "art": "das",
+       "plural": "Schiffe"
+      },
+      {
+       "pl": "chronić",
+       "de": "schützen"
+      },
+      {
+       "pl": "pas bezpieczeństwa",
+       "de": "Sicherheitsgurt (auch: Gurt)",
+       "art": "der",
+       "plural": "Sicherheitsgurte"
+      },
+      {
+       "pl": "korek (uliczny)",
+       "de": "Stau",
+       "art": "der",
+       "plural": "Staus"
+      },
+      {
+       "pl": "taksówka",
+       "de": "Taxi",
+       "art": "das",
+       "plural": "Taxis"
+      },
+      {
+       "pl": "przewozić; transportować",
+       "de": "transportieren"
+      },
+      {
+       "pl": "przyjazny dla środowiska; ekologiczny",
+       "de": "umweltfreundlich"
+      },
+      {
+       "pl": "połączenie (np. kolejowe)",
+       "de": "Verbindung",
+       "art": "die",
+       "plural": "Verbindungen"
+      },
+      {
+       "pl": "ruch (uliczny)",
+       "de": "Verkehr",
+       "art": "der"
+      },
+      {
+       "pl": "znak drogowy",
+       "de": "Verkehrszeichen",
+       "art": "das",
+       "plural": "Verkehrszeichen"
+      },
+      {
+       "pl": "opóźnienie; spóźnienie",
+       "de": "Verspätung",
+       "art": "die",
+       "plural": "Verspätungen"
+      },
+      {
+       "pl": "samochód; wagon (pociągu)",
+       "de": "Wagen",
+       "art": "der",
+       "plural": "Wagen"
+      },
+      {
+       "pl": "prawdopodobnie",
+       "de": "wahrscheinlich"
+      },
+      {
+       "pl": "jechać dalej",
+       "de": "weiterfahren"
+      },
+      {
+       "pl": "warsztat (np. samochodowy)",
+       "de": "Werkstatt",
+       "art": "die",
+       "plural": "Werkstätten"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "title": "Połamania nóg!",
+     "cards": [
+      {
+       "pl": "alergia",
+       "de": "Allergie",
+       "art": "die",
+       "plural": "Allergien"
+      },
+      {
+       "pl": "cierpieć na (jakąś) chorobę",
+       "de": "an einer Krankheit leiden"
+      },
+      {
+       "pl": "dyżur lekarski (nocna i świąteczna pomoc lekarska)",
+       "de": "ärztliche Notdienst (auch: kinderärztliche Notdienst)",
+       "art": "der"
+      },
+      {
+       "pl": "gabinet lekarski; przychodnia",
+       "de": "Arztpraxis (auch: Praxis)",
+       "art": "die",
+       "plural": "Arztpraxen"
+      },
+      {
+       "pl": "oddychać",
+       "de": "atmen"
+      },
+      {
+       "pl": "wysypka",
+       "de": "Ausschlag",
+       "art": "der",
+       "plural": "Ausschläge",
+       "ex": "Mein Enkel Johannes hat plötzlich so schlimmen Ausschlag am Körper."
+      },
+      {
+       "pl": "leczenie; zabieg",
+       "de": "Behandlung",
+       "art": "die",
+       "plural": "Behandlungen"
+      },
+      {
+       "pl": "obciążać",
+       "de": "belasten"
+      },
+      {
+       "pl": "uspokajać (kogoś)",
+       "de": "beruhigen"
+      },
+      {
+       "pl": "dolegliwości",
+       "de": "Beschwerden (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "ruszać (się)",
+       "de": "(sich) bewegen"
+      },
+      {
+       "pl": "wezwać pogotowie / policję",
+       "de": "den Rettungsdienst / die Polizei rufen"
+      },
+      {
+       "pl": "przepisać lek",
+       "de": "ein Mittel / Medikament verschreiben"
+      },
+      {
+       "pl": "pierwsza pomoc",
+       "de": "Erste Hilfe",
+       "art": "die"
+      },
+      {
+       "pl": "straż pożarna",
+       "de": "Feuerwehr",
+       "art": "die",
+       "plural": "Feuerwehren"
+      },
+      {
+       "pl": "ginekolog",
+       "de": "Frauenarzt",
+       "art": "der",
+       "plural": "Frauenärzte"
+      },
+      {
+       "pl": "ginekolog (kobieta)",
+       "de": "Frauenärztin",
+       "art": "die",
+       "plural": "Frauenärztinnen"
+      },
+      {
+       "pl": "trucizna",
+       "de": "Gift",
+       "art": "das",
+       "plural": "Gifte"
+      },
+      {
+       "pl": "trawa",
+       "de": "Gras",
+       "art": "das",
+       "plural": "Gräser"
+      },
+      {
+       "pl": "lekarz rodzinny",
+       "de": "Hausarzt",
+       "art": "der",
+       "plural": "Hausärzte"
+      },
+      {
+       "pl": "lekarka rodzinna",
+       "de": "Hausärztin",
+       "art": "die",
+       "plural": "Hausärztinnen"
+      },
+      {
+       "pl": "serce",
+       "de": "Herz",
+       "art": "das",
+       "plural": "Herzen"
+      },
+      {
+       "pl": "biodro",
+       "de": "Hüfte",
+       "art": "die",
+       "plural": "Hüften"
+      },
+      {
+       "pl": "układ odpornościowy",
+       "de": "Immunsystem",
+       "art": "das",
+       "plural": "Immunsysteme"
+      },
+      {
+       "pl": "informacja",
+       "de": "Information",
+       "art": "die",
+       "plural": "Informationen"
+      },
+      {
+       "pl": "swędzieć",
+       "de": "jucken"
+      },
+      {
+       "pl": "pediatra",
+       "de": "Kinderarzt",
+       "art": "der",
+       "plural": "Kinderärzte"
+      },
+      {
+       "pl": "pediatra (kobieta)",
+       "de": "Kinderärztin",
+       "art": "die",
+       "plural": "Kinderärztinnen"
+      },
+      {
+       "pl": "kolano",
+       "de": "Knie",
+       "art": "das",
+       "plural": "Knie"
+      },
+      {
+       "pl": "kość",
+       "de": "Knochen",
+       "art": "der",
+       "plural": "Knochen"
+      },
+      {
+       "pl": "wystawić zwolnienie lekarskie",
+       "de": "krankschreiben"
+      },
+      {
+       "pl": "kula (ortopedyczna)",
+       "de": "Krücke",
+       "art": "die",
+       "plural": "Krücken"
+      },
+      {
+       "pl": "żołądek",
+       "de": "Magen",
+       "art": "der",
+       "plural": "Mägen"
+      },
+      {
+       "pl": "środek (np. leczniczy)",
+       "de": "Mittel",
+       "art": "das",
+       "plural": "Mittel"
+      },
+      {
+       "pl": "szpitalny oddział ratunkowy (SOR)",
+       "de": "Notaufnahme",
+       "art": "die",
+       "plural": "Notaufnahmen"
+      },
+      {
+       "pl": "nagły wypadek; sytuacja awaryjna",
+       "de": "Notfall",
+       "art": "der",
+       "plural": "Notfälle"
+      },
+      {
+       "pl": "telefon alarmowy; wezwanie pomocy",
+       "de": "Notruf",
+       "art": "der",
+       "plural": "Notrufe"
+      },
+      {
+       "pl": "ortopeda",
+       "de": "Orthopäde",
+       "art": "der",
+       "plural": "Orthopäden"
+      },
+      {
+       "pl": "ortopeda (kobieta)",
+       "de": "Orthopädin",
+       "art": "die",
+       "plural": "Orthopädinnen"
+      },
+      {
+       "pl": "fizjoterapeuta",
+       "de": "Physiotherapeut",
+       "art": "der",
+       "plural": "Physiotherapeuten"
+      },
+      {
+       "pl": "fizjoterapeutka",
+       "de": "Physiotherapeutin",
+       "art": "die",
+       "plural": "Physiotherapeutinnen"
+      },
+      {
+       "pl": "nagle; nagły",
+       "de": "plötzlich"
+      },
+      {
+       "pl": "policja",
+       "de": "Polizei",
+       "art": "die"
+      },
+      {
+       "pl": "karetka",
+       "de": "Rettungswagen",
+       "art": "der",
+       "plural": "Rettungswagen"
+      },
+      {
+       "pl": "zdjęcie rentgenowskie",
+       "de": "Röntgenbild",
+       "art": "das",
+       "plural": "Röntgenbilder"
+      },
+      {
+       "pl": "lek przeciwbólowy",
+       "de": "Schmerzmittel",
+       "art": "das",
+       "plural": "Schmerzmittel"
+      },
+      {
+       "pl": "szok",
+       "de": "Schock",
+       "art": "der",
+       "plural": "Schocks"
+      },
+      {
+       "pl": "ramię; bark",
+       "de": "Schulter",
+       "art": "die",
+       "plural": "Schultern"
+      },
+      {
+       "pl": "w ciąży",
+       "de": "schwanger"
+      },
+      {
+       "pl": "ciąża",
+       "de": "Schwangerschaft",
+       "art": "die",
+       "plural": "Schwangerschaften"
+      },
+      {
+       "pl": "mający zawroty głowy (kręci mi się w głowie)",
+       "de": "schwindelig"
+      },
+      {
+       "pl": "odpoczywać",
+       "de": "sich ausruhen"
+      },
+      {
+       "pl": "złamać sobie rękę / nogę",
+       "de": "sich den Arm / das Bein brechen"
+      },
+      {
+       "pl": "zdrowo się odżywiać",
+       "de": "sich gesund ernähren"
+      },
+      {
+       "pl": "przyzwyczajać się do",
+       "de": "sich gewöhnen an"
+      },
+      {
+       "pl": "wziąć chorobowe (L4)",
+       "de": "sich krankmelden"
+      },
+      {
+       "pl": "godziny przyjęć (np. u lekarza)",
+       "de": "Sprechstunde",
+       "art": "die",
+       "plural": "Sprechstunden"
+      },
+      {
+       "pl": "nadwaga",
+       "de": "Übergewicht",
+       "art": "das"
+      },
+      {
+       "pl": "badać (np. pacjenta)",
+       "de": "untersuchen"
+      },
+      {
+       "pl": "zranić (się)",
+       "de": "(sich) verletzen"
+      },
+      {
+       "pl": "unikać (czegoś)",
+       "de": "vermeiden"
+      },
+      {
+       "pl": "witamina",
+       "de": "Vitamin",
+       "art": "das",
+       "plural": "Vitamine"
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "title": "Podróże",
+     "cards": [
+      {
+       "pl": "przygoda",
+       "de": "Abenteuer",
+       "art": "das",
+       "plural": "Abenteuer"
+      },
+      {
+       "pl": "oglądać (np. film, miasto)",
+       "de": "anschauen"
+      },
+      {
+       "pl": "niezwykły; wyjątkowy",
+       "de": "außergewöhnlich"
+      },
+      {
+       "pl": "zagranica",
+       "de": "Ausland",
+       "art": "das"
+      },
+      {
+       "pl": "wyposażenie",
+       "de": "Ausstattung",
+       "art": "die",
+       "plural": "Ausstattungen"
+      },
+      {
+       "pl": "gospodarstwo rolne",
+       "de": "Bauernhof",
+       "art": "der",
+       "plural": "Bauernhöfe"
+      },
+      {
+       "pl": "drzewo",
+       "de": "Baum",
+       "art": "der",
+       "plural": "Bäume"
+      },
+      {
+       "pl": "pościel",
+       "de": "Bettwäsche",
+       "art": "die"
+      },
+      {
+       "pl": "poznawać okolicę / miasto / region",
+       "de": "die Umgebung / eine Stadt / eine Region erkunden"
+      },
+      {
+       "pl": "prysznic",
+       "de": "Dusche",
+       "art": "die",
+       "plural": "Duschen"
+      },
+      {
+       "pl": "miejscowy; lokalny",
+       "de": "einheimisch"
+      },
+      {
+       "pl": "mieszkaniec",
+       "de": "Einwohner",
+       "art": "der",
+       "plural": "Einwohner"
+      },
+      {
+       "pl": "mieszkanka",
+       "de": "Einwohnerin",
+       "art": "die",
+       "plural": "Einwohnerinnen"
+      },
+      {
+       "pl": "odkrywać",
+       "de": "entdecken"
+      },
+      {
+       "pl": "wypoczynek; regeneracja sił",
+       "de": "Erholung",
+       "art": "die"
+      },
+      {
+       "pl": "przeżycie",
+       "de": "Erlebnis",
+       "art": "das",
+       "plural": "Erlebnisse"
+      },
+      {
+       "pl": "Europa",
+       "de": "Europa"
+      },
+      {
+       "pl": "europejski",
+       "de": "europäisch"
+      },
+      {
+       "pl": "pole",
+       "de": "Feld",
+       "art": "das",
+       "plural": "Felder"
+      },
+      {
+       "pl": "ogień; ognisko",
+       "de": "Feuer",
+       "art": "das",
+       "plural": "Feuer"
+      },
+      {
+       "pl": "w formie; sprawny",
+       "de": "fit"
+      },
+      {
+       "pl": "obcy; nieznany",
+       "de": "fremd"
+      },
+      {
+       "pl": "zwiedzanie z przewodnikiem",
+       "de": "Führung",
+       "art": "die",
+       "plural": "Führungen"
+      },
+      {
+       "pl": "wystarczająco; dość",
+       "de": "genug"
+      },
+      {
+       "pl": "bagaż",
+       "de": "Gepäck",
+       "art": "das"
+      },
+      {
+       "pl": "burza",
+       "de": "Gewitter",
+       "art": "das",
+       "plural": "Gewitter"
+      },
+      {
+       "pl": "grillować",
+       "de": "grillen"
+      },
+      {
+       "pl": "duże miasto",
+       "de": "Großstadt",
+       "art": "die",
+       "plural": "Großstädte"
+      },
+      {
+       "pl": "grupa",
+       "de": "Gruppe",
+       "art": "die",
+       "plural": "Gruppen"
+      },
+      {
+       "pl": "ręcznik",
+       "de": "Handtuch",
+       "art": "das",
+       "plural": "Handtücher"
+      },
+      {
+       "pl": "stolica",
+       "de": "Hauptstadt",
+       "art": "die",
+       "plural": "Hauptstädte"
+      },
+      {
+       "pl": "ojczyzna; strony rodzinne",
+       "de": "Heimat",
+       "art": "die"
+      },
+      {
+       "pl": "wysoki; wysoko",
+       "de": "hoch"
+      },
+      {
+       "pl": "międzynarodowy",
+       "de": "international"
+      },
+      {
+       "pl": "schronisko młodzieżowe",
+       "de": "Jugendherberge",
+       "art": "die",
+       "plural": "Jugendherbergen"
+      },
+      {
+       "pl": "chłodny",
+       "de": "kühl"
+      },
+      {
+       "pl": "krajobraz",
+       "de": "Landschaft",
+       "art": "die",
+       "plural": "Landschaften"
+      },
+      {
+       "pl": "środek (np. miasta)",
+       "de": "Mitte",
+       "art": "die"
+      },
+      {
+       "pl": "opera",
+       "de": "Oper",
+       "art": "die",
+       "plural": "Opern"
+      },
+      {
+       "pl": "miejsce; miejscowość",
+       "de": "Ort",
+       "art": "der",
+       "plural": "Orte"
+      },
+      {
+       "pl": "Austriak",
+       "de": "Österreicher",
+       "art": "der",
+       "plural": "Österreicher"
+      },
+      {
+       "pl": "Austriaczka",
+       "de": "Österreicherin",
+       "art": "die",
+       "plural": "Österreicherinnen"
+      },
+      {
+       "pl": "austriacki",
+       "de": "österreichisch"
+      },
+      {
+       "pl": "doskonały; idealny",
+       "de": "perfekt"
+      },
+      {
+       "pl": "roślina",
+       "de": "Pflanze",
+       "art": "die",
+       "plural": "Pflanzen"
+      },
+      {
+       "pl": "basen (np. przy hotelu)",
+       "de": "Pool",
+       "art": "der",
+       "plural": "Pools"
+      },
+      {
+       "pl": "pocztówka",
+       "de": "Postkarte",
+       "art": "die",
+       "plural": "Postkarten"
+      },
+      {
+       "pl": "jakość",
+       "de": "Qualität",
+       "art": "die",
+       "plural": "Qualitäten"
+      },
+      {
+       "pl": "region",
+       "de": "Region",
+       "art": "die",
+       "plural": "Regionen"
+      },
+      {
+       "pl": "przewodnik (książka lub osoba)",
+       "de": "Reiseführer",
+       "art": "der",
+       "plural": "Reiseführer"
+      },
+      {
+       "pl": "recepcja",
+       "de": "Rezeption",
+       "art": "die",
+       "plural": "Rezeptionen"
+      },
+      {
+       "pl": "obchód; spacer po okolicy (np. po mieście, muzeum)",
+       "de": "Rundgang",
+       "art": "der",
+       "plural": "Rundgänge"
+      },
+      {
+       "pl": "zabytek; atrakcja turystyczna",
+       "de": "Sehenswürdigkeit",
+       "art": "die",
+       "plural": "Sehenswürdigkeiten"
+      },
+      {
+       "pl": "zgubić się (idąc pieszo)",
+       "de": "sich verlaufen"
+      },
+      {
+       "pl": "plan miasta",
+       "de": "Stadtplan",
+       "art": "der",
+       "plural": "Stadtpläne"
+      },
+      {
+       "pl": "wycieczka; trasa (np. rowerowa)",
+       "de": "Tour",
+       "art": "die",
+       "plural": "Touren"
+      },
+      {
+       "pl": "nocować",
+       "de": "übernachten"
+      },
+      {
+       "pl": "zakwaterowanie; nocleg",
+       "de": "Unterkunft",
+       "art": "die",
+       "plural": "Unterkünfte"
+      },
+      {
+       "pl": "niezapomniany",
+       "de": "unvergesslich"
+      },
+      {
+       "pl": "wyjeżdżać (w podróż)",
+       "de": "verreisen"
+      },
+      {
+       "pl": "na miejscu",
+       "de": "vor Ort"
+      },
+      {
+       "pl": "przed południem / po południu / wieczorem",
+       "de": "vormittags / nachmittags / abends"
+      },
+      {
+       "pl": "wędrówka (piesza)",
+       "de": "Wanderung",
+       "art": "die",
+       "plural": "Wanderungen"
+      },
+      {
+       "pl": "łąka",
+       "de": "Wiese",
+       "art": "die",
+       "plural": "Wiesen"
+      },
+      {
+       "pl": "dziki",
+       "de": "wild"
+      },
+      {
+       "pl": "namiot",
+       "de": "Zelt",
+       "art": "das",
+       "plural": "Zelte"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-1",
+   "name": "B1.1",
+   "subtitle": "Auf jeden Fall! B1.1",
+   "lessons": [
+    {
+     "id": "1",
+     "title": "Na nowym miejscu",
+     "cards": [
+      {
+       "pl": "dostawca (np. prądu, usług telefonicznych); operator",
+       "de": "Anbieter (auch: Telefonanbieter, Stromanbieter)",
+       "art": "der",
+       "plural": "Anbieter"
+      },
+      {
+       "pl": "przyjemny",
+       "de": "angenehm"
+      },
+      {
+       "pl": "zameldowanie; rejestracja",
+       "de": "Anmeldung",
+       "art": "die",
+       "plural": "Anmeldungen"
+      },
+      {
+       "pl": "zagadać (do kogoś); zwracać się (do kogoś)",
+       "de": "ansprechen"
+      },
+      {
+       "pl": "pobyt (np. za granicą)",
+       "de": "Aufenthalt (auch: Auslandsaufenthalt)",
+       "art": "der",
+       "plural": "Aufenthalte"
+      },
+      {
+       "pl": "wypożyczać; pożyczać (od kogoś)",
+       "de": "ausleihen"
+      },
+      {
+       "pl": "emigrować (wyjechać na stałe z kraju)",
+       "de": "auswandern"
+      },
+      {
+       "pl": "emigracja",
+       "de": "Auswanderung",
+       "art": "die"
+      },
+      {
+       "pl": "przyjaźnić się (z kimś)",
+       "de": "befreundet sein (mit)"
+      },
+      {
+       "pl": "spotkać (kogoś, np. przypadkiem)",
+       "de": "begegnen"
+      },
+      {
+       "pl": "załatwianie spraw w urzędzie",
+       "de": "Behördengang",
+       "art": "der",
+       "plural": "Behördengänge"
+      },
+      {
+       "pl": "obszar; dziedzina",
+       "de": "Bereich",
+       "art": "der",
+       "plural": "Bereiche"
+      },
+      {
+       "pl": "inicjatywa obywatelska",
+       "de": "Bürgerinitiative",
+       "art": "die",
+       "plural": "Bürgerinitiativen"
+      },
+      {
+       "pl": "Niemiec; Niemka",
+       "de": "Deutsche (auch: die Deutsche)",
+       "art": "der",
+       "plural": "Deutschen"
+      },
+      {
+       "pl": "dyskoteka; klub",
+       "de": "Disko (auch: der Club)",
+       "art": "die",
+       "plural": "Diskos"
+      },
+      {
+       "pl": "średnia; przeciętna",
+       "de": "Durchschnitt",
+       "art": "der",
+       "plural": "Durchschnitte"
+      },
+      {
+       "pl": "wolontariat; praca społeczna",
+       "de": "Ehrenamt",
+       "art": "das",
+       "plural": "Ehrenämter"
+      },
+      {
+       "pl": "społecznie; honorowo (bez wynagrodzenia)",
+       "de": "ehrenamtlich"
+      },
+      {
+       "pl": "zawrzeć umowę",
+       "de": "einen Vertrag abschließen",
+       "ex": "Sie muss einen Vertrag mit dem Stromanbieter abschließen."
+      },
+      {
+       "pl": "samotny",
+       "de": "einsam"
+      },
+      {
+       "pl": "imigrować (przyjechać na stałe do kraju)",
+       "de": "einwandern"
+      },
+      {
+       "pl": "imigracja",
+       "de": "Einwanderung",
+       "art": "die"
+      },
+      {
+       "pl": "urząd meldunkowy",
+       "de": "Einwohnermeldeamt",
+       "art": "das",
+       "plural": "Einwohnermeldeämter"
+      },
+      {
+       "pl": "dom rodzinny",
+       "de": "Elternhaus",
+       "art": "das",
+       "plural": "Elternhäuser"
+      },
+      {
+       "pl": "zaangażowanie",
+       "de": "Engagement",
+       "art": "das"
+      },
+      {
+       "pl": "przeżywać; doświadczać",
+       "de": "erleben"
+      },
+      {
+       "pl": "dorosły; dorosła",
+       "de": "Erwachsene (auch: die Erwachsene)",
+       "art": "der",
+       "plural": "Erwachsenen"
+      },
+      {
+       "pl": "Trwało to tygodniami / miesiącami / latami / dziesięcioleciami.",
+       "de": "Es hat wochenlang / monatelang / jahrelang / jahrzehntelang gedauert."
+      },
+      {
+       "pl": "okolica",
+       "de": "Gegend",
+       "art": "die",
+       "plural": "Gegenden"
+      },
+      {
+       "pl": "społeczeństwo; towarzystwo",
+       "de": "Gesellschaft",
+       "art": "die",
+       "plural": "Gesellschaften"
+      },
+      {
+       "pl": "rękodzieło; robótki ręczne",
+       "de": "Handarbeit",
+       "art": "die",
+       "plural": "Handarbeiten"
+      },
+      {
+       "pl": "tęsknota za domem",
+       "de": "Heimweh",
+       "art": "das"
+      },
+      {
+       "pl": "Pożyczam (sobie) rower.",
+       "de": "Ich leihe mir ein Fahrrad aus."
+      },
+      {
+       "pl": "wiek; stulecie",
+       "de": "Jahrhundert",
+       "art": "das",
+       "plural": "Jahrhunderte"
+      },
+      {
+       "pl": "dekada; dziesięciolecie",
+       "de": "Jahrzehnt",
+       "art": "das",
+       "plural": "Jahrzehnte"
+      },
+      {
+       "pl": "bieganie (rekreacyjne)",
+       "de": "Jogging",
+       "art": "das"
+      },
+      {
+       "pl": "centrum młodzieżowe; klub młodzieżowy",
+       "de": "Jugendzentrum",
+       "art": "das",
+       "plural": "Jugendzentren"
+      },
+      {
+       "pl": "pakować kartony / walizki",
+       "de": "Kartons / Koffer packen"
+      },
+      {
+       "pl": "kultura",
+       "de": "Kultur",
+       "art": "die",
+       "plural": "Kulturen"
+      },
+      {
+       "pl": "szok kulturowy",
+       "de": "Kulturschock",
+       "art": "der",
+       "plural": "Kulturschocks"
+      },
+      {
+       "pl": "łatwy; lekki",
+       "de": "leicht"
+      },
+      {
+       "pl": "drużyna",
+       "de": "Mannschaft",
+       "art": "die",
+       "plural": "Mannschaften"
+      },
+      {
+       "pl": "milion",
+       "de": "Million",
+       "art": "die",
+       "plural": "Millionen"
+      },
+      {
+       "pl": "składać meble",
+       "de": "Möbel aufbauen"
+      },
+      {
+       "pl": "dojeżdżać (np. do pracy)",
+       "de": "pendeln",
+       "ex": "Er pendelt zwischen der Arbeit und Zuhause."
+      },
+      {
+       "pl": "faza; etap",
+       "de": "Phase",
+       "art": "die",
+       "plural": "Phasen"
+      },
+      {
+       "pl": "trudny; ciężki",
+       "de": "schwer"
+      },
+      {
+       "pl": "trudność",
+       "de": "Schwierigkeit",
+       "art": "die",
+       "plural": "Schwierigkeiten"
+      },
+      {
+       "pl": "zadomowić się; zaaklimatyzować się",
+       "de": "sich einleben"
+      },
+      {
+       "pl": "angażować się (w coś)",
+       "de": "sich engagieren für"
+      },
+      {
+       "pl": "przemeldować się",
+       "de": "sich ummelden"
+      },
+      {
+       "pl": "uprawiać sport",
+       "de": "Sport treiben"
+      },
+      {
+       "pl": "wysportowany; sportowy",
+       "de": "sportlich"
+      },
+      {
+       "pl": "nastrój; atmosfera",
+       "de": "Stimmung",
+       "art": "die",
+       "plural": "Stimmungen"
+      },
+      {
+       "pl": "taniec",
+       "de": "Tanz",
+       "art": "der",
+       "plural": "Tänze"
+      },
+      {
+       "pl": "dzielić (się)",
+       "de": "teilen"
+      },
+      {
+       "pl": "wspierać",
+       "de": "unterstützen"
+      },
+      {
+       "pl": "wsparcie; pomoc",
+       "de": "Unterstützung",
+       "art": "die"
+      },
+      {
+       "pl": "stowarzyszenie; klub (np. sportowy)",
+       "de": "Verein",
+       "art": "der",
+       "plural": "Vereine"
+      },
+      {
+       "pl": "przyjemność",
+       "de": "Vergnügen",
+       "art": "das"
+      },
+      {
+       "pl": "uprzedzenie",
+       "de": "Vorurteil",
+       "art": "das",
+       "plural": "Vorurteile"
+      },
+      {
+       "pl": "miejsce zamieszkania",
+       "de": "Wohnsitz",
+       "art": "der",
+       "plural": "Wohnsitze"
+      },
+      {
+       "pl": "przypadkowy; przypadkiem",
+       "de": "zufällig"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "title": "Pracować, żeby żyć",
+     "cards": [
+      {
+       "pl": "jednak; aczkolwiek",
+       "de": "allerdings"
+      },
+      {
+       "pl": "więc; zatem",
+       "de": "also"
+      },
+      {
+       "pl": "pracownik",
+       "de": "Arbeitnehmer",
+       "art": "der",
+       "plural": "Arbeitnehmer"
+      },
+      {
+       "pl": "pracownica",
+       "de": "Arbeitnehmerin",
+       "art": "die",
+       "plural": "Arbeitnehmerinnen"
+      },
+      {
+       "pl": "warunek pracy; warunek",
+       "de": "Arbeitsbedingung (auch: Bedingung)",
+       "art": "die",
+       "plural": "Arbeitsbedingungen"
+      },
+      {
+       "pl": "argument",
+       "de": "Argument",
+       "art": "das",
+       "plural": "Argumente"
+      },
+      {
+       "pl": "na czas określony",
+       "de": "befristet",
+       "ex": "Der Arbeitsvertrag ist auf ein Jahr befristet."
+      },
+      {
+       "pl": "niepełnosprawność",
+       "de": "Behinderung",
+       "art": "die",
+       "plural": "Behinderungen"
+      },
+      {
+       "pl": "obciążający; uciążliwy",
+       "de": "belastend"
+      },
+      {
+       "pl": "zatrudniony; zatrudniona",
+       "de": "Beschäftigte (auch: die Beschäftigte)",
+       "art": "der",
+       "plural": "Beschäftigten"
+      },
+      {
+       "pl": "dotyczyć",
+       "de": "betreffen"
+      },
+      {
+       "pl": "zakład pracy; firma",
+       "de": "Betrieb",
+       "art": "der",
+       "plural": "Betriebe"
+      },
+      {
+       "pl": "list motywacyjny",
+       "de": "Bewerbungsanschreiben",
+       "art": "das",
+       "plural": "Bewerbungsanschreiben"
+      },
+      {
+       "pl": "zapłata",
+       "de": "Bezahlung",
+       "art": "die",
+       "plural": "Bezahlungen"
+      },
+      {
+       "pl": "branża",
+       "de": "Branche",
+       "art": "die",
+       "plural": "Branchen"
+      },
+      {
+       "pl": "szansa",
+       "de": "Chance",
+       "art": "die",
+       "plural": "Chancen"
+      },
+      {
+       "pl": "cyfryzacja",
+       "de": "Digitalisierung",
+       "art": "die"
+      },
+      {
+       "pl": "jednak; przecież",
+       "de": "doch"
+      },
+      {
+       "pl": "przeforsować; postawić na swoim",
+       "de": "(sich) durchsetzen"
+      },
+      {
+       "pl": "również; także",
+       "de": "ebenfalls"
+      },
+      {
+       "pl": "wnieść wkład (w coś)",
+       "de": "einen Beitrag leisten zu"
+      },
+      {
+       "pl": "dochód",
+       "de": "Einkommen",
+       "art": "das",
+       "plural": "Einkommen"
+      },
+      {
+       "pl": "zatrudniać",
+       "de": "einstellen",
+       "ex": "Warum wollen Unternehmen keine Menschen mit Behinderung einstellen?"
+      },
+      {
+       "pl": "zwalniać (z pracy)",
+       "de": "entlassen",
+       "ex": "Sie wurde schon mehrmals entlassen."
+      },
+      {
+       "pl": "wychowawca (np. w przedszkolu)",
+       "de": "Erzieher",
+       "art": "der",
+       "plural": "Erzieher"
+      },
+      {
+       "pl": "wychowawczyni (np. w przedszkolu)",
+       "de": "Erzieherin",
+       "art": "die",
+       "plural": "Erzieherinnen"
+      },
+      {
+       "pl": "Łatwo / trudno mi (coś zrobić) …",
+       "de": "Es fällt mir leicht / schwer, zu …"
+      },
+      {
+       "pl": "sprawiedliwy; uczciwy",
+       "de": "fair"
+      },
+      {
+       "pl": "stałe zatrudnienie (na czas nieokreślony)",
+       "de": "Festanstellung",
+       "art": "die",
+       "plural": "Festanstellungen"
+      },
+      {
+       "pl": "finansowy",
+       "de": "finanziell"
+      },
+      {
+       "pl": "formułować",
+       "de": "formulieren"
+      },
+      {
+       "pl": "prowadzić do (czegoś)",
+       "de": "führen zu"
+      },
+      {
+       "pl": "walczyć o wyższe płace i lepsze warunki pracy",
+       "de": "für höhere Löhne und bessere Arbeitsbedingungen kämpfen"
+      },
+      {
+       "pl": "związek zawodowy",
+       "de": "Gewerkschaft",
+       "art": "die",
+       "plural": "Gewerkschaften"
+      },
+      {
+       "pl": "jednakowo; równo",
+       "de": "gleich",
+       "ex": "Männer und Frauen werden nicht gleich behandelt."
+      },
+      {
+       "pl": "równouprawniony; mający równe prawa",
+       "de": "gleichberechtigt"
+      },
+      {
+       "pl": "równouprawnienie",
+       "de": "Gleichberechtigung",
+       "art": "die"
+      },
+      {
+       "pl": "Kieruję zespołem / firmą.",
+       "de": "Ich führe ein Team / Unternehmen."
+      },
+      {
+       "pl": "informatyka (nauka, kierunek studiów)",
+       "de": "Informatik",
+       "art": "die"
+      },
+      {
+       "pl": "informatyk",
+       "de": "Informatiker",
+       "art": "der",
+       "plural": "Informatiker"
+      },
+      {
+       "pl": "informatyczka",
+       "de": "Informatikerin",
+       "art": "die",
+       "plural": "Informatikerinnen"
+      },
+      {
+       "pl": "włączanie (np. osób z niepełnosprawnościami); inkluzja",
+       "de": "Inklusion",
+       "art": "die"
+      },
+      {
+       "pl": "w sumie; łącznie",
+       "de": "insgesamt"
+      },
+      {
+       "pl": "kiedyś (w nieokreślonym czasie)",
+       "de": "irgendwann"
+      },
+      {
+       "pl": "technologia informacyjna (dział, branża)",
+       "de": "IT (Informationstechnik)",
+       "art": "die"
+      },
+      {
+       "pl": "w każdym razie",
+       "de": "jedenfalls"
+      },
+      {
+       "pl": "wiedza; znajomość (czegoś)",
+       "de": "Kenntnis",
+       "art": "die",
+       "plural": "Kenntnisse"
+      },
+      {
+       "pl": "sztuczna inteligencja",
+       "de": "KI (künstliche Intelligenz)",
+       "art": "die"
+      },
+      {
+       "pl": "osiągać; wykonywać (np. dużo pracy)",
+       "de": "leisten"
+      },
+      {
+       "pl": "ostatni; ostatnia; ostatnie",
+       "de": "letzter / letzte / letztes"
+      },
+      {
+       "pl": "płaca; pensja",
+       "de": "Lohn",
+       "art": "der",
+       "plural": "Löhne"
+      },
+      {
+       "pl": "zauważać; zapamiętywać",
+       "de": "(sich) merken"
+      },
+      {
+       "pl": "mianowicie; bowiem",
+       "de": "nämlich"
+      },
+      {
+       "pl": "ponieść porażkę; nie udać się",
+       "de": "scheitern"
+      },
+      {
+       "pl": "praca zmianowa",
+       "de": "Schichtarbeit",
+       "art": "die"
+      },
+      {
+       "pl": "zajmować się (czymś)",
+       "de": "sich beschäftigen mit"
+      },
+      {
+       "pl": "pewny; bezpieczny",
+       "de": "sicher",
+       "ex": "Ein sicheres Einkommen ist wichtig."
+      },
+      {
+       "pl": "spadać; maleć",
+       "de": "sinken"
+      },
+      {
+       "pl": "rosnąć; wzrastać",
+       "de": "steigen",
+       "ex": "Die Zahlen steigen nur langsam."
+      },
+      {
+       "pl": "ogłoszenie pracy",
+       "de": "Stellenangebot (auch: die Stellenanzeige)",
+       "art": "das",
+       "plural": "Stellenangebote"
+      },
+      {
+       "pl": "strajk",
+       "de": "Streik",
+       "art": "der",
+       "plural": "Streiks"
+      },
+      {
+       "pl": "strajkować",
+       "de": "streiken"
+      },
+      {
+       "pl": "stawka; taryfa (np. płacowa)",
+       "de": "Tarif",
+       "art": "der",
+       "plural": "Tarife"
+      },
+      {
+       "pl": "układ zbiorowy pracy",
+       "de": "Tarifvertrag",
+       "art": "der",
+       "plural": "Tarifverträge"
+      },
+      {
+       "pl": "czynność; zajęcie; działalność",
+       "de": "Tätigkeit",
+       "art": "die",
+       "plural": "Tätigkeiten"
+      },
+      {
+       "pl": "robić",
+       "de": "tun"
+      },
+      {
+       "pl": "bezterminowy; na czas nieokreślony",
+       "de": "unbefristet",
+       "ex": "Er hat eine unbefristete Aufenthaltserlaubnis."
+      },
+      {
+       "pl": "niesprawiedliwy; nieuczciwy",
+       "de": "unfair"
+      },
+      {
+       "pl": "nierówno; nierówny",
+       "de": "ungleich",
+       "ex": "Männer und Frauen werden ungleich behandelt."
+      },
+      {
+       "pl": "nierówność",
+       "de": "Ungleichheit",
+       "art": "die",
+       "plural": "Ungleichheiten"
+      },
+      {
+       "pl": "niepewny",
+       "de": "unsicher",
+       "ex": "Er ist unsicher, was das korrekte Verhalten ist."
+      },
+      {
+       "pl": "odpowiedzialność",
+       "de": "Verantwortung",
+       "art": "die"
+      },
+      {
+       "pl": "poprawiać (się); polepszać (się)",
+       "de": "(sich) verbessern"
+      },
+      {
+       "pl": "negocjować",
+       "de": "verhandeln"
+      },
+      {
+       "pl": "zrozumienie",
+       "de": "Verständnis",
+       "art": "das"
+      },
+      {
+       "pl": "wartościowy; cenny",
+       "de": "wertvoll"
+      },
+      {
+       "pl": "zgadzać się (z kimś, na coś)",
+       "de": "zustimmen"
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "title": "Przestrzeń do życia",
+     "cards": [
+      {
+       "pl": "rozpraszać; odwracać uwagę",
+       "de": "ablenken"
+      },
+      {
+       "pl": "rozproszenie; coś, co odwraca uwagę",
+       "de": "Ablenkung",
+       "art": "die",
+       "plural": "Ablenkungen"
+      },
+      {
+       "pl": "zwracać uwagę na (coś)",
+       "de": "achten auf"
+      },
+      {
+       "pl": "uprawa (np. warzyw)",
+       "de": "Anbau (auch: Gemüseanbau)",
+       "art": "der"
+      },
+      {
+       "pl": "uprawiać (np. warzywa)",
+       "de": "anbauen"
+      },
+      {
+       "pl": "dotykać",
+       "de": "anfassen"
+      },
+      {
+       "pl": "gabinet; pokój do pracy",
+       "de": "Arbeitszimmer",
+       "art": "das",
+       "plural": "Arbeitszimmer"
+      },
+      {
+       "pl": "rodzaj; sposób",
+       "de": "Art",
+       "art": "die",
+       "plural": "Arten"
+      },
+      {
+       "pl": "atmosfera; klimat (np. pomieszczenia)",
+       "de": "Atmosphäre",
+       "art": "die"
+      },
+      {
+       "pl": "wybór (np. kolorów)",
+       "de": "Auswahl (auch: Farbauswahl)",
+       "art": "die"
+      },
+      {
+       "pl": "wanna",
+       "de": "Badewanne",
+       "art": "die",
+       "plural": "Badewannen"
+      },
+      {
+       "pl": "wpływać (na coś)",
+       "de": "beeinflussen"
+      },
+      {
+       "pl": "grządka",
+       "de": "Beet",
+       "art": "das",
+       "plural": "Beete"
+      },
+      {
+       "pl": "obserwować",
+       "de": "beobachten"
+      },
+      {
+       "pl": "widok; spojrzenie",
+       "de": "Blick",
+       "art": "der",
+       "plural": "Blicke"
+      },
+      {
+       "pl": "kwitnąć",
+       "de": "blühen"
+      },
+      {
+       "pl": "kanapa; sofa",
+       "de": "Couch (auch: das Sofa)",
+       "art": "die",
+       "plural": "Couchs"
+      },
+      {
+       "pl": "poddasze",
+       "de": "Dachgeschoss",
+       "art": "das",
+       "plural": "Dachgeschosse"
+      },
+      {
+       "pl": "dawać możliwość",
+       "de": "die Möglichkeit bieten"
+      },
+      {
+       "pl": "ziemia (gleba); Ziemia (planeta)",
+       "de": "Erde",
+       "art": "die"
+      },
+      {
+       "pl": "zbiory; plon",
+       "de": "Ernte",
+       "art": "die",
+       "plural": "Ernten"
+      },
+      {
+       "pl": "zbierać (plony)",
+       "de": "ernten"
+      },
+      {
+       "pl": "kolorowy",
+       "de": "farbig"
+      },
+      {
+       "pl": "powierzchnia; teren",
+       "de": "Fläche",
+       "art": "die",
+       "plural": "Flächen"
+      },
+      {
+       "pl": "podłoga",
+       "de": "Fußboden",
+       "art": "der",
+       "plural": "Fußböden"
+      },
+      {
+       "pl": "zajmować się ogrodem",
+       "de": "gärtnern"
+      },
+      {
+       "pl": "używany",
+       "de": "gebraucht"
+      },
+      {
+       "pl": "należeć (do kogoś)",
+       "de": "gehören"
+      },
+      {
+       "pl": "twardy",
+       "de": "hart",
+       "ex": "Der harte Fußboden ist sehr praktisch."
+      },
+      {
+       "pl": "niebo",
+       "de": "Himmel",
+       "art": "der"
+      },
+      {
+       "pl": "podwórze; dziedziniec",
+       "de": "Hof",
+       "art": "der",
+       "plural": "Höfe"
+      },
+      {
+       "pl": "indywidualny",
+       "de": "individuell"
+      },
+      {
+       "pl": "centrum miasta; śródmieście",
+       "de": "Innenstadt",
+       "art": "die",
+       "plural": "Innenstädte"
+      },
+      {
+       "pl": "kościół",
+       "de": "Kirche",
+       "art": "die",
+       "plural": "Kirchen"
+      },
+      {
+       "pl": "poduszka",
+       "de": "Kissen",
+       "art": "das",
+       "plural": "Kissen"
+      },
+      {
+       "pl": "położenie (np. mieszkania); sytuacja",
+       "de": "Lage",
+       "art": "die",
+       "plural": "Lagen"
+      },
+      {
+       "pl": "dobry do życia (np. o mieście)",
+       "de": "lebenswert"
+      },
+      {
+       "pl": "światło",
+       "de": "Licht",
+       "art": "das",
+       "plural": "Lichter"
+      },
+      {
+       "pl": "ulubione miejsce",
+       "de": "Lieblingsort",
+       "art": "der",
+       "plural": "Lieblingsorte"
+      },
+      {
+       "pl": "brać udział; przyłączać się",
+       "de": "mitmachen"
+      },
+      {
+       "pl": "w samym środku (czegoś)",
+       "de": "mitten in / auf …"
+      },
+      {
+       "pl": "porządek",
+       "de": "Ordnung",
+       "art": "die"
+      },
+      {
+       "pl": "pozycja; stanowisko",
+       "de": "Position",
+       "art": "die",
+       "plural": "Positionen"
+      },
+      {
+       "pl": "liczyć się (z kimś, czymś); mieć wzgląd na",
+       "de": "Rücksicht nehmen auf"
+      },
+      {
+       "pl": "cień",
+       "de": "Schatten",
+       "art": "der",
+       "plural": "Schatten"
+      },
+      {
+       "pl": "elegancki; szykowny",
+       "de": "schick"
+      },
+      {
+       "pl": "biurko",
+       "de": "Schreibtisch",
+       "art": "der",
+       "plural": "Schreibtische"
+      },
+      {
+       "pl": "usiąść",
+       "de": "sich hinsetzen"
+      },
+      {
+       "pl": "lustro",
+       "de": "Spiegel",
+       "art": "der",
+       "plural": "Spiegel"
+      },
+      {
+       "pl": "zabawka",
+       "de": "Spielzeug",
+       "art": "das",
+       "plural": "Spielzeuge"
+      },
+      {
+       "pl": "miejski",
+       "de": "städtisch"
+      },
+      {
+       "pl": "ciągły; ciągle",
+       "de": "ständig"
+      },
+      {
+       "pl": "lokalizacja (np. firmy, ogrodu)",
+       "de": "Standort",
+       "art": "der",
+       "plural": "Standorte"
+      },
+      {
+       "pl": "toaleta",
+       "de": "Toilette (auch: das Klo, das WC)",
+       "art": "die",
+       "plural": "Toiletten"
+      },
+      {
+       "pl": "nieporządek; bałagan",
+       "de": "Unordnung",
+       "art": "die"
+      },
+      {
+       "pl": "ptak",
+       "de": "Vogel",
+       "art": "der",
+       "plural": "Vögel"
+      },
+      {
+       "pl": "rosnąć (np. o roślinach)",
+       "de": "wachsen",
+       "ex": "Die Pflanzen wachsen schnell."
+      },
+      {
+       "pl": "miękki",
+       "de": "weich",
+       "ex": "Weiche Textilien laden zum Entspannen ein."
+      },
+      {
+       "pl": "urządzenie mieszkania; wystrój wnętrza",
+       "de": "Wohnungseinrichtung",
+       "art": "die",
+       "plural": "Wohnungseinrichtungen"
+      },
+      {
+       "pl": "rzeczy; graty (potocznie)",
+       "de": "Zeug",
+       "art": "das"
+      },
+      {
+       "pl": "dom (miejsce, gdzie czujemy się u siebie)",
+       "de": "Zuhause",
+       "art": "das"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "title": "Migracja",
+     "cards": [
+      {
+       "pl": "aktualny; obecny",
+       "de": "aktuell"
+      },
+      {
+       "pl": "pracownik; siła robocza",
+       "de": "Arbeitskraft",
+       "art": "die",
+       "plural": "Arbeitskräfte"
+      },
+      {
+       "pl": "dorastać",
+       "de": "aufwachsen"
+      },
+      {
+       "pl": "cudzoziemiec",
+       "de": "Ausländer",
+       "art": "der",
+       "plural": "Ausländer"
+      },
+      {
+       "pl": "cudzoziemka",
+       "de": "Ausländerin",
+       "art": "die",
+       "plural": "Ausländerinnen"
+      },
+      {
+       "pl": "zagraniczny",
+       "de": "ausländisch"
+      },
+      {
+       "pl": "ludność",
+       "de": "Bevölkerung",
+       "art": "die",
+       "plural": "Bevölkerungen"
+      },
+      {
+       "pl": "ołówek",
+       "de": "Bleistift",
+       "art": "der",
+       "plural": "Bleistifte"
+      },
+      {
+       "pl": "kanclerz federalny",
+       "de": "Bundeskanzler",
+       "art": "der",
+       "plural": "Bundeskanzler"
+      },
+      {
+       "pl": "kanclerz federalny (kobieta)",
+       "de": "Bundeskanzlerin",
+       "art": "die",
+       "plural": "Bundeskanzlerinnen"
+      },
+      {
+       "pl": "Republika Federalna Niemiec",
+       "de": "Bundesrepublik Deutschland (BRD)",
+       "art": "die"
+      },
+      {
+       "pl": "równość szans",
+       "de": "Chancengleichheit",
+       "art": "die"
+      },
+      {
+       "pl": "To zależy od osoby / języka.",
+       "de": "Das hängt von der Person / der Sprache ab."
+      },
+      {
+       "pl": "mieć wrażenie",
+       "de": "den Eindruck haben"
+      },
+      {
+       "pl": "Niemiecka Republika Demokratyczna",
+       "de": "Deutsche Demokratische Republik (DDR)",
+       "art": "die"
+      },
+      {
+       "pl": "dyskryminacja",
+       "de": "Diskriminierung",
+       "art": "die",
+       "plural": "Diskriminierungen"
+      },
+      {
+       "pl": "mieć obce / niemieckie obywatelstwo",
+       "de": "eine ausländische / die deutsche Staatsangehörigkeit haben"
+      },
+      {
+       "pl": "kraj przyjmujący imigrantów",
+       "de": "Einwanderungsland",
+       "art": "das",
+       "plural": "Einwanderungsländer"
+      },
+      {
+       "pl": "pozwalać",
+       "de": "erlauben"
+      },
+      {
+       "pl": "poważny; poważnie",
+       "de": "ernsthaft (auch: ernst)"
+      },
+      {
+       "pl": "Panuje pokój / wojna.",
+       "de": "Es herrscht Frieden / Krieg."
+      },
+      {
+       "pl": "uciekać (np. przed wojną)",
+       "de": "fliehen"
+      },
+      {
+       "pl": "ucieczka",
+       "de": "Flucht",
+       "art": "die"
+      },
+      {
+       "pl": "wspierać (np. finansowo); promować",
+       "de": "fördern"
+      },
+      {
+       "pl": "wsparcie (np. finansowe); dofinansowanie",
+       "de": "Förderung",
+       "art": "die",
+       "plural": "Förderungen"
+      },
+      {
+       "pl": "pokój (brak wojny)",
+       "de": "Frieden",
+       "art": "der"
+      },
+      {
+       "pl": "robotnik z zagranicy (zwł. w RFN w latach 50.–70.)",
+       "de": "Gastarbeiter",
+       "art": "der",
+       "plural": "Gastarbeiter"
+      },
+      {
+       "pl": "robotnica z zagranicy (zwł. w RFN w latach 50.–70.)",
+       "de": "Gastarbeiterin",
+       "art": "die",
+       "plural": "Gastarbeiterinnen"
+      },
+      {
+       "pl": "uchodźca; uchodźczyni",
+       "de": "Geflüchtete (auch: die Geflüchtete)",
+       "art": "der",
+       "plural": "Geflüchteten"
+      },
+      {
+       "pl": "pokolenie",
+       "de": "Generation",
+       "art": "die",
+       "plural": "Generationen"
+      },
+      {
+       "pl": "przyzwyczajenie; nawyk",
+       "de": "Gewohnheit",
+       "art": "die",
+       "plural": "Gewohnheiten"
+      },
+      {
+       "pl": "połowa",
+       "de": "Hälfte",
+       "art": "die",
+       "plural": "Hälften"
+      },
+      {
+       "pl": "kraj ojczysty",
+       "de": "Heimatland",
+       "art": "das",
+       "plural": "Heimatländer"
+      },
+      {
+       "pl": "Dorastałem / dorastałam w …",
+       "de": "Ich bin in … aufgewachsen."
+      },
+      {
+       "pl": "spieszyć się",
+       "de": "in Eile sein"
+      },
+      {
+       "pl": "inicjatywa",
+       "de": "Initiative",
+       "art": "die",
+       "plural": "Initiativen"
+      },
+      {
+       "pl": "integracja",
+       "de": "Integration",
+       "art": "die"
+      },
+      {
+       "pl": "wojna",
+       "de": "Krieg",
+       "art": "der",
+       "plural": "Kriege"
+      },
+      {
+       "pl": "kulturowy; kulturalny",
+       "de": "kulturell"
+      },
+      {
+       "pl": "migrant",
+       "de": "Migrant",
+       "art": "der",
+       "plural": "Migranten"
+      },
+      {
+       "pl": "migrantka",
+       "de": "Migrantin",
+       "art": "die",
+       "plural": "Migrantinnen"
+      },
+      {
+       "pl": "migracja",
+       "de": "Migration",
+       "art": "die",
+       "plural": "Migrationen"
+      },
+      {
+       "pl": "doświadczenie migracji",
+       "de": "Migrationserfahrung",
+       "art": "die",
+       "plural": "Migrationserfahrungen"
+      },
+      {
+       "pl": "pochodzenie imigranckie",
+       "de": "Migrationshintergrund",
+       "art": "der",
+       "plural": "Migrationshintergründe"
+      },
+      {
+       "pl": "Nie zdawałem / nie zdawałam sobie sprawy, że …",
+       "de": "Mir war nicht bewusst, dass …"
+      },
+      {
+       "pl": "nieporozumienie",
+       "de": "Missverständnis",
+       "art": "das",
+       "plural": "Missverständnisse"
+      },
+      {
+       "pl": "otwartość",
+       "de": "Offenheit",
+       "art": "die"
+      },
+      {
+       "pl": "rasizm",
+       "de": "Rassismus",
+       "art": "der"
+      },
+      {
+       "pl": "rząd",
+       "de": "Regierung",
+       "art": "die",
+       "plural": "Regierungen"
+      },
+      {
+       "pl": "żart",
+       "de": "Scherz",
+       "art": "der",
+       "plural": "Scherze"
+      },
+      {
+       "pl": "żartobliwie; dla żartu",
+       "de": "scherzhaft",
+       "ex": "Ich wusste nicht, ob sie ihre Wut scherzhaft übertrieb."
+      },
+      {
+       "pl": "oczywisty; oczywiście",
+       "de": "selbstverständlich"
+      },
+      {
+       "pl": "sytuacja",
+       "de": "Situation",
+       "art": "die",
+       "plural": "Situationen"
+      },
+      {
+       "pl": "wariować; mieć nie po kolei w głowie (potocznie)",
+       "de": "spinnen",
+       "ex": "Der Typ spinnt wohl! → Der Typ ist verrückt."
+      },
+      {
+       "pl": "obywatelstwo",
+       "de": "Staatsangehörigkeit",
+       "art": "die",
+       "plural": "Staatsangehörigkeiten"
+      },
+      {
+       "pl": "tolerancja",
+       "de": "Toleranz",
+       "art": "die"
+      },
+      {
+       "pl": "napiwek",
+       "de": "Trinkgeld",
+       "art": "das",
+       "plural": "Trinkgelder"
+      },
+      {
+       "pl": "gospodarka",
+       "de": "Wirtschaft",
+       "art": "die"
+      },
+      {
+       "pl": "II wojna światowa",
+       "de": "Zweite Weltkrieg",
+       "art": "der"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "title": "Na zdrowie!",
+     "cards": [
+      {
+       "pl": "chudnąć",
+       "de": "abnehmen",
+       "ex": "Ich will kein Gramm abnehmen."
+      },
+      {
+       "pl": "apetyt",
+       "de": "Appetit",
+       "art": "der"
+      },
+      {
+       "pl": "przestać; skończyć",
+       "de": "aufhören"
+      },
+      {
+       "pl": "ruch",
+       "de": "Bewegung",
+       "art": "die",
+       "plural": "Bewegungen"
+      },
+      {
+       "pl": "dieta (np. odchudzająca)",
+       "de": "Diät",
+       "art": "die",
+       "plural": "Diäten"
+      },
+      {
+       "pl": "narkotyk",
+       "de": "Droge",
+       "art": "die",
+       "plural": "Drogen"
+      },
+      {
+       "pl": "presja; nacisk",
+       "de": "Druck",
+       "art": "der"
+      },
+      {
+       "pl": "Badanie pokazuje, że …",
+       "de": "Eine Studie zeigt, dass …"
+      },
+      {
+       "pl": "lody; lód",
+       "de": "Eis",
+       "art": "das"
+      },
+      {
+       "pl": "zawierać",
+       "de": "enthalten"
+      },
+      {
+       "pl": "decydować (się) (na coś)",
+       "de": "(sich) entscheiden (für)"
+      },
+      {
+       "pl": "odprężenie; relaks",
+       "de": "Entspannung",
+       "art": "die"
+      },
+      {
+       "pl": "odżywianie; sposób żywienia",
+       "de": "Ernährung",
+       "art": "die"
+      },
+      {
+       "pl": "postęp",
+       "de": "Fortschritt",
+       "art": "der",
+       "plural": "Fortschritte"
+      },
+      {
+       "pl": "lokal; restauracja",
+       "de": "Gaststätte",
+       "art": "die",
+       "plural": "Gaststätten"
+      },
+      {
+       "pl": "smak",
+       "de": "Geschmack",
+       "art": "der",
+       "plural": "Geschmäcker"
+      },
+      {
+       "pl": "producent",
+       "de": "Hersteller",
+       "art": "der",
+       "plural": "Hersteller"
+      },
+      {
+       "pl": "głodny",
+       "de": "hungrig",
+       "ex": "Tipp: Nicht hungrig einkaufen gehen!"
+      },
+      {
+       "pl": "Przygotowuję posiłki w domu.",
+       "de": "Ich bereite meine Mahlzeiten zu Hause zu."
+      },
+      {
+       "pl": "kaloria",
+       "de": "Kalorie",
+       "art": "die",
+       "plural": "Kalorien"
+      },
+      {
+       "pl": "knajpa; pub",
+       "de": "Kneipe",
+       "art": "die",
+       "plural": "Kneipen"
+      },
+      {
+       "pl": "spożycie (np. cukru); konsumpcja",
+       "de": "Konsum (auch: Zuckerkonsum)",
+       "art": "der"
+      },
+      {
+       "pl": "lemoniada; słodki napój gazowany",
+       "de": "Limonade",
+       "art": "die",
+       "plural": "Limonaden"
+      },
+      {
+       "pl": "posiłek",
+       "de": "Mahlzeit",
+       "art": "die",
+       "plural": "Mahlzeiten"
+      },
+      {
+       "pl": "dżem",
+       "de": "Marmelade",
+       "art": "die",
+       "plural": "Marmeladen"
+      },
+      {
+       "pl": "działanie; środek (zaradczy)",
+       "de": "Maßnahme",
+       "art": "die",
+       "plural": "Maßnahmen"
+      },
+      {
+       "pl": "medytować",
+       "de": "meditieren"
+      },
+      {
+       "pl": "deser",
+       "de": "Nachtisch",
+       "art": "der",
+       "plural": "Nachtische"
+      },
+      {
+       "pl": "artykuł spożywczy; żywność",
+       "de": "Nahrungsmittel",
+       "art": "das",
+       "plural": "Nahrungsmittel"
+      },
+      {
+       "pl": "niepalący (mężczyzna)",
+       "de": "Nichtraucher",
+       "art": "der",
+       "plural": "Nichtraucher"
+      },
+      {
+       "pl": "niepaląca (kobieta)",
+       "de": "Nichtraucherin",
+       "art": "die",
+       "plural": "Nichtraucherinnen"
+      },
+      {
+       "pl": "optymalizować; ulepszać",
+       "de": "optimieren"
+      },
+      {
+       "pl": "śliwka",
+       "de": "Pflaume",
+       "art": "die",
+       "plural": "Pflaumen"
+      },
+      {
+       "pl": "budyń",
+       "de": "Pudding",
+       "art": "der",
+       "plural": "Puddings"
+      },
+      {
+       "pl": "twaróg",
+       "de": "Quark",
+       "art": "der"
+      },
+      {
+       "pl": "palić (papierosy)",
+       "de": "rauchen"
+      },
+      {
+       "pl": "palacz",
+       "de": "Raucher",
+       "art": "der",
+       "plural": "Raucher"
+      },
+      {
+       "pl": "palaczka",
+       "de": "Raucherin",
+       "art": "die",
+       "plural": "Raucherinnen"
+      },
+      {
+       "pl": "ryzyko",
+       "de": "Risiko",
+       "art": "das",
+       "plural": "Risiken"
+      },
+      {
+       "pl": "śmietana",
+       "de": "Sahne",
+       "art": "die"
+      },
+      {
+       "pl": "najedzony; syty",
+       "de": "satt",
+       "ex": "Gerichte, die satt machen, sind gesünder."
+      },
+      {
+       "pl": "smakować",
+       "de": "schmecken"
+      },
+      {
+       "pl": "sznycel; kotlet (panierowany)",
+       "de": "Schnitzel",
+       "art": "das",
+       "plural": "Schnitzel"
+      },
+      {
+       "pl": "krok",
+       "de": "Schritt",
+       "art": "der",
+       "plural": "Schritte"
+      },
+      {
+       "pl": "słaba strona; słabość",
+       "de": "Schwäche",
+       "art": "die",
+       "plural": "Schwächen"
+      },
+      {
+       "pl": "wywierać na siebie presję",
+       "de": "sich unter Druck setzen"
+      },
+      {
+       "pl": "odżywiać się pełnowartościowo / wegetariańsko / wegańsko",
+       "de": "sich vollwertig / vegetarisch / vegan ernähren"
+      },
+      {
+       "pl": "mocna strona; siła",
+       "de": "Stärke",
+       "art": "die",
+       "plural": "Stärken"
+      },
+      {
+       "pl": "stek",
+       "de": "Steak",
+       "art": "das",
+       "plural": "Steaks"
+      },
+      {
+       "pl": "podatek (np. od cukru)",
+       "de": "Steuer (auch: Zuckersteuer)",
+       "art": "die",
+       "plural": "Steuern"
+      },
+      {
+       "pl": "tabletka; pigułka",
+       "de": "Tablette (auch: die Pille)",
+       "art": "die",
+       "plural": "Tabletten"
+      },
+      {
+       "pl": "produkty pochodzenia zwierzęcego",
+       "de": "tierische Produkte"
+      },
+      {
+       "pl": "przesadzać",
+       "de": "übertreiben"
+      },
+      {
+       "pl": "zmieniać (np. nawyki); przestawiać",
+       "de": "umstellen",
+       "ex": "Ich möchte meine Ernährung umstellen."
+      },
+      {
+       "pl": "zmiana (np. diety); przestawienie się",
+       "de": "Umstellung",
+       "art": "die",
+       "plural": "Umstellungen"
+      },
+      {
+       "pl": "(wysoko) przetworzona żywność",
+       "de": "(stark) verarbeitete Lebensmittel"
+      },
+      {
+       "pl": "próbować",
+       "de": "versuchen"
+      },
+      {
+       "pl": "kostka (np. cukru, do gry)",
+       "de": "Würfel",
+       "art": "der",
+       "plural": "Würfel"
+      },
+      {
+       "pl": "papieros",
+       "de": "Zigarette",
+       "art": "die",
+       "plural": "Zigaretten"
+      },
+      {
+       "pl": "cytryna",
+       "de": "Zitrone",
+       "art": "die",
+       "plural": "Zitronen"
+      },
+      {
+       "pl": "tyć; przybierać na wadze",
+       "de": "zunehmen",
+       "ex": "Sie möchte gerne etwas zunehmen."
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "title": "Kupować, kupować, kupować",
+     "cards": [
+      {
+       "pl": "alternatywa",
+       "de": "Alternative",
+       "art": "die",
+       "plural": "Alternativen"
+      },
+      {
+       "pl": "Pieniądze zostaną zwrócone.",
+       "de": "Das Geld wird zurückerstattet."
+      },
+      {
+       "pl": "uszkodzony; zepsuty",
+       "de": "defekt (auch: kaputt)"
+      },
+      {
+       "pl": "Ubranie jest za ciasne / za duże.",
+       "de": "Die Kleidung ist zu eng / groß."
+      },
+      {
+       "pl": "usługa",
+       "de": "Dienstleistung",
+       "art": "die",
+       "plural": "Dienstleistungen"
+      },
+      {
+       "pl": "zwrócić / odesłać produkt",
+       "de": "einen Artikel zurückgeben / zurückschicken"
+      },
+      {
+       "pl": "wpływ",
+       "de": "Einfluss",
+       "art": "der",
+       "plural": "Einflüsse"
+      },
+      {
+       "pl": "odbiorca (np. przesyłki)",
+       "de": "Empfänger",
+       "art": "der",
+       "plural": "Empfänger"
+      },
+      {
+       "pl": "odbiorczyni (np. przesyłki)",
+       "de": "Empfängerin",
+       "art": "die",
+       "plural": "Empfängerinnen"
+      },
+      {
+       "pl": "rozpoznawać (po czymś)",
+       "de": "erkennen (an)"
+      },
+      {
+       "pl": "zamówić / kupić coś przez internet",
+       "de": "etwas online bestellen / kaufen"
+      },
+      {
+       "pl": "obserwujący (w mediach społecznościowych)",
+       "de": "Follower",
+       "art": "der",
+       "plural": "Follower"
+      },
+      {
+       "pl": "obserwująca (w mediach społecznościowych)",
+       "de": "Followerin",
+       "art": "die",
+       "plural": "Followerinnen"
+      },
+      {
+       "pl": "żądać; domagać się",
+       "de": "fordern"
+      },
+      {
+       "pl": "formy reklamy",
+       "de": "Formen der Werbung (auch: Arten von Werbung)"
+      },
+      {
+       "pl": "termin (np. na zwrot); okres",
+       "de": "Frist",
+       "art": "die",
+       "plural": "Fristen"
+      },
+      {
+       "pl": "prawo; ustawa",
+       "de": "Gesetz",
+       "art": "das",
+       "plural": "Gesetze"
+      },
+      {
+       "pl": "ładny",
+       "de": "hübsch"
+      },
+      {
+       "pl": "Nie zastanawiam się nad tym. / Nie przejmuję się tym.",
+       "de": "Ich mache mir darüber keine Gedanken."
+      },
+      {
+       "pl": "Chciałbym / chciałabym zareklamować produkt.",
+       "de": "Ich möchte einen Artikel reklamieren."
+      },
+      {
+       "pl": "Wspieram lokalnych / regionalnych producentów.",
+       "de": "Ich unterstütze regionale Produzenten."
+      },
+      {
+       "pl": "influencer",
+       "de": "Influencer",
+       "art": "der",
+       "plural": "Influencer"
+      },
+      {
+       "pl": "influencerka",
+       "de": "Influencerin",
+       "art": "die",
+       "plural": "Influencerinnen"
+      },
+      {
+       "pl": "sukienka",
+       "de": "Kleid",
+       "art": "das",
+       "plural": "Kleider"
+      },
+      {
+       "pl": "konsument (ten, kto kupuje i zużywa)",
+       "de": "Konsument",
+       "art": "der",
+       "plural": "Konsumenten"
+      },
+      {
+       "pl": "konsumentka (ta, która kupuje i zużywa)",
+       "de": "Konsumentin",
+       "art": "die",
+       "plural": "Konsumentinnen"
+      },
+      {
+       "pl": "nawyki konsumenckie",
+       "de": "Konsumgewohnheiten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "konsumować",
+       "de": "konsumieren"
+      },
+      {
+       "pl": "obsługa klienta",
+       "de": "Kundenservice",
+       "art": "der",
+       "plural": "Kundenservices"
+      },
+      {
+       "pl": "materiał",
+       "de": "Material",
+       "art": "das",
+       "plural": "Materialien"
+      },
+      {
+       "pl": "Mój numer zamówienia to …",
+       "de": "Meine Bestellnummer ist die …"
+      },
+      {
+       "pl": "zastanawiać się (nad czymś)",
+       "de": "nachdenken über"
+      },
+      {
+       "pl": "zakupy przez internet",
+       "de": "Onlineshopping",
+       "art": "das"
+      },
+      {
+       "pl": "organizacja",
+       "de": "Organisation",
+       "art": "die",
+       "plural": "Organisationen"
+      },
+      {
+       "pl": "strój; stylizacja",
+       "de": "Outfit",
+       "art": "das",
+       "plural": "Outfits"
+      },
+      {
+       "pl": "paczka",
+       "de": "Paket",
+       "art": "das",
+       "plural": "Pakete"
+      },
+      {
+       "pl": "plakat",
+       "de": "Plakat",
+       "art": "das",
+       "plural": "Plakate"
+      },
+      {
+       "pl": "ulotka reklamowa; folder",
+       "de": "Prospekt",
+       "art": "der",
+       "plural": "Prospekte"
+      },
+      {
+       "pl": "radio i telewizja; radiofonia",
+       "de": "Rundfunk",
+       "art": "der"
+      },
+      {
+       "pl": "witryna sklepowa; wystawa",
+       "de": "Schaufenster",
+       "art": "das",
+       "plural": "Schaufenster"
+      },
+      {
+       "pl": "biżuteria",
+       "de": "Schmuck",
+       "art": "der"
+      },
+      {
+       "pl": "ochrona (np. środowiska, konsumentów)",
+       "de": "Schutz (auch: Umweltschutz, Verbraucherschutz)",
+       "art": "der"
+      },
+      {
+       "pl": "działać na rzecz (czegoś); walczyć o (coś)",
+       "de": "sich einsetzen für"
+      },
+      {
+       "pl": "skandal",
+       "de": "Skandal",
+       "art": "der",
+       "plural": "Skandale"
+      },
+      {
+       "pl": "torba; torebka",
+       "de": "Tasche",
+       "art": "die",
+       "plural": "Taschen"
+      },
+      {
+       "pl": "przekonywać (do czegoś)",
+       "de": "überzeugen von"
+      },
+      {
+       "pl": "wymieniać (np. towar w sklepie)",
+       "de": "umtauschen"
+      },
+      {
+       "pl": "bez opakowania; niezapakowany",
+       "de": "unverpackt",
+       "ex": "Unverpackte Lebensmittel sind umweltfreundlich."
+      },
+      {
+       "pl": "konsument; użytkownik (np. prądu, wody)",
+       "de": "Verbraucher",
+       "art": "der",
+       "plural": "Verbraucher"
+      },
+      {
+       "pl": "konsumentka; użytkowniczka (np. prądu, wody)",
+       "de": "Verbraucherin",
+       "art": "die",
+       "plural": "Verbraucherinnen"
+      },
+      {
+       "pl": "zachowanie (np. zakupowe, konsumenckie)",
+       "de": "Verhalten (auch: Kaufverhalten, Konsumverhalten)",
+       "art": "das"
+      },
+      {
+       "pl": "sprzedawca",
+       "de": "Verkäufer",
+       "art": "der",
+       "plural": "Verkäufer"
+      },
+      {
+       "pl": "sprzedawczyni",
+       "de": "Verkäuferin",
+       "art": "die",
+       "plural": "Verkäuferinnen"
+      },
+      {
+       "pl": "zapakowany",
+       "de": "verpackt"
+      },
+      {
+       "pl": "wysyłka (np. paczek)",
+       "de": "Versand (auch: Paketversand)",
+       "art": "der"
+      },
+      {
+       "pl": "towar",
+       "de": "Ware",
+       "art": "die",
+       "plural": "Waren"
+      },
+      {
+       "pl": "ostrzegać (przed)",
+       "de": "warnen (vor)"
+      },
+      {
+       "pl": "hasło reklamowe",
+       "de": "Werbeslogan",
+       "art": "der",
+       "plural": "Werbeslogans"
+      },
+      {
+       "pl": "reklama",
+       "de": "Werbung",
+       "art": "die",
+       "plural": "Werbungen"
+      },
+      {
+       "pl": "odstąpić (od umowy); odwołać",
+       "de": "widerrufen"
+      },
+      {
+       "pl": "prawo do odstąpienia od umowy",
+       "de": "Widerrufsrecht",
+       "art": "das",
+       "plural": "Widerrufsrechte"
+      },
+      {
+       "pl": "grupa docelowa",
+       "de": "Zielgruppe",
+       "art": "die",
+       "plural": "Zielgruppen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-2",
+   "name": "B1.2",
+   "subtitle": "Einfach gut! Deutsch für die Integration B1.2",
+   "lessons": [
+    {
+     "id": "7",
+     "title": "Niemcy – druga ojczyzna?",
+     "cards": [
+      {
+       "pl": "wysyłać (np. wniosek, list)",
+       "de": "abschicken"
+      },
+      {
+       "pl": "załatwienie; przeprowadzenie (np. formalności)",
+       "de": "Abwicklung",
+       "art": "die"
+      },
+      {
+       "pl": "urzędowy",
+       "de": "amtlich"
+      },
+      {
+       "pl": "uznawać (np. dyplom)",
+       "de": "anerkennen"
+      },
+      {
+       "pl": "uznanie (np. dyplomu)",
+       "de": "Anerkennung",
+       "art": "die"
+      },
+      {
+       "pl": "początek",
+       "de": "Anfang",
+       "art": "der",
+       "plural": "Anfänge"
+      },
+      {
+       "pl": "zaraźliwy",
+       "de": "ansteckend"
+      },
+      {
+       "pl": "wystawiać (np. dokument)",
+       "de": "ausstellen"
+      },
+      {
+       "pl": "rozpatrywanie (np. wniosku); opracowanie",
+       "de": "Bearbeitung",
+       "art": "die",
+       "plural": "Bearbeitungen"
+      },
+      {
+       "pl": "poświadczać (np. kopię); uwierzytelniać",
+       "de": "beglaubigen"
+      },
+      {
+       "pl": "poświadczenie; uwierzytelnienie",
+       "de": "Beglaubigung",
+       "art": "die",
+       "plural": "Beglaubigungen"
+      },
+      {
+       "pl": "znajomy; znajoma",
+       "de": "Bekannte (auch: die Bekannte)",
+       "art": "der",
+       "plural": "Bekannten"
+      },
+      {
+       "pl": "potrzebować",
+       "de": "benötigen"
+      },
+      {
+       "pl": "powoływać (np. na stanowisko)",
+       "de": "berufen"
+      },
+      {
+       "pl": "zaświadczać; potwierdzać na piśmie",
+       "de": "bescheinigen"
+      },
+      {
+       "pl": "mieć swoją kolej; być następnym (w kolejce)",
+       "de": "dran sein"
+      },
+      {
+       "pl": "składać (np. dokumenty, wniosek)",
+       "de": "einreichen"
+      },
+      {
+       "pl": "rozczarowywać",
+       "de": "enttäuschen"
+      },
+      {
+       "pl": "rozczarowanie",
+       "de": "Enttäuschung",
+       "art": "die",
+       "plural": "Enttäuschungen"
+      },
+      {
+       "pl": "otrzymanie (np. listu); odbiór",
+       "de": "Erhalt",
+       "art": "der"
+      },
+      {
+       "pl": "wyjaśnienie; oświadczenie",
+       "de": "Erklärung",
+       "art": "die",
+       "plural": "Erklärungen"
+      },
+      {
+       "pl": "umiejętność; zdolność",
+       "de": "Fähigkeit",
+       "art": "die",
+       "plural": "Fähigkeiten"
+      },
+      {
+       "pl": "wyobraźnia",
+       "de": "Fantasie",
+       "art": "die",
+       "plural": "Fantasien"
+      },
+      {
+       "pl": "formalność",
+       "de": "Formalität",
+       "art": "die",
+       "plural": "Formalitäten"
+      },
+      {
+       "pl": "formalny; oficjalny",
+       "de": "förmlich"
+      },
+      {
+       "pl": "kserokopia",
+       "de": "Fotokopie",
+       "art": "die",
+       "plural": "Fotokopien"
+      },
+      {
+       "pl": "pokój (brak wojny)",
+       "de": "Frieden",
+       "art": "der"
+      },
+      {
+       "pl": "zaświadczenie o niekaralności",
+       "de": "Führungszeugnis",
+       "art": "das",
+       "plural": "Führungszeugnisse"
+      },
+      {
+       "pl": "gwarantować",
+       "de": "garantieren"
+      },
+      {
+       "pl": "myśl",
+       "de": "Gedanke",
+       "art": "der",
+       "plural": "Gedanken"
+      },
+      {
+       "pl": "cierpliwość",
+       "de": "Geduld",
+       "art": "die"
+      },
+      {
+       "pl": "cierpliwy",
+       "de": "geduldig"
+      },
+      {
+       "pl": "wspólna cecha; podobieństwo",
+       "de": "Gemeinsamkeit",
+       "art": "die",
+       "plural": "Gemeinsamkeiten"
+      },
+      {
+       "pl": "zapach",
+       "de": "Geruch",
+       "art": "der",
+       "plural": "Gerüche"
+      },
+      {
+       "pl": "zaświadczenie lekarskie (np. do pracy z żywnością)",
+       "de": "Gesundheitszeugnis",
+       "art": "das",
+       "plural": "Gesundheitszeugnisse"
+      },
+      {
+       "pl": "zapewniać (np. bezpieczeństwo)",
+       "de": "gewährleisten"
+      },
+      {
+       "pl": "często",
+       "de": "häufig"
+      },
+      {
+       "pl": "tęsknota za domem",
+       "de": "Heimweh",
+       "art": "das"
+      },
+      {
+       "pl": "pochodzić (skądś); przychodzić tutaj",
+       "de": "herkommen"
+      },
+      {
+       "pl": "kraj pochodzenia",
+       "de": "Herkunftsland",
+       "art": "das",
+       "plural": "Herkunftsländer"
+      },
+      {
+       "pl": "tu; w to miejsce (dokąd?)",
+       "de": "hierher"
+      },
+      {
+       "pl": "pomocny; uczynny",
+       "de": "hilfsbereit"
+      },
+      {
+       "pl": "tymczasem; w międzyczasie",
+       "de": "inzwischen"
+      },
+      {
+       "pl": "kopia (np. dokumentu)",
+       "de": "Kopie",
+       "art": "die",
+       "plural": "Kopien"
+      },
+      {
+       "pl": "mentalność",
+       "de": "Mentalität",
+       "art": "die",
+       "plural": "Mentalitäten"
+      },
+      {
+       "pl": "zamyślony",
+       "de": "nachdenklich"
+      },
+      {
+       "pl": "pomocnik pielęgniarski; asystent opieki",
+       "de": "Pflegehelfer",
+       "art": "der",
+       "plural": "Pflegehelfer"
+      },
+      {
+       "pl": "pomocnica pielęgniarska; asystentka opieki",
+       "de": "Pflegehelferin",
+       "art": "die",
+       "plural": "Pflegehelferinnen"
+      },
+      {
+       "pl": "pracownik opieki (np. pielęgniarz, opiekunka)",
+       "de": "Pflegekraft",
+       "art": "die",
+       "plural": "Pflegekräfte"
+      },
+      {
+       "pl": "rząd; kolejność; seria",
+       "de": "Reihe",
+       "art": "die",
+       "plural": "Reihen"
+      },
+      {
+       "pl": "urzędnik prowadzący sprawę; referent",
+       "de": "Sachbearbeiter",
+       "art": "der",
+       "plural": "Sachbearbeiter"
+      },
+      {
+       "pl": "urzędniczka prowadząca sprawę; referentka",
+       "de": "Sachbearbeiterin",
+       "art": "die",
+       "plural": "Sachbearbeiterinnen"
+      },
+      {
+       "pl": "dowiadywać się; zasięgać informacji",
+       "de": "sich erkundigen"
+      },
+      {
+       "pl": "dobrze się czuć (np. w nowym miejscu)",
+       "de": "sich wohlfühlen"
+      },
+      {
+       "pl": "zaświadczenie o znajomości języka",
+       "de": "Sprachnachweis",
+       "art": "der",
+       "plural": "Sprachnachweise"
+      },
+      {
+       "pl": "zgadzać się; być zgodnym (z czymś)",
+       "de": "übereinstimmen"
+      },
+      {
+       "pl": "przeszczęśliwy",
+       "de": "überglücklich"
+      },
+      {
+       "pl": "tłumaczyć (np. tekst)",
+       "de": "übersetzen"
+      },
+      {
+       "pl": "tłumaczenie",
+       "de": "Übersetzung",
+       "art": "die",
+       "plural": "Übersetzungen"
+      },
+      {
+       "pl": "biuro tłumaczeń",
+       "de": "Übersetzungsbüro",
+       "art": "das",
+       "plural": "Übersetzungsbüros"
+      },
+      {
+       "pl": "niecierpliwy",
+       "de": "ungeduldig"
+      },
+      {
+       "pl": "tęsknić (za kimś, czymś)",
+       "de": "vermissen"
+      },
+      {
+       "pl": "potępiać; skazywać",
+       "de": "verurteilen"
+      },
+      {
+       "pl": "prawdziwy",
+       "de": "wahr"
+      },
+      {
+       "pl": "iść dalej; toczyć się dalej",
+       "de": "weitergehen"
+      },
+      {
+       "pl": "cel",
+       "de": "Ziel",
+       "art": "das",
+       "plural": "Ziele"
+      },
+      {
+       "pl": "szybki; sprawny",
+       "de": "zügig"
+      },
+      {
+       "pl": "zestawiać; kompletować (np. dokumenty)",
+       "de": "zusammenstellen"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "title": "Nowe miejsce pracy",
+     "cards": [
+      {
+       "pl": "zależny (od kogoś, czegoś)",
+       "de": "abhängig"
+      },
+      {
+       "pl": "ukończyć (np. kurs, studia); odbyć (np. praktykę)",
+       "de": "absolvieren"
+      },
+      {
+       "pl": "kierownik działu",
+       "de": "Abteilungsleiter",
+       "art": "der",
+       "plural": "Abteilungsleiter"
+      },
+      {
+       "pl": "kierowniczka działu",
+       "de": "Abteilungsleiterin",
+       "art": "die",
+       "plural": "Abteilungsleiterinnen"
+      },
+      {
+       "pl": "urozmaicony; różnorodny",
+       "de": "abwechslungsreich"
+      },
+      {
+       "pl": "opiekun osób starszych",
+       "de": "Altenpfleger",
+       "art": "der",
+       "plural": "Altenpfleger"
+      },
+      {
+       "pl": "opiekunka osób starszych",
+       "de": "Altenpflegerin",
+       "art": "die",
+       "plural": "Altenpflegerinnen"
+      },
+      {
+       "pl": "załącznik (np. do listu); instalacja",
+       "de": "Anlage",
+       "art": "die",
+       "plural": "Anlagen"
+      },
+      {
+       "pl": "przyjęcie (np. przesyłki, oferty); założenie",
+       "de": "Annahme",
+       "art": "die",
+       "plural": "Annahmen"
+      },
+      {
+       "pl": "zaliczać; uwzględniać (np. doświadczenie)",
+       "de": "anrechnen"
+      },
+      {
+       "pl": "zatrudnienie (np. na etat)",
+       "de": "Anstellung",
+       "art": "die",
+       "plural": "Anstellungen"
+      },
+      {
+       "pl": "miejsce pracy",
+       "de": "Arbeitsstelle",
+       "art": "die",
+       "plural": "Arbeitsstellen"
+      },
+      {
+       "pl": "sposób pracy",
+       "de": "Arbeitsweise",
+       "art": "die",
+       "plural": "Arbeitsweisen"
+      },
+      {
+       "pl": "czas pracy; godziny pracy",
+       "de": "Arbeitszeit",
+       "art": "die",
+       "plural": "Arbeitszeiten"
+      },
+      {
+       "pl": "asystowanie; stanowisko asystenta",
+       "de": "Assistenz",
+       "art": "die"
+      },
+      {
+       "pl": "podział",
+       "de": "Aufteilung",
+       "art": "die",
+       "plural": "Aufteilungen"
+      },
+      {
+       "pl": "wyciąg (np. z konta); fragment",
+       "de": "Auszug",
+       "art": "der",
+       "plural": "Auszüge"
+      },
+      {
+       "pl": "licencjat (tytuł, studia I stopnia)",
+       "de": "Bachelor",
+       "art": "der",
+       "plural": "Bachelors"
+      },
+      {
+       "pl": "władać (np. językiem); biegle znać",
+       "de": "beherrschen"
+      },
+      {
+       "pl": "załączać (np. do listu)",
+       "de": "beilegen"
+      },
+      {
+       "pl": "nazwa zawodu",
+       "de": "Berufsbezeichnung",
+       "art": "die",
+       "plural": "Berufsbezeichnungen"
+      },
+      {
+       "pl": "doświadczenie zawodowe",
+       "de": "Berufserfahrung",
+       "art": "die",
+       "plural": "Berufserfahrungen"
+      },
+      {
+       "pl": "życie zawodowe",
+       "de": "Berufsleben",
+       "art": "das"
+      },
+      {
+       "pl": "ekonomika przedsiębiorstwa; zarządzanie (kierunek)",
+       "de": "Betriebswirtschaft",
+       "art": "die"
+      },
+      {
+       "pl": "oceniać",
+       "de": "beurteilen"
+      },
+      {
+       "pl": "list motywacyjny",
+       "de": "Bewerbungsschreiben",
+       "art": "das",
+       "plural": "Bewerbungsschreiben"
+      },
+      {
+       "pl": "księgowy z uprawnieniami do sporządzania bilansów",
+       "de": "Bilanzbuchhalter",
+       "art": "der",
+       "plural": "Bilanzbuchhalter"
+      },
+      {
+       "pl": "księgowa z uprawnieniami do sporządzania bilansów",
+       "de": "Bilanzbuchhalterin",
+       "art": "die",
+       "plural": "Bilanzbuchhalterinnen"
+      },
+      {
+       "pl": "dotychczas; do tej pory",
+       "de": "bisher"
+      },
+      {
+       "pl": "papier listowy (np. firmowy)",
+       "de": "Briefpapier",
+       "art": "das"
+      },
+      {
+       "pl": "materiały biurowe",
+       "de": "Büromaterial",
+       "art": "das",
+       "plural": "Büromaterialien"
+      },
+      {
+       "pl": "godziny otwarcia biura",
+       "de": "Bürozeit",
+       "art": "die",
+       "plural": "Bürozeiten"
+      },
+      {
+       "pl": "obsługa gastronomiczna (np. imprez)",
+       "de": "Catering",
+       "art": "das"
+      },
+      {
+       "pl": "obok; oprócz tego",
+       "de": "daneben"
+      },
+      {
+       "pl": "samodzielny; na własną odpowiedzialność",
+       "de": "eigenverantwortlich"
+      },
+      {
+       "pl": "wpływać (np. o poczcie, zamówieniach)",
+       "de": "eingehen"
+      },
+      {
+       "pl": "zapisywać (się) (np. na kurs, studia)",
+       "de": "(sich) einschreiben"
+      },
+      {
+       "pl": "data rozpoczęcia pracy",
+       "de": "Eintrittsdatum",
+       "art": "das",
+       "plural": "Eintrittsdaten"
+      },
+      {
+       "pl": "recepcja; przyjęcie (gości)",
+       "de": "Empfang",
+       "art": "der",
+       "plural": "Empfänge"
+      },
+      {
+       "pl": "przyjmować (gości); odbierać",
+       "de": "empfangen"
+      },
+      {
+       "pl": "anglojęzyczny",
+       "de": "englischsprachig"
+      },
+      {
+       "pl": "wywnioskować (np. z tekstu); pobrać (z czegoś)",
+       "de": "entnehmen"
+      },
+      {
+       "pl": "sporządzenie; tworzenie (np. dokumentu)",
+       "de": "Erstellung",
+       "art": "die"
+      },
+      {
+       "pl": "farbować (np. włosy)",
+       "de": "färben"
+      },
+      {
+       "pl": "faks",
+       "de": "Fax",
+       "art": "das",
+       "plural": "Faxe"
+      },
+      {
+       "pl": "stałe zatrudnienie (na czas nieokreślony)",
+       "de": "Festanstellung",
+       "art": "die",
+       "plural": "Festanstellungen"
+      },
+      {
+       "pl": "ustalać",
+       "de": "festlegen"
+      },
+      {
+       "pl": "finansowy",
+       "de": "finanziell"
+      },
+      {
+       "pl": "finanse (dziedzina)",
+       "de": "Finanzwesen",
+       "art": "das"
+      },
+      {
+       "pl": "siedziba firmy",
+       "de": "Firmensitz",
+       "art": "der",
+       "plural": "Firmensitze"
+      },
+      {
+       "pl": "płynnie (np. mówić po niemiecku)",
+       "de": "fließend"
+      },
+      {
+       "pl": "suszarka do włosów",
+       "de": "Föhn",
+       "art": "der",
+       "plural": "Föhne"
+      },
+      {
+       "pl": "żądać; wymagać",
+       "de": "fordern"
+      },
+      {
+       "pl": "sformułowanie",
+       "de": "Formulierung",
+       "art": "die",
+       "plural": "Formulierungen"
+      },
+      {
+       "pl": "szkolenie; doskonalenie zawodowe",
+       "de": "Fortbildung",
+       "art": "die",
+       "plural": "Fortbildungen"
+      },
+      {
+       "pl": "fryzura",
+       "de": "Frisur",
+       "art": "die",
+       "plural": "Frisuren"
+      },
+      {
+       "pl": "oczekiwania płacowe",
+       "de": "Gehaltsvorstellung",
+       "art": "die",
+       "plural": "Gehaltsvorstellungen"
+      },
+      {
+       "pl": "dyrektor zarządzający; prezes firmy",
+       "de": "Geschäftsführer",
+       "art": "der",
+       "plural": "Geschäftsführer"
+      },
+      {
+       "pl": "dyrektor zarządzająca; prezeska firmy",
+       "de": "Geschäftsführerin",
+       "art": "die",
+       "plural": "Geschäftsführerinnen"
+      },
+      {
+       "pl": "zarząd; kierownictwo firmy",
+       "de": "Geschäftsführung",
+       "art": "die",
+       "plural": "Geschäftsführungen"
+      },
+      {
+       "pl": "jednocześnie",
+       "de": "gleichzeitig"
+      },
+      {
+       "pl": "działanie; czyn",
+       "de": "Handlung",
+       "art": "die",
+       "plural": "Handlungen"
+      },
+      {
+       "pl": "wyzwanie",
+       "de": "Herausforderung",
+       "art": "die",
+       "plural": "Herausforderungen"
+      },
+      {
+       "pl": "indywidualny",
+       "de": "individuell"
+      },
+      {
+       "pl": "o tyle; pod tym względem",
+       "de": "insofern"
+      },
+      {
+       "pl": "wewnętrzny",
+       "de": "intern"
+      },
+      {
+       "pl": "nazwa stanowiska",
+       "de": "Jobbezeichnung",
+       "art": "die",
+       "plural": "Jobbezeichnungen"
+      },
+      {
+       "pl": "grzebień",
+       "de": "Kamm",
+       "art": "der",
+       "plural": "Kämme"
+      },
+      {
+       "pl": "umiejętności komunikacyjne",
+       "de": "Kommunikationsstärke",
+       "art": "die"
+      },
+      {
+       "pl": "komunikatywny",
+       "de": "kommunikativ"
+      },
+      {
+       "pl": "sala konferencyjna",
+       "de": "Konferenzraum",
+       "art": "der",
+       "plural": "Konferenzräume"
+      },
+      {
+       "pl": "dane kontaktowe",
+       "de": "Kontaktdaten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "adekwatny do wyników (np. o wynagrodzeniu)",
+       "de": "leistungsgerecht"
+      },
+      {
+       "pl": "kierować; prowadzić",
+       "de": "leiten"
+      },
+      {
+       "pl": "menedżer",
+       "de": "Manager",
+       "art": "der",
+       "plural": "Manager"
+      },
+      {
+       "pl": "menedżerka",
+       "de": "Managerin",
+       "art": "die",
+       "plural": "Managerinnen"
+      },
+      {
+       "pl": "budowa maszyn (dziedzina)",
+       "de": "Maschinenbau",
+       "art": "der"
+      },
+      {
+       "pl": "poradzić sobie (z czymś)",
+       "de": "meistern"
+      },
+      {
+       "pl": "milioner",
+       "de": "Millionär",
+       "art": "der",
+       "plural": "Millionäre"
+      },
+      {
+       "pl": "milionerka",
+       "de": "Millionärin",
+       "art": "die",
+       "plural": "Millionärinnen"
+      },
+      {
+       "pl": "średniej wielkości (o firmie)",
+       "de": "mittelständisch"
+      },
+      {
+       "pl": "po tym, jak",
+       "de": "nachdem"
+      },
+      {
+       "pl": "poziom",
+       "de": "Niveau",
+       "art": "das",
+       "plural": "Niveaus"
+      },
+      {
+       "pl": "oryginał",
+       "de": "Original",
+       "art": "das",
+       "plural": "Originale"
+      },
+      {
+       "pl": "komputer osobisty",
+       "de": "PC",
+       "art": "der",
+       "plural": "PCs"
+      },
+      {
+       "pl": "skrzynka odbiorcza",
+       "de": "Posteingang",
+       "art": "der",
+       "plural": "Posteingänge"
+      },
+      {
+       "pl": "okres próbny",
+       "de": "Probezeit",
+       "art": "die",
+       "plural": "Probezeiten"
+      },
+      {
+       "pl": "kwalifikacja",
+       "de": "Qualifikation",
+       "art": "die",
+       "plural": "Qualifikationen"
+      },
+      {
+       "pl": "regulować; załatwiać",
+       "de": "regeln"
+      },
+      {
+       "pl": "kierownik sprzedaży",
+       "de": "Sales Manager",
+       "art": "der",
+       "plural": "Sales Manager"
+      },
+      {
+       "pl": "kierowniczka sprzedaży",
+       "de": "Sales Managerin",
+       "art": "die",
+       "plural": "Sales Managerinnen"
+      },
+      {
+       "pl": "ciąć; strzyc",
+       "de": "schneiden"
+      },
+      {
+       "pl": "pismo (oficjalne)",
+       "de": "Schreiben",
+       "art": "das",
+       "plural": "Schreiben"
+      },
+      {
+       "pl": "od tego czasu; odkąd",
+       "de": "seitdem"
+      },
+      {
+       "pl": "osoba samozatrudniona; przedsiębiorca",
+       "de": "Selbstständige (auch: die Selbstständige)",
+       "art": "der",
+       "plural": "Selbstständigen"
+      },
+      {
+       "pl": "wysyłać; nadawać (np. program)",
+       "de": "senden"
+      },
+      {
+       "pl": "dom seniora",
+       "de": "Seniorenheim",
+       "art": "das",
+       "plural": "Seniorenheime"
+      },
+      {
+       "pl": "zajmować się; troszczyć się (o kogoś, coś)",
+       "de": "sich kümmern (um)"
+      },
+      {
+       "pl": "specjalizować się (w czymś)",
+       "de": "sich spezialisieren (auf)"
+      },
+      {
+       "pl": "umawiać się",
+       "de": "sich verabreden"
+      },
+      {
+       "pl": "o ile; na tyle, na ile",
+       "de": "soweit"
+      },
+      {
+       "pl": "potrawa; danie",
+       "de": "Speise",
+       "art": "die",
+       "plural": "Speisen"
+      },
+      {
+       "pl": "ogłoszenie pracy",
+       "de": "Stellenanzeige",
+       "art": "die",
+       "plural": "Stellenanzeigen"
+      },
+      {
+       "pl": "doradca podatkowy",
+       "de": "Steuerberater",
+       "art": "der",
+       "plural": "Steuerberater"
+      },
+      {
+       "pl": "biuro doradztwa podatkowego",
+       "de": "Steuerberatungsbüro",
+       "art": "das",
+       "plural": "Steuerberatungsbüros"
+      },
+      {
+       "pl": "umiejętność pracy w zespole",
+       "de": "Teamfähigkeit",
+       "art": "die"
+      },
+      {
+       "pl": "telekomunikacja",
+       "de": "Telekommunikation",
+       "art": "die"
+      },
+      {
+       "pl": "terminarz; kalendarz spotkań",
+       "de": "Terminkalender",
+       "art": "der",
+       "plural": "Terminkalender"
+      },
+      {
+       "pl": "z długą tradycją",
+       "de": "traditionsreich"
+      },
+      {
+       "pl": "nadgodzina",
+       "de": "Überstunde",
+       "art": "die",
+       "plural": "Überstunden"
+      },
+      {
+       "pl": "kontakt; obchodzenie się (z kimś, czymś)",
+       "de": "Umgang",
+       "art": "der"
+      },
+      {
+       "pl": "przekwalifikowanie (się)",
+       "de": "Umschulung",
+       "art": "die",
+       "plural": "Umschulungen"
+      },
+      {
+       "pl": "na czas nieokreślony; bezterminowy",
+       "de": "unbefristet"
+      },
+      {
+       "pl": "przedsiębiorstwo; firma",
+       "de": "Unternehmen",
+       "art": "das",
+       "plural": "Unternehmen"
+      },
+      {
+       "pl": "dzień urlopu",
+       "de": "Urlaubstag",
+       "art": "der",
+       "plural": "Urlaubstage"
+      },
+      {
+       "pl": "wynagrodzenie",
+       "de": "Vergütung",
+       "art": "die",
+       "plural": "Vergütungen"
+      },
+      {
+       "pl": "wzmocnienie (np. zespołu)",
+       "de": "Verstärkung",
+       "art": "die",
+       "plural": "Verstärkungen"
+      },
+      {
+       "pl": "pomóc (komuś, np. rozwiązać problem)",
+       "de": "weiterhelfen"
+      },
+      {
+       "pl": "przekazanie dalej (np. wiadomości)",
+       "de": "Weiterleitung",
+       "art": "die",
+       "plural": "Weiterleitungen"
+      },
+      {
+       "pl": "narzędzie",
+       "de": "Werkzeug",
+       "art": "das",
+       "plural": "Werkzeuge"
+      },
+      {
+       "pl": "czarować; wyczarować",
+       "de": "zaubern"
+      },
+      {
+       "pl": "czasowy; pod względem czasu",
+       "de": "zeitlich"
+      },
+      {
+       "pl": "moment; chwila",
+       "de": "Zeitpunkt",
+       "art": "der",
+       "plural": "Zeitpunkte"
+      },
+      {
+       "pl": "dodatkowy; dodatkowo",
+       "de": "zusätzlich"
+      },
+      {
+       "pl": "dodatkowa kwalifikacja",
+       "de": "Zusatzqualifikation",
+       "art": "die",
+       "plural": "Zusatzqualifikationen"
+      },
+      {
+       "pl": "niezawodność; rzetelność",
+       "de": "Zuverlässigkeit",
+       "art": "die"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "title": "Codzienność w biurze",
+     "cards": [
+      {
+       "pl": "wyłączać (kręcąc, np. wodę, gaz, ogrzewanie)",
+       "de": "abdrehen"
+      },
+      {
+       "pl": "wpinać (do segregatora)",
+       "de": "abheften"
+      },
+      {
+       "pl": "jednak; aczkolwiek",
+       "de": "allerdings"
+      },
+      {
+       "pl": "zapalać; włączać (np. światło – potocznie)",
+       "de": "anmachen"
+      },
+      {
+       "pl": "oglądać; przyglądać się",
+       "de": "ansehen"
+      },
+      {
+       "pl": "odkręcać (np. kran, ogrzewanie)",
+       "de": "aufdrehen"
+      },
+      {
+       "pl": "otwierać",
+       "de": "aufmachen"
+      },
+      {
+       "pl": "wyłączać (urządzenie)",
+       "de": "ausschalten"
+      },
+      {
+       "pl": "wysypiać się",
+       "de": "ausschlafen"
+      },
+      {
+       "pl": "sala spotkań",
+       "de": "Besprechungszimmer",
+       "art": "das",
+       "plural": "Besprechungszimmer"
+      },
+      {
+       "pl": "codzienność w biurze",
+       "de": "Büroalltag",
+       "art": "der"
+      },
+      {
+       "pl": "asystent biura",
+       "de": "Büroassistent",
+       "art": "der",
+       "plural": "Büroassistenten"
+      },
+      {
+       "pl": "asystentka biura",
+       "de": "Büroassistentin",
+       "art": "die",
+       "plural": "Büroassistentinnen"
+      },
+      {
+       "pl": "pomieszczenie biurowe",
+       "de": "Büroraum",
+       "art": "der",
+       "plural": "Büroräume"
+      },
+      {
+       "pl": "usługa",
+       "de": "Dienstleistung",
+       "art": "die",
+       "plural": "Dienstleistungen"
+      },
+      {
+       "pl": "w środku; wewnątrz",
+       "de": "drinnen"
+      },
+      {
+       "pl": "włączać (urządzenie)",
+       "de": "einschalten"
+      },
+      {
+       "pl": "koszty energii (ogółem: prąd, ogrzewanie itd.)",
+       "de": "Energiekosten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "marnowanie energii",
+       "de": "Energieverschwendung",
+       "art": "die"
+      },
+      {
+       "pl": "rzemieślnik; fachowiec",
+       "de": "Handwerker",
+       "art": "der",
+       "plural": "Handwerker"
+      },
+      {
+       "pl": "rzemieślniczka; fachowiec (kobieta)",
+       "de": "Handwerkerin",
+       "art": "die",
+       "plural": "Handwerkerinnen"
+      },
+      {
+       "pl": "koszty ogrzewania",
+       "de": "Heizkosten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "przez to, że; poprzez (zrobienie czegoś)",
+       "de": "indem"
+      },
+      {
+       "pl": "uchylać (np. okno); przechylać",
+       "de": "kippen"
+      },
+      {
+       "pl": "król",
+       "de": "König",
+       "art": "der",
+       "plural": "Könige"
+      },
+      {
+       "pl": "królowa",
+       "de": "Königin",
+       "art": "die",
+       "plural": "Königinnen"
+      },
+      {
+       "pl": "kserokopiarka",
+       "de": "Kopierer",
+       "art": "der",
+       "plural": "Kopierer"
+      },
+      {
+       "pl": "długoterminowy; na dłuższą metę",
+       "de": "langfristig"
+      },
+      {
+       "pl": "wielokrotnie; kilka razy",
+       "de": "mehrmals"
+      },
+      {
+       "pl": "milion",
+       "de": "Million",
+       "art": "die",
+       "plural": "Millionen"
+      },
+      {
+       "pl": "myśleć samodzielnie; wykazywać inicjatywę",
+       "de": "mitdenken"
+      },
+      {
+       "pl": "otwarty",
+       "de": "offen"
+      },
+      {
+       "pl": "prywatny numer (telefonu)",
+       "de": "Privatnummer",
+       "art": "die",
+       "plural": "Privatnummern"
+      },
+      {
+       "pl": "golić (się)",
+       "de": "(sich) rasieren"
+      },
+      {
+       "pl": "firma sprzątająca",
+       "de": "Reinigungsfirma",
+       "art": "die",
+       "plural": "Reinigungsfirmen"
+      },
+      {
+       "pl": "umowa na sprzątanie",
+       "de": "Reinigungsvertrag",
+       "art": "der",
+       "plural": "Reinigungsverträge"
+      },
+      {
+       "pl": "obniżać",
+       "de": "senken"
+      },
+      {
+       "pl": "wściekły (potocznie)",
+       "de": "stinksauer"
+      },
+      {
+       "pl": "prąd",
+       "de": "Strom",
+       "art": "der"
+      },
+      {
+       "pl": "dostawca prądu",
+       "de": "Stromanbieter",
+       "art": "der",
+       "plural": "Stromanbieter"
+      },
+      {
+       "pl": "koszty prądu",
+       "de": "Stromkosten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "kapać",
+       "de": "tropfen"
+      },
+      {
+       "pl": "przekazywać (coś komuś)",
+       "de": "übergeben"
+      },
+      {
+       "pl": "niepotrzebny; zbędny",
+       "de": "unnötig"
+      },
+      {
+       "pl": "zużycie",
+       "de": "Verbrauch",
+       "art": "der"
+      },
+      {
+       "pl": "marnować",
+       "de": "verschwenden"
+      },
+      {
+       "pl": "koniec umowy",
+       "de": "Vertragsende",
+       "art": "das"
+      },
+      {
+       "pl": "numer umowy",
+       "de": "Vertragsnummer",
+       "art": "die",
+       "plural": "Vertragsnummern"
+      },
+      {
+       "pl": "ciepło",
+       "de": "Wärme",
+       "art": "die"
+      },
+      {
+       "pl": "kran",
+       "de": "Wasserhahn",
+       "art": "der",
+       "plural": "Wasserhähne"
+      },
+      {
+       "pl": "sposób",
+       "de": "Weise",
+       "art": "die",
+       "plural": "Weisen"
+      },
+      {
+       "pl": "zakręcać (np. kran)",
+       "de": "zudrehen"
+      },
+      {
+       "pl": "zamykać",
+       "de": "zumachen"
+      },
+      {
+       "pl": "współpraca",
+       "de": "Zusammenarbeit",
+       "art": "die"
+      },
+      {
+       "pl": "współpracować",
+       "de": "zusammenarbeiten"
+      }
+     ]
+    },
+    {
+     "id": "10",
+     "title": "Zdrowe odżywianie",
+     "cards": [
+      {
+       "pl": "chudnąć",
+       "de": "abnehmen"
+      },
+      {
+       "pl": "zwracać uwagę (na coś); uważać",
+       "de": "achten (auf)"
+      },
+      {
+       "pl": "alergia",
+       "de": "Allergie",
+       "art": "die",
+       "plural": "Allergien"
+      },
+      {
+       "pl": "uczulony; alergiczny",
+       "de": "allergisch"
+      },
+      {
+       "pl": "uprawa",
+       "de": "Anbau",
+       "art": "der"
+      },
+      {
+       "pl": "zrównoważony (np. o diecie)",
+       "de": "ausgewogen"
+      },
+      {
+       "pl": "wypróbować",
+       "de": "ausprobieren"
+      },
+      {
+       "pl": "budzący wątpliwości; niepokojący",
+       "de": "bedenklich"
+      },
+      {
+       "pl": "warunek",
+       "de": "Bedingung",
+       "art": "die",
+       "plural": "Bedingungen"
+      },
+      {
+       "pl": "twierdzić",
+       "de": "behaupten"
+      },
+      {
+       "pl": "praca zawodowa",
+       "de": "Berufstätigkeit",
+       "art": "die"
+      },
+      {
+       "pl": "ludność",
+       "de": "Bevölkerung",
+       "art": "die"
+      },
+      {
+       "pl": "świadomy; świadomie",
+       "de": "bewusst"
+      },
+      {
+       "pl": "ekologiczny (o żywności)",
+       "de": "bio (biologisch)"
+      },
+      {
+       "pl": "produkt ekologiczny",
+       "de": "Bioprodukt",
+       "art": "das",
+       "plural": "Bioprodukte"
+      },
+      {
+       "pl": "tylko; jedynie",
+       "de": "bloß"
+      },
+      {
+       "pl": "diabetyk",
+       "de": "Diabetiker",
+       "art": "der",
+       "plural": "Diabetiker"
+      },
+      {
+       "pl": "diabetyczka",
+       "de": "Diabetikerin",
+       "art": "die",
+       "plural": "Diabetikerinnen"
+      },
+      {
+       "pl": "kebab",
+       "de": "Döner",
+       "art": "der",
+       "plural": "Döner"
+      },
+      {
+       "pl": "przeciętny; średnio",
+       "de": "durchschnittlich"
+      },
+      {
+       "pl": "dochód",
+       "de": "Einkommen",
+       "art": "das",
+       "plural": "Einkommen"
+      },
+      {
+       "pl": "jednostronny; mało urozmaicony (np. o diecie)",
+       "de": "einseitig"
+      },
+      {
+       "pl": "białko",
+       "de": "Eiweiß",
+       "art": "das",
+       "plural": "Eiweiße"
+      },
+      {
+       "pl": "rozpoznawać",
+       "de": "erkennen"
+      },
+      {
+       "pl": "odżywianie; sposób żywienia",
+       "de": "Ernährung",
+       "art": "die"
+      },
+      {
+       "pl": "osoba jedząca (np. dobry jadek, niejadek)",
+       "de": "Esser",
+       "art": "der",
+       "plural": "Esser"
+      },
+      {
+       "pl": "osoba jedząca (kobieta)",
+       "de": "Esserin",
+       "art": "die",
+       "plural": "Esserinnen"
+      },
+      {
+       "pl": "danie gotowe",
+       "de": "Fertiggericht",
+       "art": "das",
+       "plural": "Fertiggerichte"
+      },
+      {
+       "pl": "tłusty",
+       "de": "fett"
+      },
+      {
+       "pl": "szybki; szybko (potocznie)",
+       "de": "fix"
+      },
+      {
+       "pl": "bez mięsa (np. dzień bez mięsa)",
+       "de": "fleischfrei"
+      },
+      {
+       "pl": "bezmięsny (np. o diecie, posiłku)",
+       "de": "fleischlos"
+      },
+      {
+       "pl": "krąg przyjaciół",
+       "de": "Freundeskreis",
+       "art": "der",
+       "plural": "Freundeskreise"
+      },
+      {
+       "pl": "frustracja (potocznie)",
+       "de": "Frust",
+       "art": "der"
+      },
+      {
+       "pl": "straszny; okropny",
+       "de": "furchtbar"
+      },
+      {
+       "pl": "danie (np. pierwsze, drugie)",
+       "de": "Gang",
+       "art": "der",
+       "plural": "Gänge"
+      },
+      {
+       "pl": "sprzedawca warzyw",
+       "de": "Gemüsehändler",
+       "art": "der",
+       "plural": "Gemüsehändler"
+      },
+      {
+       "pl": "sprzedawczyni warzyw",
+       "de": "Gemüsehändlerin",
+       "art": "die",
+       "plural": "Gemüsehändlerinnen"
+      },
+      {
+       "pl": "smak",
+       "de": "Geschmack",
+       "art": "der",
+       "plural": "Geschmäcker"
+      },
+      {
+       "pl": "zboże",
+       "de": "Getreide",
+       "art": "das"
+      },
+      {
+       "pl": "bezglutenowy",
+       "de": "glutenfrei"
+      },
+      {
+       "pl": "zasadniczo; w zasadzie",
+       "de": "grundsätzlich"
+      },
+      {
+       "pl": "pszenica twarda (durum)",
+       "de": "Hartweizen",
+       "art": "der"
+      },
+      {
+       "pl": "orzech laskowy",
+       "de": "Haselnuss",
+       "art": "die",
+       "plural": "Haselnüsse"
+      },
+      {
+       "pl": "główny powód",
+       "de": "Hauptgrund",
+       "art": "der",
+       "plural": "Hauptgründe"
+      },
+      {
+       "pl": "roślina strączkowa",
+       "de": "Hülsenfrucht",
+       "art": "die",
+       "plural": "Hülsenfrüchte"
+      },
+      {
+       "pl": "przemysłowy",
+       "de": "industriell"
+      },
+      {
+       "pl": "instytucja",
+       "de": "Institution",
+       "art": "die",
+       "plural": "Institutionen"
+      },
+      {
+       "pl": "jakieś; jakiekolwiek",
+       "de": "irgendwelche"
+      },
+      {
+       "pl": "ktoś; ktokolwiek",
+       "de": "irgendwer"
+      },
+      {
+       "pl": "książka kucharska",
+       "de": "Kochbuch",
+       "art": "das",
+       "plural": "Kochbücher"
+      },
+      {
+       "pl": "kulinarny",
+       "de": "kulinarisch"
+      },
+      {
+       "pl": "bez laktozy",
+       "de": "laktosefrei"
+      },
+      {
+       "pl": "humor; nastrój",
+       "de": "Laune",
+       "art": "die",
+       "plural": "Launen"
+      },
+      {
+       "pl": "cierpieć",
+       "de": "leiden"
+      },
+      {
+       "pl": "przemysłowa hodowla zwierząt",
+       "de": "Massentierhaltung",
+       "art": "die"
+      },
+      {
+       "pl": "laktoza; cukier mlekowy",
+       "de": "Milchzucker",
+       "art": "der"
+      },
+      {
+       "pl": "moralny; moralnie",
+       "de": "moralisch"
+      },
+      {
+       "pl": "składnik odżywczy",
+       "de": "Nährstoff",
+       "art": "der",
+       "plural": "Nährstoffe"
+      },
+      {
+       "pl": "artykuł spożywczy; żywność",
+       "de": "Nahrungsmittel",
+       "art": "das",
+       "plural": "Nahrungsmittel"
+      },
+      {
+       "pl": "przy okazji; na marginesie",
+       "de": "nebenbei"
+      },
+      {
+       "pl": "orzech",
+       "de": "Nuss",
+       "art": "die",
+       "plural": "Nüsse"
+      },
+      {
+       "pl": "prezentować; przedstawiać",
+       "de": "präsentieren"
+      },
+      {
+       "pl": "bezproblemowy; bez problemu",
+       "de": "problemlos"
+      },
+      {
+       "pl": "twaróg",
+       "de": "Quark",
+       "art": "der"
+      },
+      {
+       "pl": "zmniejszać; ograniczać",
+       "de": "reduzieren"
+      },
+      {
+       "pl": "nabrać nawyku; przyzwyczaić się (do czegoś)",
+       "de": "sich angewöhnen"
+      },
+      {
+       "pl": "zajmować się (czymś) dogłębnie; konfrontować się (z czymś)",
+       "de": "sich auseinandersetzen (mit)"
+      },
+      {
+       "pl": "badanie (naukowe)",
+       "de": "Studie",
+       "art": "die",
+       "plural": "Studien"
+      },
+      {
+       "pl": "mrożona pizza",
+       "de": "Tiefkühlpizza",
+       "art": "die",
+       "plural": "Tiefkühlpizzen"
+      },
+      {
+       "pl": "zwierzęcy; pochodzenia zwierzęcego",
+       "de": "tierisch"
+      },
+      {
+       "pl": "trend; moda",
+       "de": "Trend",
+       "art": "der",
+       "plural": "Trends"
+      },
+      {
+       "pl": "przekonywać",
+       "de": "überzeugen"
+      },
+      {
+       "pl": "wegański",
+       "de": "vegan"
+      },
+      {
+       "pl": "weganin",
+       "de": "Veganer",
+       "art": "der",
+       "plural": "Veganer"
+      },
+      {
+       "pl": "weganka",
+       "de": "Veganerin",
+       "art": "die",
+       "plural": "Veganerinnen"
+      },
+      {
+       "pl": "do pogodzenia; zgodny (z czymś)",
+       "de": "vereinbar"
+      },
+      {
+       "pl": "zaopatrywać; dostarczać (np. organizmowi składników)",
+       "de": "versorgen"
+      },
+      {
+       "pl": "dobrze znosić; tolerować (np. jedzenie)",
+       "de": "vertragen"
+      },
+      {
+       "pl": "spożycie",
+       "de": "Verzehr",
+       "art": "der"
+      },
+      {
+       "pl": "rezygnować (z czegoś)",
+       "de": "verzichten (auf)"
+      },
+      {
+       "pl": "przechodzić obok; wpadać (do kogoś)",
+       "de": "vorbeigehen"
+      },
+      {
+       "pl": "wartość",
+       "de": "Wert",
+       "art": "der",
+       "plural": "Werte"
+      },
+      {
+       "pl": "kiełbasa; wędlina",
+       "de": "Wurst",
+       "art": "die",
+       "plural": "Würste"
+      },
+      {
+       "pl": "brak czasu",
+       "de": "Zeitmangel",
+       "art": "der"
+      },
+      {
+       "pl": "artykuł prasowy",
+       "de": "Zeitungsbericht",
+       "art": "der",
+       "plural": "Zeitungsberichte"
+      },
+      {
+       "pl": "przypadkowo; przypadkiem",
+       "de": "zufällig"
+      },
+      {
+       "pl": "tyć",
+       "de": "zunehmen"
+      },
+      {
+       "pl": "dodatek do żywności",
+       "de": "Zusatzstoff",
+       "art": "der",
+       "plural": "Zusatzstoffe"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "title": "Dobrze ubezpieczeni!",
+     "cards": [
+      {
+       "pl": "pokrywać (np. szkody); obejmować",
+       "de": "abdecken"
+      },
+      {
+       "pl": "celowo; umyślnie",
+       "de": "absichtlich"
+      },
+      {
+       "pl": "potrącić (np. pieszego); najechać (na coś)",
+       "de": "anfahren"
+      },
+      {
+       "pl": "lekarski",
+       "de": "ärztlich"
+      },
+      {
+       "pl": "pokrywać koszty; płacić (za coś)",
+       "de": "aufkommen (für)"
+      },
+      {
+       "pl": "lusterko boczne (samochodu)",
+       "de": "Außenspiegel",
+       "art": "der",
+       "plural": "Außenspiegel"
+      },
+      {
+       "pl": "wyjeżdżać z miejsca parkingowego",
+       "de": "ausparken"
+      },
+      {
+       "pl": "kierowca",
+       "de": "Autofahrer",
+       "art": "der",
+       "plural": "Autofahrer"
+      },
+      {
+       "pl": "kierowca (kobieta)",
+       "de": "Autofahrerin",
+       "art": "die",
+       "plural": "Autofahrerinnen"
+      },
+      {
+       "pl": "marka samochodu",
+       "de": "Automarke",
+       "art": "die",
+       "plural": "Automarken"
+      },
+      {
+       "pl": "część samochodowa",
+       "de": "Autoteil",
+       "art": "das",
+       "plural": "Autoteile"
+      },
+      {
+       "pl": "ubezpieczenie samochodu",
+       "de": "Autoversicherung",
+       "art": "die",
+       "plural": "Autoversicherungen"
+      },
+      {
+       "pl": "benzyna",
+       "de": "Benzin",
+       "art": "das"
+      },
+      {
+       "pl": "uszkodzić",
+       "de": "beschädigen"
+      },
+      {
+       "pl": "pijany",
+       "de": "betrunken"
+      },
+      {
+       "pl": "kierunkowskaz",
+       "de": "Blinker",
+       "art": "der",
+       "plural": "Blinker"
+      },
+      {
+       "pl": "hamować",
+       "de": "bremsen"
+      },
+      {
+       "pl": "dach",
+       "de": "Dach",
+       "art": "das",
+       "plural": "Dächer"
+      },
+      {
+       "pl": "kradzież",
+       "de": "Diebstahl",
+       "art": "der",
+       "plural": "Diebstähle"
+      },
+      {
+       "pl": "wieś",
+       "de": "Dorf",
+       "art": "das",
+       "plural": "Dörfer"
+      },
+      {
+       "pl": "włamywać się",
+       "de": "einbrechen"
+      },
+      {
+       "pl": "włamywacz",
+       "de": "Einbrecher",
+       "art": "der",
+       "plural": "Einbrecher"
+      },
+      {
+       "pl": "włamywaczka",
+       "de": "Einbrecherin",
+       "art": "die",
+       "plural": "Einbrecherinnen"
+      },
+      {
+       "pl": "włamanie",
+       "de": "Einbruch",
+       "art": "der",
+       "plural": "Einbrüche"
+      },
+      {
+       "pl": "wjeżdżać na miejsce parkingowe",
+       "de": "einparken"
+      },
+      {
+       "pl": "strona kierowcy",
+       "de": "Fahrerseite",
+       "art": "die",
+       "plural": "Fahrerseiten"
+      },
+      {
+       "pl": "wolontariusz; wolontariuszka",
+       "de": "Freiwillige (auch: die Freiwillige)",
+       "art": "der",
+       "plural": "Freiwilligen"
+      },
+      {
+       "pl": "sfrustrowany",
+       "de": "frustriert"
+      },
+      {
+       "pl": "samochód używany",
+       "de": "Gebrauchtwagen",
+       "art": "der",
+       "plural": "Gebrauchtwagen"
+      },
+      {
+       "pl": "odpowiedzialność cywilna",
+       "de": "Haftpflicht",
+       "art": "die"
+      },
+      {
+       "pl": "ubezpieczenie OC",
+       "de": "Haftpflichtversicherung",
+       "art": "die",
+       "plural": "Haftpflichtversicherungen"
+      },
+      {
+       "pl": "grad",
+       "de": "Hagel",
+       "art": "der"
+      },
+      {
+       "pl": "wzgórze; pagórek",
+       "de": "Hügel",
+       "art": "der",
+       "plural": "Hügel"
+      },
+      {
+       "pl": "ubezpieczenie autocasco (AC)",
+       "de": "Kaskoversicherung",
+       "art": "die",
+       "plural": "Kaskoversicherungen"
+      },
+      {
+       "pl": "kilometr",
+       "de": "Kilometer",
+       "art": "der",
+       "plural": "Kilometer"
+      },
+      {
+       "pl": "bagażnik",
+       "de": "Kofferraum",
+       "art": "der",
+       "plural": "Kofferräume"
+      },
+      {
+       "pl": "poprawny; prawidłowy",
+       "de": "korrekt"
+      },
+      {
+       "pl": "trzasnąć; zderzyć się z hukiem",
+       "de": "krachen"
+      },
+      {
+       "pl": "rysa; zadrapanie",
+       "de": "Kratzer",
+       "art": "der",
+       "plural": "Kratzer"
+      },
+      {
+       "pl": "kierować (pojazdem); sterować",
+       "de": "lenken"
+      },
+      {
+       "pl": "silnik",
+       "de": "Motor",
+       "art": "der",
+       "plural": "Motoren"
+      },
+      {
+       "pl": "maska (samochodu)",
+       "de": "Motorhaube",
+       "art": "die",
+       "plural": "Motorhauben"
+      },
+      {
+       "pl": "motocyklista",
+       "de": "Motorradfahrer",
+       "art": "der",
+       "plural": "Motorradfahrer"
+      },
+      {
+       "pl": "motocyklistka",
+       "de": "Motorradfahrerin",
+       "art": "die",
+       "plural": "Motorradfahrerinnen"
+      },
+      {
+       "pl": "zastanawiać się",
+       "de": "nachdenken"
+      },
+      {
+       "pl": "nowy samochód",
+       "de": "Neuwagen",
+       "art": "der",
+       "plural": "Neuwagen"
+      },
+      {
+       "pl": "tablica rejestracyjna",
+       "de": "Nummernschild",
+       "art": "das",
+       "plural": "Nummernschilder"
+      },
+      {
+       "pl": "zabytkowy samochód",
+       "de": "Oldtimer",
+       "art": "der",
+       "plural": "Oldtimer"
+      },
+      {
+       "pl": "optymistyczny",
+       "de": "optimistisch"
+      },
+      {
+       "pl": "parkować",
+       "de": "parken"
+      },
+      {
+       "pl": "wolne miejsce parkingowe (między autami)",
+       "de": "Parklücke",
+       "art": "die",
+       "plural": "Parklücken"
+      },
+      {
+       "pl": "szkoda na osobie (obrażenia)",
+       "de": "Personenschaden",
+       "art": "der",
+       "plural": "Personenschäden"
+      },
+      {
+       "pl": "koń mechaniczny (KM)",
+       "de": "PS (Pferdestärke)",
+       "art": "die",
+       "plural": "PS"
+      },
+      {
+       "pl": "piszczeć (np. o oponach, hamulcach)",
+       "de": "quietschen"
+      },
+      {
+       "pl": "regulować; likwidować (szkodę)",
+       "de": "regulieren"
+      },
+      {
+       "pl": "regulacja; likwidacja (szkody)",
+       "de": "Regulierung",
+       "art": "die",
+       "plural": "Regulierungen"
+      },
+      {
+       "pl": "opona",
+       "de": "Reifen",
+       "art": "der",
+       "plural": "Reifen"
+      },
+      {
+       "pl": "tylne światło",
+       "de": "Rücklicht",
+       "art": "das",
+       "plural": "Rücklichter"
+      },
+      {
+       "pl": "tylna szyba",
+       "de": "Rückscheibe",
+       "art": "die",
+       "plural": "Rückscheiben"
+      },
+      {
+       "pl": "do tyłu",
+       "de": "rückwärts"
+      },
+      {
+       "pl": "ślizgać się; zsuwać się",
+       "de": "rutschen"
+      },
+      {
+       "pl": "szkoda materialna",
+       "de": "Sachschaden",
+       "art": "der",
+       "plural": "Sachschäden"
+      },
+      {
+       "pl": "zdarzenie szkodowe; przypadek szkody",
+       "de": "Schadensfall",
+       "art": "der",
+       "plural": "Schadensfälle"
+      },
+      {
+       "pl": "szyba; plaster(ek)",
+       "de": "Scheibe",
+       "art": "die",
+       "plural": "Scheiben"
+      },
+      {
+       "pl": "reflektor",
+       "de": "Scheinwerfer",
+       "art": "der",
+       "plural": "Scheinwerfer"
+      },
+      {
+       "pl": "kij (np. baseballowy); rakieta",
+       "de": "Schläger",
+       "art": "der",
+       "plural": "Schläger"
+      },
+      {
+       "pl": "machać; wymachiwać",
+       "de": "schwingen"
+      },
+      {
+       "pl": "opłacać się",
+       "de": "sich lohnen"
+      },
+      {
+       "pl": "sens",
+       "de": "Sinn",
+       "art": "der"
+      },
+      {
+       "pl": "samochód sportowy",
+       "de": "Sportwagen",
+       "art": "der",
+       "plural": "Sportwagen"
+      },
+      {
+       "pl": "zderzak",
+       "de": "Stoßstange",
+       "art": "die",
+       "plural": "Stoßstangen"
+      },
+      {
+       "pl": "pobocze; skraj drogi",
+       "de": "Straßenrand",
+       "art": "der",
+       "plural": "Straßenränder"
+      },
+      {
+       "pl": "ruch drogowy",
+       "de": "Straßenverkehr",
+       "art": "der"
+      },
+      {
+       "pl": "wichura; sztorm",
+       "de": "Sturm",
+       "art": "der",
+       "plural": "Stürme"
+      },
+      {
+       "pl": "duży samochód terenowo-miejski",
+       "de": "SUV (Sport Utility Vehicle)",
+       "art": "der",
+       "plural": "SUVs"
+      },
+      {
+       "pl": "częściowe autocasco",
+       "de": "Teilkasko (Teilkaskoversicherung)",
+       "art": "die"
+      },
+      {
+       "pl": "zaskakiwać",
+       "de": "überraschen"
+      },
+      {
+       "pl": "powódź",
+       "de": "Überschwemmung",
+       "art": "die",
+       "plural": "Überschwemmungen"
+      },
+      {
+       "pl": "przewracać się",
+       "de": "umfallen"
+      },
+      {
+       "pl": "tym (np. tym lepiej)",
+       "de": "umso"
+      },
+      {
+       "pl": "wypadek",
+       "de": "Unfall",
+       "art": "der",
+       "plural": "Unfälle"
+      },
+      {
+       "pl": "ryzyko wypadku",
+       "de": "Unfallgefahr",
+       "art": "die"
+      },
+      {
+       "pl": "ranić; zranić (się)",
+       "de": "(sich) verletzen"
+      },
+      {
+       "pl": "niechcący; przez przypadek",
+       "de": "versehentlich"
+      },
+      {
+       "pl": "ubezpieczać",
+       "de": "versichern"
+      },
+      {
+       "pl": "doradca ubezpieczeniowy",
+       "de": "Versicherungsberater",
+       "art": "der",
+       "plural": "Versicherungsberater"
+      },
+      {
+       "pl": "doradczyni ubezpieczeniowa",
+       "de": "Versicherungsberaterin",
+       "art": "die",
+       "plural": "Versicherungsberaterinnen"
+      },
+      {
+       "pl": "ochrona ubezpieczeniowa",
+       "de": "Versicherungsschutz",
+       "art": "der"
+      },
+      {
+       "pl": "powodować; wyrządzać (np. szkodę)",
+       "de": "verursachen"
+      },
+      {
+       "pl": "pełne autocasco",
+       "de": "Vollkasko (Vollkaskoversicherung)",
+       "art": "die"
+      },
+      {
+       "pl": "nakazywać; narzucać (np. o przepisach prawa)",
+       "de": "vorschreiben"
+      },
+      {
+       "pl": "ostrożny",
+       "de": "vorsichtig"
+      },
+      {
+       "pl": "odjeżdżać",
+       "de": "wegfahren"
+      },
+      {
+       "pl": "przednia szyba",
+       "de": "Windschutzscheibe",
+       "art": "die",
+       "plural": "Windschutzscheiben"
+      },
+      {
+       "pl": "dopuszczać; rejestrować (pojazd)",
+       "de": "zulassen"
+      },
+      {
+       "pl": "zderzyć się",
+       "de": "zusammenstoßen"
+      },
+      {
+       "pl": "ubezpieczenie dodatkowe",
+       "de": "Zusatzversicherung",
+       "art": "die",
+       "plural": "Zusatzversicherungen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-1",
+   "name": "B2.1",
+   "subtitle": "Einfach besser! Deutsch für Berufssprachkurse B2",
+   "lessons": [
+    {
+     "id": "1",
+     "title": "Nowy zawód",
+     "cards": [
+      {
+       "pl": "(prawie) wszyscy",
+       "de": "(fast) alle"
+      },
+      {
+       "pl": "matura",
+       "de": "Abitur",
+       "art": "das",
+       "plural": "Abiture"
+      },
+      {
+       "pl": "pracodawca",
+       "de": "Arbeitgeber",
+       "art": "der",
+       "plural": "Arbeitgeber"
+      },
+      {
+       "pl": "pracodawczyni",
+       "de": "Arbeitgeberin",
+       "art": "die",
+       "plural": "Arbeitgeberinnen"
+      },
+      {
+       "pl": "architekt",
+       "de": "Architekt",
+       "art": "der",
+       "plural": "Architekten"
+      },
+      {
+       "pl": "architektka",
+       "de": "Architektin",
+       "art": "die",
+       "plural": "Architektinnen"
+      },
+      {
+       "pl": "mechanik samochodowy",
+       "de": "Automechaniker",
+       "art": "der",
+       "plural": "Automechaniker"
+      },
+      {
+       "pl": "mechaniczka samochodowa",
+       "de": "Automechanikerin",
+       "art": "die",
+       "plural": "Automechanikerinnen"
+      },
+      {
+       "pl": "producent samochodów",
+       "de": "Autoproduzent",
+       "art": "der",
+       "plural": "Autoproduzenten"
+      },
+      {
+       "pl": "licencjat (stopień)",
+       "de": "Bachelor",
+       "art": "der",
+       "plural": "Bachelors"
+      },
+      {
+       "pl": "doradztwo; porada",
+       "de": "Beratung",
+       "art": "die",
+       "plural": "Beratungen"
+      },
+      {
+       "pl": "dyplom zawodowy; kwalifikacje zawodowe",
+       "de": "Berufsabschluss",
+       "art": "der",
+       "plural": "Berufsabschlüsse"
+      },
+      {
+       "pl": "kształcenie zawodowe; nauka zawodu",
+       "de": "Berufsausbildung",
+       "art": "die",
+       "plural": "Berufsausbildungen"
+      },
+      {
+       "pl": "zatrudniać",
+       "de": "beschäftigen",
+       "ex": "Die Deutsche Bahn beschäftigt viele Mitarbeiter."
+      },
+      {
+       "pl": "opieka (nad kimś)",
+       "de": "Betreuung",
+       "art": "die"
+      },
+      {
+       "pl": "zakład; przedsiębiorstwo",
+       "de": "Betrieb",
+       "art": "der",
+       "plural": "Betriebe"
+      },
+      {
+       "pl": "branża",
+       "de": "Branche",
+       "art": "die",
+       "plural": "Branchen"
+      },
+      {
+       "pl": "jedna trzecia",
+       "de": "Drittel",
+       "art": "das",
+       "plural": "Drittel"
+      },
+      {
+       "pl": "firma rodzinna",
+       "de": "Familienbetrieb",
+       "art": "der",
+       "plural": "Familienbetriebe"
+      },
+      {
+       "pl": "umysłowy; intelektualny",
+       "de": "geistig"
+      },
+      {
+       "pl": "szkoła zintegrowana (łączy różne typy szkół)",
+       "de": "Gesamtschule",
+       "art": "die",
+       "plural": "Gesamtschulen"
+      },
+      {
+       "pl": "szkoła podstawowa (kl. 1–4)",
+       "de": "Grundschule",
+       "art": "die",
+       "plural": "Grundschulen"
+      },
+      {
+       "pl": "liceum (szkoła kończąca się maturą)",
+       "de": "Gymnasium",
+       "art": "das",
+       "plural": "Gymnasien"
+      },
+      {
+       "pl": "połowa",
+       "de": "Hälfte",
+       "art": "die",
+       "plural": "Hälften"
+      },
+      {
+       "pl": "rzemieślniczy; manualny",
+       "de": "handwerklich"
+      },
+      {
+       "pl": "świadectwo ukończenia szkoły średniej I stopnia (po kl. 9)",
+       "de": "Hauptschulabschluss",
+       "art": "der",
+       "plural": "Hauptschulabschlüsse"
+      },
+      {
+       "pl": "szkoła średnia I stopnia o profilu praktycznym (kl. 5–9)",
+       "de": "Hauptschule",
+       "art": "die",
+       "plural": "Hauptschulen"
+      },
+      {
+       "pl": "organizacja pomocowa; organizacja humanitarna",
+       "de": "Hilfsorganisation",
+       "art": "die",
+       "plural": "Hilfsorganisationen"
+      },
+      {
+       "pl": "przedsiębiorstwo międzynarodowe",
+       "de": "internationale Unternehmen",
+       "art": "das",
+       "plural": "internationalen Unternehmen"
+      },
+      {
+       "pl": "co dziesiąty",
+       "de": "jeder Zehnte"
+      },
+      {
+       "pl": "branża spożywcza",
+       "de": "Lebensmittelbranche",
+       "art": "die",
+       "plural": "Lebensmittelbranchen"
+      },
+      {
+       "pl": "firma malarska",
+       "de": "Malerbetrieb",
+       "art": "der",
+       "plural": "Malerbetriebe"
+      },
+      {
+       "pl": "magisterium; tytuł magistra",
+       "de": "Master",
+       "art": "der",
+       "plural": "Master"
+      },
+      {
+       "pl": "więcej niż",
+       "de": "mehr als"
+      },
+      {
+       "pl": "szkoła średnia I stopnia (nazwa m.in. w Bawarii, kl. 5–9/10)",
+       "de": "Mittelschule",
+       "art": "die",
+       "plural": "Mittelschulen"
+      },
+      {
+       "pl": "świadectwo ukończenia szkoły średniej I stopnia (po 10. klasie)",
+       "de": "Mittlere Reife",
+       "art": "die"
+      },
+      {
+       "pl": "produkować",
+       "de": "produzieren"
+      },
+      {
+       "pl": "świadectwo ukończenia szkoły realnej (po kl. 10)",
+       "de": "Realschulabschluss",
+       "art": "der",
+       "plural": "Realschulabschlüsse"
+      },
+      {
+       "pl": "szkoła realna (szkoła średnia, kl. 5–10)",
+       "de": "Realschule",
+       "art": "die",
+       "plural": "Realschulen"
+      },
+      {
+       "pl": "społeczny; socjalny",
+       "de": "sozial"
+      },
+      {
+       "pl": "sektor społeczny; sfera socjalna",
+       "de": "soziale Bereich",
+       "art": "der",
+       "plural": "sozialen Bereiche"
+      },
+      {
+       "pl": "ćwierć; jedna czwarta",
+       "de": "Viertel",
+       "art": "das",
+       "plural": "Viertel"
+      },
+      {
+       "pl": "szkoła średnia (po szkole podstawowej)",
+       "de": "weiterführende Schule",
+       "art": "die",
+       "plural": "weiterführenden Schulen"
+      },
+      {
+       "pl": "mniej niż",
+       "de": "weniger als"
+      },
+      {
+       "pl": "certyfikat; zaświadczenie",
+       "de": "Zertifikat",
+       "art": "das",
+       "plural": "Zertifikate"
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "title": "U doradcy zawodowego",
+     "cards": [
+      {
+       "pl": "(nie)zorganizowany",
+       "de": "(un-)organisiert"
+      },
+      {
+       "pl": "uznanie (np. dyplomu); nostryfikacja",
+       "de": "Anerkennung",
+       "art": "die"
+      },
+      {
+       "pl": "osoba kontaktowa (mężczyzna)",
+       "de": "Ansprechpartner",
+       "art": "der",
+       "plural": "Ansprechpartner"
+      },
+      {
+       "pl": "osoba kontaktowa (kobieta)",
+       "de": "Ansprechpartnerin",
+       "art": "die",
+       "plural": "Ansprechpartnerinnen"
+      },
+      {
+       "pl": "wniosek; podanie",
+       "de": "Antrag",
+       "art": "der",
+       "plural": "Anträge"
+      },
+      {
+       "pl": "odporny (na stres i obciążenia)",
+       "de": "belastbar"
+      },
+      {
+       "pl": "poradnia; punkt doradczy",
+       "de": "Beratungsstelle",
+       "art": "die",
+       "plural": "Beratungsstellen"
+      },
+      {
+       "pl": "dyplom zawodowy; kwalifikacje zawodowe",
+       "de": "Berufsabschluss",
+       "art": "der",
+       "plural": "Berufsabschlüsse"
+      },
+      {
+       "pl": "praktyka zawodowa; staż",
+       "de": "Berufspraktikum",
+       "art": "das",
+       "plural": "Berufspraktika"
+      },
+      {
+       "pl": "uzyskać uznanie (nostryfikację) dyplomu zawodowego",
+       "de": "den Berufsabschluss anerkennen lassen"
+      },
+      {
+       "pl": "dualny system kształcenia (nauka w szkole i w zakładzie pracy)",
+       "de": "duale Ausbildung",
+       "art": "die",
+       "plural": "dualen Ausbildungen"
+      },
+      {
+       "pl": "wykazujący inicjatywę; samodzielny",
+       "de": "eigeninitiativ"
+      },
+      {
+       "pl": "wykonywać zawód",
+       "de": "einen Beruf ausüben"
+      },
+      {
+       "pl": "szkoła policealna (doskonalenia zawodowego, po nauce zawodu)",
+       "de": "Fachschule",
+       "art": "die",
+       "plural": "Fachschulen"
+      },
+      {
+       "pl": "złożyć wniosek o wsparcie finansowe (od państwa)",
+       "de": "finanzielle Unterstützung (vom Staat) beantragen"
+      },
+      {
+       "pl": "elastyczny",
+       "de": "flexibel"
+      },
+      {
+       "pl": "doskonalenie zawodowe; dokształcanie",
+       "de": "Fortbildung",
+       "art": "die",
+       "plural": "Fortbildungen"
+      },
+      {
+       "pl": "pomocny; uczynny",
+       "de": "hilfsbereit"
+      },
+      {
+       "pl": "pracować w administracji",
+       "de": "in der Verwaltung arbeiten"
+      },
+      {
+       "pl": "dorabiać; pracować dorywczo",
+       "de": "jobben"
+      },
+      {
+       "pl": "kreatywny",
+       "de": "kreativ"
+      },
+      {
+       "pl": "życiorys; CV",
+       "de": "Lebenslauf",
+       "art": "der",
+       "plural": "Lebensläufe"
+      },
+      {
+       "pl": "chętny do nauki",
+       "de": "lernbereit"
+      },
+      {
+       "pl": "egzamin mistrzowski (w rzemiośle)",
+       "de": "Meisterprüfung",
+       "art": "die",
+       "plural": "Meisterprüfungen"
+      },
+      {
+       "pl": "być obowiązkowym",
+       "de": "Pflicht sein"
+      },
+      {
+       "pl": "praca zmianowa",
+       "de": "Schichtdienst",
+       "art": "der",
+       "plural": "Schichtdienste"
+      },
+      {
+       "pl": "słabość; słaba strona",
+       "de": "Schwäche",
+       "art": "die",
+       "plural": "Schwächen"
+      },
+      {
+       "pl": "pewny siebie",
+       "de": "selbstbewusst"
+      },
+      {
+       "pl": "założyć własną firmę; przejść na swoje",
+       "de": "sich selbstständig machen"
+      },
+      {
+       "pl": "kształcenie zawodowe w szkole państwowej",
+       "de": "staatliche Ausbildung",
+       "art": "die",
+       "plural": "staatlichen Ausbildungen"
+      },
+      {
+       "pl": "siła; mocna strona",
+       "de": "Stärke",
+       "art": "die",
+       "plural": "Stärken"
+      },
+      {
+       "pl": "umiejący pracować w zespole",
+       "de": "teamfähig"
+      },
+      {
+       "pl": "tolerancyjny",
+       "de": "tolerant"
+      },
+      {
+       "pl": "dokumenty; papiery",
+       "de": "Unterlagen (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "odpowiedzialny; świadomy odpowiedzialności",
+       "de": "verantwortungsbewusst"
+      },
+      {
+       "pl": "dalsze kształcenie; dokształcanie",
+       "de": "Weiterbildung",
+       "art": "die",
+       "plural": "Weiterbildungen"
+      },
+      {
+       "pl": "wymarzony zawód",
+       "de": "Wunschberuf",
+       "art": "der",
+       "plural": "Wunschberufe"
+      },
+      {
+       "pl": "świadectwo (szkolne); świadectwo pracy",
+       "de": "Zeugnis",
+       "art": "das",
+       "plural": "Zeugnisse"
+      },
+      {
+       "pl": "warunek przyjęcia; wymaganie wstępne",
+       "de": "Zugangsvoraussetzung",
+       "art": "die",
+       "plural": "Zugangsvoraussetzungen"
+      },
+      {
+       "pl": "dopuszczenie; zezwolenie; przyjęcie (np. na studia)",
+       "de": "Zulassung",
+       "art": "die",
+       "plural": "Zulassungen"
+      },
+      {
+       "pl": "być odpowiedzialnym; być właściwym (np. urząd)",
+       "de": "zuständig sein",
+       "ex": "Welche Stelle für die Prüfung der Unterlagen zuständig ist, hängt vom Beruf ab."
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "title": "W poszukiwaniu pracy",
+     "cards": [
+      {
+       "pl": "przebieg pracy; tok pracy",
+       "de": "Arbeitsablauf",
+       "art": "der",
+       "plural": "Arbeitsabläufe"
+      },
+      {
+       "pl": "uwierzytelniona kopia; poświadczona kopia",
+       "de": "beglaubigte Kopie",
+       "art": "die",
+       "plural": "beglaubigten Kopien"
+      },
+      {
+       "pl": "tłumaczenie poświadczone (przysięgłe)",
+       "de": "beglaubigte Übersetzung",
+       "art": "die",
+       "plural": "beglaubigten Übersetzungen"
+      },
+      {
+       "pl": "uprawnienie; prawo (do czegoś)",
+       "de": "Berechtigung",
+       "art": "die",
+       "plural": "Berechtigungen"
+      },
+      {
+       "pl": "doświadczenie zawodowe",
+       "de": "Berufserfahrung",
+       "art": "die"
+      },
+      {
+       "pl": "obszar zawodowy; dziedzina zawodowa",
+       "de": "Berufsfeld",
+       "art": "das",
+       "plural": "Berufsfelder"
+      },
+      {
+       "pl": "trening pisania podań i rozmów kwalifikacyjnych",
+       "de": "Bewerbungstraining",
+       "art": "das",
+       "plural": "Bewerbungstrainings"
+      },
+      {
+       "pl": "złożyć wniosek o uznanie kwalifikacji zawodowych",
+       "de": "die berufliche Anerkennung beantragen"
+      },
+      {
+       "pl": "zdawać egzamin mistrzowski",
+       "de": "die Meisterprüfung machen"
+      },
+      {
+       "pl": "założyć przedsiębiorstwo/firmę",
+       "de": "ein Unternehmen/eine Firma gründen"
+      },
+      {
+       "pl": "jednoosobowy przedsiębiorca (mężczyzna)",
+       "de": "Einzelunternehmer",
+       "art": "der",
+       "plural": "Einzelunternehmer"
+      },
+      {
+       "pl": "jednoosobowa przedsiębiorczyni",
+       "de": "Einzelunternehmerin",
+       "art": "die",
+       "plural": "Einzelunternehmerinnen"
+      },
+      {
+       "pl": "niemiecki zawodowy; niemiecki specjalistyczny",
+       "de": "Fachdeutsch",
+       "art": "das"
+      },
+      {
+       "pl": "fachowiec; wykwalifikowany pracownik",
+       "de": "Fachkraft",
+       "art": "die",
+       "plural": "Fachkräfte"
+      },
+      {
+       "pl": "fachowiec; specjalista",
+       "de": "Fachmann",
+       "art": "der",
+       "plural": "Fachleute"
+      },
+      {
+       "pl": "słownictwo specjalistyczne; słownictwo fachowe",
+       "de": "Fachwortschatz",
+       "art": "der"
+      },
+      {
+       "pl": "dofinansowanie; wsparcie (finansowe)",
+       "de": "Förderung",
+       "art": "die",
+       "plural": "Förderungen"
+      },
+      {
+       "pl": "wolny zawód; działalność na własny rachunek",
+       "de": "freiberufliche Tätigkeit",
+       "art": "die",
+       "plural": "freiberuflichen Tätigkeiten"
+      },
+      {
+       "pl": "poszukiwany zawód",
+       "de": "gefragte Beruf",
+       "art": "der",
+       "plural": "gefragten Berufe"
+      },
+      {
+       "pl": "partner biznesowy",
+       "de": "Geschäftspartner",
+       "art": "der",
+       "plural": "Geschäftspartner"
+      },
+      {
+       "pl": "partnerka biznesowa",
+       "de": "Geschäftspartnerin",
+       "art": "die",
+       "plural": "Geschäftspartnerinnen"
+      },
+      {
+       "pl": "dobrze/źle się rozkręcać (o początku działalności)",
+       "de": "gut/schlecht anlaufen"
+      },
+      {
+       "pl": "rzemieślnik",
+       "de": "Handwerker",
+       "art": "der",
+       "plural": "Handwerker"
+      },
+      {
+       "pl": "rzemieślniczka",
+       "de": "Handwerkerin",
+       "art": "die",
+       "plural": "Handwerkerinnen"
+      },
+      {
+       "pl": "kurs; szkolenie",
+       "de": "Lehrgang",
+       "art": "der",
+       "plural": "Lehrgänge"
+      },
+      {
+       "pl": "zawód z dziedziny nauk ścisłych i technicznych (MINT)",
+       "de": "MINT-Beruf",
+       "art": "der",
+       "plural": "MINT-Berufe"
+      },
+      {
+       "pl": "zaświadczenie o znajomości języka niemieckiego",
+       "de": "Nachweis über Deutschkenntnisse",
+       "art": "der",
+       "plural": "Nachweise über Deutschkenntnisse"
+      },
+      {
+       "pl": "przyjść osobiście",
+       "de": "persönlich vorbeikommen",
+       "ex": "Für die Anmeldung müssen Sie persönlich vorbeikommen."
+      },
+      {
+       "pl": "kwalifikacja",
+       "de": "Qualifikation",
+       "art": "die",
+       "plural": "Qualifikationen"
+      },
+      {
+       "pl": "przekwalifikować się; obrać nowy kierunek zawodowy",
+       "de": "sich beruflich neu orientieren"
+      },
+      {
+       "pl": "założyć własną firmę; przejść na swoje",
+       "de": "sich selbständig machen"
+      },
+      {
+       "pl": "specjalizacja",
+       "de": "Spezialisierung",
+       "art": "die",
+       "plural": "Spezialisierungen"
+      },
+      {
+       "pl": "ogłoszenie osoby szukającej pracy",
+       "de": "Stellengesuch",
+       "art": "das",
+       "plural": "Stellengesuche"
+      },
+      {
+       "pl": "niepełny etat; praca na część etatu",
+       "de": "Teilzeit",
+       "art": "die"
+      },
+      {
+       "pl": "biuro tłumaczeń",
+       "de": "Übersetzungsbüro",
+       "art": "das",
+       "plural": "Übersetzungsbüros",
+       "ex": "Ein Übersetzungsbüro erstellt beglaubigte Übersetzungen."
+      },
+      {
+       "pl": "obsługa klientów; kontakt z klientami",
+       "de": "Umgang mit Kunden",
+       "art": "der"
+      },
+      {
+       "pl": "pośrednik (np. pracy)",
+       "de": "Vermittler",
+       "art": "der",
+       "plural": "Vermittler"
+      },
+      {
+       "pl": "pośredniczka (np. pracy)",
+       "de": "Vermittlerin",
+       "art": "die",
+       "plural": "Vermittlerinnen"
+      },
+      {
+       "pl": "pełny etat",
+       "de": "Vollzeit",
+       "art": "die"
+      },
+      {
+       "pl": "wiedza wstępna; wcześniejsza znajomość",
+       "de": "Vorkenntnisse (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "warunek przyjęcia; wymaganie wstępne",
+       "de": "Zugangsvoraussetzung",
+       "art": "die",
+       "plural": "Zugangsvoraussetzungen"
+      }
+     ]
+    },
+    {
+     "id": "4",
+     "title": "Oferty pracy i podania o pracę",
+     "cards": [
+      {
+       "pl": "wymaganie; wymóg",
+       "de": "Anforderung",
+       "art": "die",
+       "plural": "Anforderungen"
+      },
+      {
+       "pl": "osoba szukająca pracy (mężczyzna; kobieta)",
+       "de": "Arbeitssuchende (auch: die Arbeitssuchende)",
+       "art": "der",
+       "plural": "Arbeitssuchenden"
+      },
+      {
+       "pl": "stosunek pracy",
+       "de": "Arbeitsverhältnis",
+       "art": "das",
+       "plural": "Arbeitsverhältnisse"
+      },
+      {
+       "pl": "ogłoszone stanowisko; wolny etat z ogłoszenia",
+       "de": "ausgeschriebene Stelle",
+       "art": "die",
+       "plural": "ausgeschriebenen Stellen"
+      },
+      {
+       "pl": "etap kariery zawodowej",
+       "de": "berufliche Station",
+       "art": "die",
+       "plural": "beruflichen Stationen"
+      },
+      {
+       "pl": "szczególne umiejętności; specjalistyczna wiedza",
+       "de": "besonderen Kenntnisse (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "tajemnica przedsiębiorstwa; tajemnica służbowa",
+       "de": "Betriebsgeheimnis",
+       "art": "das",
+       "plural": "Betriebsgeheimnisse"
+      },
+      {
+       "pl": "odpowiadać zainteresowaniom i kwalifikacjom",
+       "de": "den Interessen und Qualifikationen entsprechen (+ Dat.)"
+      },
+      {
+       "pl": "wolontariat; funkcja honorowa",
+       "de": "Ehrenamt",
+       "art": "das",
+       "plural": "Ehrenämter"
+      },
+      {
+       "pl": "napisać list motywacyjny",
+       "de": "ein Bewerbungsschreiben verfassen"
+      },
+      {
+       "pl": "poradzić sobie z trudną sytuacją",
+       "de": "eine schwierige Situation meistern"
+      },
+      {
+       "pl": "objąć stanowisko; rozpocząć pracę",
+       "de": "eine Stelle antreten"
+      },
+      {
+       "pl": "zrobić dobre wrażenie",
+       "de": "einen guten Eindruck machen"
+      },
+      {
+       "pl": "być do dyspozycji w razie pytań",
+       "de": "für Fragen zur Verfügung stehen"
+      },
+      {
+       "pl": "pensja; wynagrodzenie",
+       "de": "Gehalt (auch: der Lohn, der Verdienst, das Einkommen)",
+       "art": "das",
+       "plural": "Gehälter"
+      },
+      {
+       "pl": "oczekiwania płacowe",
+       "de": "Gehaltsvorstellung",
+       "art": "die",
+       "plural": "Gehaltsvorstellungen",
+       "ex": "Was sind Ihre Gehaltsvorstellungen?"
+      },
+      {
+       "pl": "wyzwanie",
+       "de": "Herausforderung",
+       "art": "die",
+       "plural": "Herausforderungen"
+      },
+      {
+       "pl": "zgłoszenie choroby; zwolnienie lekarskie",
+       "de": "Krankmeldung",
+       "art": "die",
+       "plural": "Krankmeldungen"
+      },
+      {
+       "pl": "okres wypowiedzenia",
+       "de": "Kündigungsfrist",
+       "art": "die",
+       "plural": "Kündigungsfristen"
+      },
+      {
+       "pl": "dalsza wypłata wynagrodzenia (np. w czasie choroby)",
+       "de": "Lohnfortzahlung",
+       "art": "die",
+       "ex": "Auf Lohnfortzahlung gibt es keinen gesetzlichen Anspruch."
+      },
+      {
+       "pl": "średnie przedsiębiorstwo",
+       "de": "mittelständische Unternehmen",
+       "art": "das",
+       "plural": "mittelständischen Unternehmen"
+      },
+      {
+       "pl": "zapytać o aktualny stan (np. rekrutacji)",
+       "de": "nach dem aktuellen Stand fragen"
+      },
+      {
+       "pl": "dane osobowe",
+       "de": "persönlichen Daten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "okres próbny",
+       "de": "Probezeit",
+       "art": "die",
+       "plural": "Probezeiten"
+      },
+      {
+       "pl": "wykształcenie szkolne",
+       "de": "Schulbildung",
+       "art": "die"
+      },
+      {
+       "pl": "zwrócić się do kogoś",
+       "de": "sich an jmdn. wenden"
+      },
+      {
+       "pl": "powoływać się na ogłoszenie",
+       "de": "sich auf eine Anzeige beziehen",
+       "ex": "Ich beziehe mich auf Ihr Stellenangebot."
+      },
+      {
+       "pl": "zdecydować się na kandydata",
+       "de": "sich für einen Bewerber entscheiden"
+      },
+      {
+       "pl": "dowiadywać się o stan rzeczy (np. rekrutacji)",
+       "de": "sich nach dem Stand der Dinge erkundigen"
+      },
+      {
+       "pl": "ubiegać się o posadę; aplikować na stanowisko",
+       "de": "sich um eine Stelle bewerben"
+      },
+      {
+       "pl": "nadgodzina",
+       "de": "Überstunde",
+       "art": "die",
+       "plural": "Überstunden"
+      },
+      {
+       "pl": "zarobek; dochód",
+       "de": "Verdienst",
+       "art": "der",
+       "plural": "Verdienste"
+      },
+      {
+       "pl": "wynagrodzenie; zapłata",
+       "de": "Vergütung",
+       "art": "die",
+       "plural": "Vergütungen"
+      },
+      {
+       "pl": "biegły (w języku, np. w negocjacjach)",
+       "de": "verhandlungssicher"
+      },
+      {
+       "pl": "obowiązek zachowania tajemnicy",
+       "de": "Verschwiegenheitspflicht",
+       "art": "die"
+      }
+     ]
+    },
+    {
+     "id": "5",
+     "title": "Rozmowa ze współpracownikami",
+     "cards": [
+      {
+       "pl": "mydło antybakteryjne",
+       "de": "antibakterielle Seife",
+       "art": "die",
+       "plural": "antibakteriellen Seifen"
+      },
+      {
+       "pl": "polecenie; instrukcja",
+       "de": "Anweisung",
+       "art": "die",
+       "plural": "Anweisungen"
+      },
+      {
+       "pl": "żrący kwas",
+       "de": "ätzende Säure",
+       "art": "die",
+       "plural": "ätzenden Säuren"
+      },
+      {
+       "pl": "dbać o higienę; przestrzegać higieny",
+       "de": "auf Hygiene achten"
+      },
+      {
+       "pl": "materiał palący się",
+       "de": "brennende Material",
+       "art": "das",
+       "plural": "brennenden Materialien"
+      },
+      {
+       "pl": "prowadzić dzienniczek praktyk (w nauce zawodu)",
+       "de": "das Berichtsheft führen"
+      },
+      {
+       "pl": "odprowadzić klienta/klientkę do kasy",
+       "de": "den Kunden/die Kundin zur Kasse begleiten"
+      },
+      {
+       "pl": "zadzwonić po pogotowie",
+       "de": "den Rettungsdienst anrufen"
+      },
+      {
+       "pl": "napisać raport z wypadku",
+       "de": "den Unfallbericht schreiben"
+      },
+      {
+       "pl": "włączyć alarm (instalację alarmową)",
+       "de": "die Alarmanlage einschalten"
+      },
+      {
+       "pl": "chłodzić skórę",
+       "de": "die Haut kühlen"
+      },
+      {
+       "pl": "mieć przy sobie dokumenty",
+       "de": "die Papiere dabeihaben"
+      },
+      {
+       "pl": "wyłączyć źródło prądu",
+       "de": "die Stromquelle abschalten"
+      },
+      {
+       "pl": "zorganizować zastępstwo",
+       "de": "die Vertretung organisieren"
+      },
+      {
+       "pl": "wyłożyć dokument w firmie (do wglądu)",
+       "de": "ein Dokument in der Firma auslegen"
+      },
+      {
+       "pl": "wezwać lekarza",
+       "de": "einen Arzt rufen"
+      },
+      {
+       "pl": "odwołać termin (wizytę, spotkanie)",
+       "de": "einen Termin absagen"
+      },
+      {
+       "pl": "przejąć termin (np. za kogoś)",
+       "de": "einen Termin übernehmen"
+      },
+      {
+       "pl": "przełożyć termin; przesunąć spotkanie",
+       "de": "einen Termin verlegen"
+      },
+      {
+       "pl": "napięcie elektryczne",
+       "de": "elektrische Spannung",
+       "art": "die",
+       "plural": "elektrischen Spannungen"
+      },
+      {
+       "pl": "materiał wybuchowy",
+       "de": "explosive Material",
+       "art": "das",
+       "plural": "explosiven Materialien"
+      },
+      {
+       "pl": "miejsce niebezpieczne; strefa zagrożenia",
+       "de": "Gefahrenstelle",
+       "art": "die",
+       "plural": "Gefahrenstellen"
+      },
+      {
+       "pl": "mieć problemy zdrowotne",
+       "de": "gesundheitliche Probleme haben"
+      },
+      {
+       "pl": "materiał trujący; materiał toksyczny",
+       "de": "giftige Material",
+       "art": "das",
+       "plural": "giftigen Materialien"
+      },
+      {
+       "pl": "nie tracić czasu",
+       "de": "keine Zeit verlieren"
+      },
+      {
+       "pl": "zwolnienie lekarskie; zaświadczenie lekarskie",
+       "de": "Krankenschein",
+       "art": "der",
+       "plural": "Krankenscheine"
+      },
+      {
+       "pl": "zgłoszenie choroby; zwolnienie chorobowe",
+       "de": "Krankmeldung",
+       "art": "die",
+       "plural": "Krankmeldungen"
+      },
+      {
+       "pl": "porządek",
+       "de": "Ordnung",
+       "art": "die"
+      },
+      {
+       "pl": "ścierka (do sprzątania)",
+       "de": "Putzlappen",
+       "art": "der",
+       "plural": "Putzlappen"
+      },
+      {
+       "pl": "przechowywać paragony; zachować pokwitowania",
+       "de": "Quittungen aufheben"
+      },
+      {
+       "pl": "dać znać na czas; uprzedzić w porę",
+       "de": "rechtzeitig Bescheid geben"
+      },
+      {
+       "pl": "tabliczka; znak (np. ostrzegawczy)",
+       "de": "Schild",
+       "art": "das",
+       "plural": "Schilder"
+      },
+      {
+       "pl": "zawroty głowy",
+       "de": "Schwindel",
+       "art": "der"
+      },
+      {
+       "pl": "zgłosić się na zwolnienie chorobowe; zgłosić chorobę",
+       "de": "sich krankmelden"
+      },
+      {
+       "pl": "odkurzacz",
+       "de": "Staubsauger",
+       "art": "der",
+       "plural": "Staubsauger"
+      },
+      {
+       "pl": "porażenie prądem",
+       "de": "Stromschlag",
+       "art": "der",
+       "plural": "Stromschläge"
+      },
+      {
+       "pl": "mdłości; nudności",
+       "de": "Übelkeit",
+       "art": "die"
+      },
+      {
+       "pl": "obliczyć nadgodziny; rozliczyć nadgodziny",
+       "de": "Überstunden berechnen"
+      },
+      {
+       "pl": "propozycja ulepszenia",
+       "de": "Verbesserungsvorschlag",
+       "art": "der",
+       "plural": "Verbesserungsvorschläge"
+      },
+      {
+       "pl": "umywalka",
+       "de": "Waschbecken",
+       "art": "das",
+       "plural": "Waschbecken"
+      },
+      {
+       "pl": "znak",
+       "de": "Zeichen",
+       "art": "das",
+       "plural": "Zeichen"
+      }
+     ]
+    },
+    {
+     "id": "6",
+     "title": "Kontakty z klientami",
+     "cards": [
+      {
+       "pl": "być (nie)zadowolonym z",
+       "de": "(nicht) zufrieden sein mit"
+      },
+      {
+       "pl": "wycisk (u dentysty); odcisk",
+       "de": "Abdruck",
+       "art": "der",
+       "plural": "Abdrücke"
+      },
+      {
+       "pl": "przy telefonie (np. „Kowalski, słucham”)",
+       "de": "am Apparat"
+      },
+      {
+       "pl": "reagować na skargi; reagować na reklamacje",
+       "de": "auf Beschwerden reagieren"
+      },
+      {
+       "pl": "nagrać się na automatyczną sekretarkę",
+       "de": "auf den Anrufbeantworter sprechen"
+      },
+      {
+       "pl": "na zapytanie; po dopytaniu",
+       "de": "auf Nachfrage"
+      },
+      {
+       "pl": "dzwonić poza godzinami przyjęć",
+       "de": "außerhalb der Sprechzeit anrufen"
+      },
+      {
+       "pl": "udzielić informacji",
+       "de": "Auskunft geben"
+      },
+      {
+       "pl": "dać znać; poinformować",
+       "de": "Bescheid geben"
+      },
+      {
+       "pl": "zastrzyk znieczulający",
+       "de": "Betäubungsspritze",
+       "art": "die",
+       "plural": "Betäubungsspritzen"
+      },
+      {
+       "pl": "nawiązywać do; powoływać się na",
+       "de": "Bezug nehmen auf",
+       "ex": "Yasmin nimmt Bezug auf das Telefonat vom Mittwoch."
+      },
+      {
+       "pl": "potwierdzić rezerwację",
+       "de": "die Buchung bestätigen"
+      },
+      {
+       "pl": "złożyć zamówienie",
+       "de": "eine Bestellung aufgeben"
+      },
+      {
+       "pl": "przekazać zamówienie (np. telefonicznie)",
+       "de": "eine Bestellung durchgeben"
+      },
+      {
+       "pl": "dać krótką informację zwrotną",
+       "de": "eine kurze Rückmeldung geben"
+      },
+      {
+       "pl": "wyjaśnić otwartą kwestię",
+       "de": "eine offene Frage klären"
+      },
+      {
+       "pl": "rozwiązać konflikt",
+       "de": "einen Konflikt lösen"
+      },
+      {
+       "pl": "ustalić termin dostawy",
+       "de": "einen Liefertermin abklären"
+      },
+      {
+       "pl": "zostać przeszkolonym z obsługi programu",
+       "de": "Einweisung in das Programm bekommen"
+      },
+      {
+       "pl": "dokładnie myć zęby",
+       "de": "gründlich Zähne putzen"
+      },
+      {
+       "pl": "trwałość",
+       "de": "Haltbarkeit",
+       "art": "die"
+      },
+      {
+       "pl": "w pilnych przypadkach",
+       "de": "in dringenden Fällen"
+      },
+      {
+       "pl": "wkład koronowy (inlay)",
+       "de": "Inlay",
+       "art": "das",
+       "plural": "Inlays"
+      },
+      {
+       "pl": "próchnica",
+       "de": "Karies",
+       "art": "die"
+      },
+      {
+       "pl": "ceramika",
+       "de": "Keramik",
+       "art": "die"
+      },
+      {
+       "pl": "laboratorium",
+       "de": "Labor",
+       "art": "das",
+       "plural": "Labore"
+      },
+      {
+       "pl": "rabat ilościowy",
+       "de": "Mengenrabatt",
+       "art": "der",
+       "plural": "Mengenrabatte"
+      },
+      {
+       "pl": "nieporozumienie",
+       "de": "Missverständnis",
+       "art": "das",
+       "plural": "Missverständnisse"
+      },
+      {
+       "pl": "dopytać; zapytać (ponownie)",
+       "de": "nachfragen"
+      },
+      {
+       "pl": "dyżur (np. dentystyczny); pogotowie",
+       "de": "Notdienst",
+       "art": "der",
+       "plural": "Notdienste"
+      },
+      {
+       "pl": "bez wcześniejszego umówienia; bez zapowiedzi",
+       "de": "ohne Voranmeldung"
+      },
+      {
+       "pl": "podanie ceny; informacja o cenie",
+       "de": "Preisangabe",
+       "art": "die",
+       "plural": "Preisangaben"
+      },
+      {
+       "pl": "obniżka ceny; rabat",
+       "de": "Preisnachlass",
+       "art": "der",
+       "plural": "Preisnachlässe"
+      },
+      {
+       "pl": "plomba tymczasowa",
+       "de": "provisorische Füllung",
+       "art": "die",
+       "plural": "provisorischen Füllungen"
+      },
+      {
+       "pl": "wytrzymywać ból; znosić ból",
+       "de": "Schmerzen aushalten"
+      },
+      {
+       "pl": "skarżyć się; składać reklamację",
+       "de": "sich beschweren"
+      },
+      {
+       "pl": "zwrócić się do (kogoś)",
+       "de": "sich wenden an"
+      },
+      {
+       "pl": "uzgodniony termin",
+       "de": "vereinbarte Termin",
+       "art": "der",
+       "plural": "vereinbarten Termine"
+      },
+      {
+       "pl": "wpaść; zajrzeć (z wizytą)",
+       "de": "vorbeikommen"
+      }
+     ]
+    },
+    {
+     "id": "7",
+     "title": "Codzienność zawodowa w Niemczech",
+     "cards": [
+      {
+       "pl": "odpowiedni; stosowny",
+       "de": "angemessen"
+      },
+      {
+       "pl": "forma zwracania się (do kogoś)",
+       "de": "Anredeform",
+       "art": "die",
+       "plural": "Anredeformen"
+      },
+      {
+       "pl": "szansa zawodowa",
+       "de": "Berufschance",
+       "art": "die",
+       "plural": "Berufschancen"
+      },
+      {
+       "pl": "zrobić pierwszy krok",
+       "de": "den ersten Schritt machen"
+      },
+      {
+       "pl": "mówić na „ty”",
+       "de": "duzen",
+       "ex": "Alle Mitarbeiter in der Firma duzen sich."
+      },
+      {
+       "pl": "dział zakupów",
+       "de": "Einkauf",
+       "art": "der"
+      },
+      {
+       "pl": "grafik (dyżurów, zmian)",
+       "de": "Einsatzplan",
+       "art": "der",
+       "plural": "Einsatzpläne"
+      },
+      {
+       "pl": "handel detaliczny",
+       "de": "Einzelhandel",
+       "art": "der"
+      },
+      {
+       "pl": "dział finansowy",
+       "de": "Finanzabteilung",
+       "art": "die",
+       "plural": "Finanzabteilungen"
+      },
+      {
+       "pl": "filozofia firmy",
+       "de": "Firmenphilosophie",
+       "art": "die",
+       "plural": "Firmenphilosophien"
+      },
+      {
+       "pl": "formalny; oficjalny",
+       "de": "förmlich"
+      },
+      {
+       "pl": "gastronomia",
+       "de": "Gastronomie",
+       "art": "die"
+      },
+      {
+       "pl": "zarząd; kierownictwo firmy",
+       "de": "Geschäftsleitung (auch: die Geschäftsführung)",
+       "art": "die",
+       "plural": "Geschäftsleitungen"
+      },
+      {
+       "pl": "handel hurtowy; hurt",
+       "de": "Großhandel",
+       "art": "der"
+      },
+      {
+       "pl": "wizerunek",
+       "de": "Image",
+       "art": "das",
+       "plural": "Images"
+      },
+      {
+       "pl": "branża nieruchomości",
+       "de": "Immobilienbranche",
+       "art": "die",
+       "plural": "Immobilienbranchen"
+      },
+      {
+       "pl": "branża IT",
+       "de": "IT-Branche",
+       "art": "die",
+       "plural": "IT-Branchen"
+      },
+      {
+       "pl": "zaproponować komuś przejście na „ty”",
+       "de": "jmdm. (Dat.) das Du anbieten"
+      },
+      {
+       "pl": "konkurencja",
+       "de": "Konkurrenz",
+       "art": "die"
+      },
+      {
+       "pl": "konserwatywny",
+       "de": "konservativ"
+      },
+      {
+       "pl": "dział obsługi klienta",
+       "de": "Kundenbetreuung",
+       "art": "die"
+      },
+      {
+       "pl": "magazyn",
+       "de": "Lager",
+       "art": "das",
+       "plural": "Lager"
+      },
+      {
+       "pl": "swobodny; luźny",
+       "de": "locker"
+      },
+      {
+       "pl": "dział marketingu",
+       "de": "Marketingabteilung",
+       "art": "die",
+       "plural": "Marketingabteilungen"
+      },
+      {
+       "pl": "budowa maszyn (branża)",
+       "de": "Maschinenbau",
+       "art": "der"
+      },
+      {
+       "pl": "media",
+       "de": "Medien (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "przemysł metalowy",
+       "de": "Metallindustrie",
+       "art": "die",
+       "plural": "Metallindustrien"
+      },
+      {
+       "pl": "sektor publiczny; służba publiczna",
+       "de": "öffentliche Dienst",
+       "art": "der"
+      },
+      {
+       "pl": "być na „ty”/na „pan/pani”",
+       "de": "per Du/Sie sein"
+      },
+      {
+       "pl": "dział kadr; dział personalny",
+       "de": "Personalabteilung",
+       "art": "die",
+       "plural": "Personalabteilungen"
+      },
+      {
+       "pl": "przemysł farmaceutyczny",
+       "de": "Pharmaindustrie",
+       "art": "die",
+       "plural": "Pharmaindustrien"
+      },
+      {
+       "pl": "produkcja (dział)",
+       "de": "Produktion",
+       "art": "die"
+      },
+      {
+       "pl": "lekceważący; bez szacunku",
+       "de": "respektlos"
+      },
+      {
+       "pl": "mówić na „pan/pani”",
+       "de": "siezen"
+      },
+      {
+       "pl": "być tematem tabu",
+       "de": "tabu sein"
+      },
+      {
+       "pl": "o bogatej tradycji",
+       "de": "traditionsreich"
+      },
+      {
+       "pl": "transport i logistyka",
+       "de": "Transport und Logistik"
+      },
+      {
+       "pl": "przełożony; przełożona",
+       "de": "Vorgesetzte (auch: die Vorgesetzte)",
+       "art": "der",
+       "plural": "Vorgesetzten"
+      },
+      {
+       "pl": "towar",
+       "de": "Ware",
+       "art": "die",
+       "plural": "Waren"
+      }
+     ]
+    },
+    {
+     "id": "8",
+     "title": "Dokumenty aplikacyjne",
+     "cards": [
+      {
+       "pl": "od czasu do czasu",
+       "de": "ab und zu"
+      },
+      {
+       "pl": "ukończyć (np. szkołę, kurs); odbyć (np. staż)",
+       "de": "absolvieren"
+      },
+      {
+       "pl": "limit wieku; ograniczenie wiekowe",
+       "de": "Altersbegrenzung",
+       "art": "die",
+       "plural": "Altersbegrenzungen"
+      },
+      {
+       "pl": "mechanik instalacji (np. grzewczych, sanitarnych)",
+       "de": "Anlagenmechaniker",
+       "art": "der",
+       "plural": "Anlagenmechaniker"
+      },
+      {
+       "pl": "mechaniczka instalacji (np. grzewczych, sanitarnych)",
+       "de": "Anlagenmechanikerin",
+       "art": "die",
+       "plural": "Anlagenmechanikerinnen"
+      },
+      {
+       "pl": "sprawa; prośba",
+       "de": "Anliegen",
+       "art": "das",
+       "plural": "Anliegen"
+      },
+      {
+       "pl": "nauka zawodu; wykształcenie zawodowe",
+       "de": "Ausbildung",
+       "art": "die",
+       "plural": "Ausbildungen"
+      },
+      {
+       "pl": "zawód wymagający formalnej nauki zawodu",
+       "de": "Ausbildungsberuf",
+       "art": "der",
+       "plural": "Ausbildungsberufe"
+      },
+      {
+       "pl": "praca dorywcza",
+       "de": "Aushilfsjob",
+       "art": "der",
+       "plural": "Aushilfsjobs"
+      },
+      {
+       "pl": "ogłoszenie (o naborze); przetarg",
+       "de": "Ausschreibung",
+       "art": "die",
+       "plural": "Ausschreibungen"
+      },
+      {
+       "pl": "zrobić wrażenie; imponować",
+       "de": "beeindrucken"
+      },
+      {
+       "pl": "robić postępy w karierze; rozwijać się zawodowo",
+       "de": "beruflich vorwärtskommen"
+      },
+      {
+       "pl": "szkoła zawodowa (szkoła branżowa)",
+       "de": "Berufsfachschule",
+       "art": "die",
+       "plural": "Berufsfachschulen"
+      },
+      {
+       "pl": "kolegium zawodowe (szkoła zawodowa)",
+       "de": "Berufskolleg",
+       "art": "das",
+       "plural": "Berufskollegs",
+       "ex": "Zurzeit besucht er das Berufskolleg."
+      },
+      {
+       "pl": "rok przygotowania zawodowego",
+       "de": "Berufsvorbereitungsjahr",
+       "art": "das",
+       "plural": "Berufsvorbereitungsjahre"
+      },
+      {
+       "pl": "dokumenty aplikacyjne",
+       "de": "Bewerbungsunterlagen (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "księgowy (bilansista)",
+       "de": "Bilanzbuchhalter",
+       "art": "der",
+       "plural": "Bilanzbuchhalter"
+      },
+      {
+       "pl": "księgowa (bilansistka)",
+       "de": "Bilanzbuchhalterin",
+       "art": "die",
+       "plural": "Bilanzbuchhalterinnen"
+      },
+      {
+       "pl": "Centrum Informacji Zawodowej (przy agencji pracy)",
+       "de": "BIZ (Berufsinformationszentrum)",
+       "art": "das",
+       "plural": "Berufsinformationszentren"
+      },
+      {
+       "pl": "pracownica biurowa (z wykształceniem handlowym)",
+       "de": "Bürokauffrau",
+       "art": "die",
+       "plural": "Bürokauffrauen"
+      },
+      {
+       "pl": "pracownik biurowy (z wykształceniem handlowym)",
+       "de": "Bürokaufmann",
+       "art": "der",
+       "plural": "Bürokaufleute"
+      },
+      {
+       "pl": "obecny; aktualny",
+       "de": "derzeitig"
+      },
+      {
+       "pl": "skrócić okres nauki zawodu",
+       "de": "die Ausbildung verkürzen"
+      },
+      {
+       "pl": "zdobywać doświadczenie",
+       "de": "Erfahrungen sammeln (auch: Erfahrungen erlangen)"
+      },
+      {
+       "pl": "wyuczony zawód",
+       "de": "erlernte Beruf",
+       "art": "der",
+       "plural": "erlernten Berufe"
+      },
+      {
+       "pl": "stała praca",
+       "de": "feste Arbeit",
+       "art": "die"
+      },
+      {
+       "pl": "akademia doskonalenia zawodowego",
+       "de": "Fortbildungsakademie",
+       "art": "die",
+       "plural": "Fortbildungsakademien"
+      },
+      {
+       "pl": "solidne wykształcenie",
+       "de": "fundierte Ausbildung",
+       "art": "die",
+       "plural": "fundierten Ausbildungen"
+      },
+      {
+       "pl": "ogrodnik",
+       "de": "Gärtner",
+       "art": "der",
+       "plural": "Gärtner"
+      },
+      {
+       "pl": "ogrodniczka",
+       "de": "Gärtnerin",
+       "art": "die",
+       "plural": "Gärtnerinnen"
+      },
+      {
+       "pl": "okazjonalny; sporadyczny",
+       "de": "gelegentlich"
+      },
+      {
+       "pl": "pielęgniarz",
+       "de": "Gesundheits- und Krankenpfleger",
+       "art": "der",
+       "plural": "Gesundheits- und Krankenpfleger"
+      },
+      {
+       "pl": "pielęgniarka",
+       "de": "Gesundheits- und Krankenpflegerin",
+       "art": "die",
+       "plural": "Gesundheits- und Krankenpflegerinnen"
+      },
+      {
+       "pl": "sumienny",
+       "de": "gewissenhaft",
+       "ex": "Ich arbeite gewissenhaft."
+      },
+      {
+       "pl": "język handlowy",
+       "de": "Handelssprache",
+       "art": "die",
+       "plural": "Handelssprachen"
+      },
+      {
+       "pl": "dorabiać; pracować dorywczo",
+       "de": "jobben"
+      },
+      {
+       "pl": "giełda pracy; portal z ofertami pracy",
+       "de": "Jobbörse",
+       "art": "die",
+       "plural": "Jobbörsen"
+      },
+      {
+       "pl": "szwacz",
+       "de": "Näher",
+       "art": "der",
+       "plural": "Näher"
+      },
+      {
+       "pl": "szwaczka",
+       "de": "Näherin",
+       "art": "die",
+       "plural": "Näherinnen"
+      },
+      {
+       "pl": "kierownik działu kadr",
+       "de": "Personalchef",
+       "art": "der",
+       "plural": "Personalchefs"
+      },
+      {
+       "pl": "kierowniczka działu kadr",
+       "de": "Personalchefin",
+       "art": "die",
+       "plural": "Personalchefinnen"
+      },
+      {
+       "pl": "bezproblemowy; sprawny",
+       "de": "reibungslos"
+      },
+      {
+       "pl": "całą dobę; przez okrągłą dobę",
+       "de": "rund um die Uhr"
+      },
+      {
+       "pl": "pracownik obsługi (np. kelner, kelnerka)",
+       "de": "Servicekraft",
+       "art": "die",
+       "plural": "Servicekräfte"
+      },
+      {
+       "pl": "znajomość języków",
+       "de": "Sprachkenntnisse (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "obsługa pokoi (w hotelu); room service",
+       "de": "Zimmerservice",
+       "art": "der"
+      },
+      {
+       "pl": "niezawodny; rzetelny",
+       "de": "zuverlässig"
+      }
+     ]
+    },
+    {
+     "id": "9",
+     "title": "Praca i rodzina",
+     "cards": [
+      {
+       "pl": "40-godzinny tydzień pracy",
+       "de": "40-Stunden-Woche",
+       "art": "die",
+       "plural": "40-Stunden-Wochen"
+      },
+      {
+       "pl": "samotnie wychowujący (dziecko)",
+       "de": "alleinerziehend"
+      },
+      {
+       "pl": "być odpowiednio opłacanym",
+       "de": "angemessen bezahlt werden"
+      },
+      {
+       "pl": "być zdanym (na kogoś/coś); zależeć (od kogoś/czegoś)",
+       "de": "angewiesen sein (auf + Akk.)"
+      },
+      {
+       "pl": "być na dłuższą metę niezadowolonym",
+       "de": "auf Dauer unzufrieden sein"
+      },
+      {
+       "pl": "szansa awansu",
+       "de": "Aufstiegschance",
+       "art": "die",
+       "plural": "Aufstiegschancen"
+      },
+      {
+       "pl": "spotkanie poza firmą (np. u klienta)",
+       "de": "Außentermin",
+       "art": "der",
+       "plural": "Außentermine"
+      },
+      {
+       "pl": "wyrażać wątpliwości; zgłaszać zastrzeżenia",
+       "de": "Bedenken äußern"
+      },
+      {
+       "pl": "godzić pracę z życiem rodzinnym",
+       "de": "Beruf und Familie miteinander vereinbaren"
+      },
+      {
+       "pl": "narada; spotkanie służbowe",
+       "de": "Besprechung",
+       "art": "die",
+       "plural": "Besprechungen"
+      },
+      {
+       "pl": "oferta opieki (nad dziećmi)",
+       "de": "Betreuungsangebot",
+       "art": "das",
+       "plural": "Betreuungsangebote"
+      },
+      {
+       "pl": "negocjować wynagrodzenie",
+       "de": "das Gehalt verhandeln"
+      },
+      {
+       "pl": "(nie) ma chemii; (nie) dogadywać się",
+       "de": "die Chemie stimmt (nicht)"
+      },
+      {
+       "pl": "zachować cierpliwość",
+       "de": "die Geduld bewahren"
+      },
+      {
+       "pl": "mieć dużo pracy; być mocno obciążonym pracą",
+       "de": "ein hohes Arbeitspensum haben"
+      },
+      {
+       "pl": "uprzejmość; wychodzenie naprzeciw (ustępstwo)",
+       "de": "Entgegenkommen",
+       "art": "das"
+      },
+      {
+       "pl": "przyjazny rodzinie",
+       "de": "familienfreundlich"
+      },
+      {
+       "pl": "stałe godziny pracy",
+       "de": "feste Arbeitszeiten"
+      },
+      {
+       "pl": "być wykończonym (zmęczonym)",
+       "de": "fix und fertig sein"
+      },
+      {
+       "pl": "elastyczne godziny pracy",
+       "de": "flexible Arbeitszeiten"
+      },
+      {
+       "pl": "być (nie)uznawanym społecznie",
+       "de": "gesellschaftlich (nicht) anerkannt sein"
+      },
+      {
+       "pl": "ruchomy czas pracy",
+       "de": "Gleitzeit",
+       "art": "die",
+       "ex": "Unsere Firma hat Gleitzeit, wir können zwischen 7 und 9 Uhr morgens anfangen."
+      },
+      {
+       "pl": "wyświadczyć komuś przysługę",
+       "de": "jmdm. einen Gefallen tun",
+       "ex": "Ich tue dir (Dat.) gerne einen Gefallen."
+      },
+      {
+       "pl": "stołówka (zakładowa)",
+       "de": "Kantine",
+       "art": "die",
+       "plural": "Kantinen"
+      },
+      {
+       "pl": "zrobić karierę",
+       "de": "Karriere machen"
+      },
+      {
+       "pl": "godziny obowiązkowej obecności (przy ruchomym czasie pracy)",
+       "de": "Kernzeit",
+       "art": "die",
+       "plural": "Kernzeiten"
+      },
+      {
+       "pl": "monotonne zadanie",
+       "de": "monotone Aufgabe",
+       "art": "die",
+       "plural": "monotonen Aufgaben"
+      },
+      {
+       "pl": "nie robić niczego pochopnego",
+       "de": "nichts Unüberlegtes tun"
+      },
+      {
+       "pl": "musieć liczyć się z każdym groszem",
+       "de": "nichts zu verschenken haben (auch: auf sein Geld achten müssen)"
+      },
+      {
+       "pl": "mieć pierwszeństwo; być priorytetem",
+       "de": "Priorität haben"
+      },
+      {
+       "pl": "załatwiać (po kolei) sprawy",
+       "de": "Sachen abarbeiten"
+      },
+      {
+       "pl": "zachować rzeczowość; pozostać obiektywnym",
+       "de": "sachlich bleiben"
+      },
+      {
+       "pl": "być w złym humorze",
+       "de": "schlecht gelaunt sein"
+      },
+      {
+       "pl": "czuć się przeciążonym / niedostatecznie wykorzystanym (w pracy)",
+       "de": "sich über-/unterfordert fühlen"
+      },
+      {
+       "pl": "nudzić się śmiertelnie",
+       "de": "sich zu Tode langweilen"
+      },
+      {
+       "pl": "świadczenie socjalne",
+       "de": "Sozialleistung",
+       "art": "die",
+       "plural": "Sozialleistungen"
+      },
+      {
+       "pl": "opiekunka dzienna (do dzieci)",
+       "de": "Tagesmutter",
+       "art": "die",
+       "plural": "Tagesmütter"
+      },
+      {
+       "pl": "robić nadgodziny",
+       "de": "Überstunden machen"
+      },
+      {
+       "pl": "uzgodnić w umowie",
+       "de": "vertraglich vereinbaren"
+      },
+      {
+       "pl": "praca zmianowa (zmiany rotacyjne)",
+       "de": "Wechselschicht",
+       "art": "die",
+       "plural": "Wechselschichten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-2",
+   "name": "B2.2",
+   "subtitle": "Einfach besser! Deutsch für Berufssprachkurse B2",
+   "lessons": [
+    {
+     "id": "10",
+     "title": "W podróży służbowej",
+     "cards": [
+      {
+       "pl": "wyjazd (odjazd)",
+       "de": "Abreise",
+       "art": "die",
+       "plural": "Abreisen"
+      },
+      {
+       "pl": "odwołać; odmówić (np. udziału)",
+       "de": "absagen"
+      },
+      {
+       "pl": "przyjazd",
+       "de": "Anreise",
+       "art": "die",
+       "plural": "Anreisen"
+      },
+      {
+       "pl": "rozumieć polecenia; rozumieć instrukcje",
+       "de": "Anweisungen verstehen"
+      },
+      {
+       "pl": "organizować przebieg pracy",
+       "de": "Arbeitsabläufe regeln"
+      },
+      {
+       "pl": "zapisywać etapy pracy krok po kroku",
+       "de": "Arbeitsabschnitte kleinschrittig festhalten"
+      },
+      {
+       "pl": "opis stanowiska pracy",
+       "de": "Arbeitsplatzbeschreibung",
+       "art": "die",
+       "plural": "Arbeitsplatzbeschreibungen"
+      },
+      {
+       "pl": "zapisać na pendrivie",
+       "de": "auf einem Stick speichern"
+      },
+      {
+       "pl": "wyjeżdżać do pracy montażowej (w terenie)",
+       "de": "auf Montage fahren"
+      },
+      {
+       "pl": "sala konferencyjna; sala spotkań",
+       "de": "Besprechungsraum",
+       "art": "der",
+       "plural": "Besprechungsräume"
+      },
+      {
+       "pl": "potwierdzenie rezerwacji",
+       "de": "Buchungsbestätigung",
+       "art": "die",
+       "plural": "Buchungsbestätigungen"
+      },
+      {
+       "pl": "wyłączyć laptopa",
+       "de": "den Laptop herunterfahren"
+      },
+      {
+       "pl": "pokój dwuosobowy",
+       "de": "Doppelzimmer (DZ)",
+       "art": "das",
+       "plural": "Doppelzimmer"
+      },
+      {
+       "pl": "wprowadzić grafikę (np. do dokumentu, systemu)",
+       "de": "eine Grafik einpflegen"
+      },
+      {
+       "pl": "zrobić kopię zapasową",
+       "de": "eine Sicherungskopie machen"
+      },
+      {
+       "pl": "udokumentować czynność na piśmie",
+       "de": "eine Tätigkeit schriftlich dokumentieren"
+      },
+      {
+       "pl": "przedłożyć raport; przedstawić sprawozdanie",
+       "de": "einen Bericht vorlegen"
+      },
+      {
+       "pl": "złożyć kontrpropozycję",
+       "de": "einen Gegenvorschlag machen"
+      },
+      {
+       "pl": "przeprowadzić próbę; zrobić przebieg próbny",
+       "de": "einen Probedurchlauf machen"
+      },
+      {
+       "pl": "zgadzać się (z czymś)",
+       "de": "einverstanden sein"
+      },
+      {
+       "pl": "pokój jednoosobowy",
+       "de": "Einzelzimmer (EZ)",
+       "art": "das",
+       "plural": "Einzelzimmer"
+      },
+      {
+       "pl": "przedstawiać wyniki",
+       "de": "Ergebnisse präsentieren"
+      },
+      {
+       "pl": "wspólnie coś przejrzeć; wspólnie coś omówić",
+       "de": "etw. gemeinsam durchgehen",
+       "ex": "Können wir nochmal alle Schritte gemeinsam durchgehen?"
+      },
+      {
+       "pl": "wspólne dojazdy (grupa osób jeżdżących jednym autem)",
+       "de": "Fahrgemeinschaft",
+       "art": "die",
+       "plural": "Fahrgemeinschaften"
+      },
+      {
+       "pl": "połączenie lotnicze",
+       "de": "Flugverbindung",
+       "art": "die",
+       "plural": "Flugverbindungen"
+      },
+      {
+       "pl": "strefa przemysłowo-usługowa",
+       "de": "Gewerbegebiet",
+       "art": "das",
+       "plural": "Gewerbegebiete"
+      },
+      {
+       "pl": "kategoria hotelu",
+       "de": "Hotelkategorie",
+       "art": "die",
+       "plural": "Hotelkategorien"
+      },
+      {
+       "pl": "spotkanie (służbowe)",
+       "de": "Meeting",
+       "art": "das",
+       "plural": "Meetings"
+      },
+      {
+       "pl": "samochód z wypożyczalni",
+       "de": "Mietauto",
+       "art": "das",
+       "plural": "Mietautos"
+      },
+      {
+       "pl": "dopytać; dopytywać się",
+       "de": "nachfragen"
+      },
+      {
+       "pl": "możliwość parkowania; miejsce parkingowe",
+       "de": "Parkmöglichkeit",
+       "art": "die",
+       "plural": "Parkmöglichkeiten"
+      },
+      {
+       "pl": "zapewnienie jakości",
+       "de": "Qualitätssicherung",
+       "art": "die"
+      },
+      {
+       "pl": "wytyczna; zasada",
+       "de": "Richtlinie",
+       "art": "die",
+       "plural": "Richtlinien"
+      },
+      {
+       "pl": "wyrazić swoją opinię",
+       "de": "seine Meinung ausdrücken"
+      },
+      {
+       "pl": "hotel konferencyjny",
+       "de": "Tagungshotel",
+       "art": "das",
+       "plural": "Tagungshotels"
+      },
+      {
+       "pl": "parking podziemny",
+       "de": "Tiefgarage",
+       "art": "die",
+       "plural": "Tiefgaragen"
+      },
+      {
+       "pl": "prosić o coś",
+       "de": "um etwas bitten"
+      },
+      {
+       "pl": "zebrać dokumenty; skompletować dokumentację",
+       "de": "Unterlagen zusammenstellen"
+      },
+      {
+       "pl": "brygadzista",
+       "de": "Vorarbeiter",
+       "art": "der",
+       "plural": "Vorarbeiter"
+      },
+      {
+       "pl": "brygadzistka",
+       "de": "Vorarbeiterin",
+       "art": "die",
+       "plural": "Vorarbeiterinnen"
+      },
+      {
+       "pl": "poczynić przygotowania",
+       "de": "Vorbereitungen treffen"
+      },
+      {
+       "pl": "sposób postępowania; postępowanie",
+       "de": "Vorgehen",
+       "art": "das"
+      },
+      {
+       "pl": "kategoria pokoju",
+       "de": "Zimmerkategorie",
+       "art": "die",
+       "plural": "Zimmerkategorien"
+      },
+      {
+       "pl": "zgodzić się; przytaknąć",
+       "de": "zustimmen"
+      }
+     ]
+    },
+    {
+     "id": "11",
+     "title": "Rozmowy handlowe i small talk",
+     "cards": [
+      {
+       "pl": "odmowa; odwołanie",
+       "de": "Absage",
+       "art": "die",
+       "plural": "Absagen"
+      },
+      {
+       "pl": "aktualna sytuacja na rynku",
+       "de": "aktuelle Situation auf dem Markt",
+       "art": "die"
+      },
+      {
+       "pl": "porównywać oferty",
+       "de": "Angebote vergleichen"
+      },
+      {
+       "pl": "naklejka",
+       "de": "Aufkleber",
+       "art": "der",
+       "plural": "Aufkleber"
+      },
+      {
+       "pl": "wystawca",
+       "de": "Aussteller",
+       "art": "der",
+       "plural": "Aussteller"
+      },
+      {
+       "pl": "broszura",
+       "de": "Broschüre",
+       "art": "die",
+       "plural": "Broschüren"
+      },
+      {
+       "pl": "karta danych technicznych; karta katalogowa",
+       "de": "Datenblatt",
+       "art": "das",
+       "plural": "Datenblätter"
+      },
+      {
+       "pl": "szczegół",
+       "de": "Detail",
+       "art": "das",
+       "plural": "Details"
+      },
+      {
+       "pl": "usługa",
+       "de": "Dienstleistung",
+       "art": "die",
+       "plural": "Dienstleistungen"
+      },
+      {
+       "pl": "dołączyć cennik",
+       "de": "eine Preisliste beilegen"
+      },
+      {
+       "pl": "omawiać szczegóły",
+       "de": "Einzelheiten besprechen"
+      },
+      {
+       "pl": "wyjątkowy; jedyny w swoim rodzaju",
+       "de": "einzigartig"
+      },
+      {
+       "pl": "filia; oddział",
+       "de": "Filiale",
+       "art": "die",
+       "plural": "Filialen"
+      },
+      {
+       "pl": "ulotka",
+       "de": "Flyer",
+       "art": "der",
+       "plural": "Flyer"
+      },
+      {
+       "pl": "zadawać konkretne pytania",
+       "de": "gezielte Fragen stellen"
+      },
+      {
+       "pl": "gadżet reklamowy",
+       "de": "Give-away",
+       "art": "das",
+       "plural": "Give-aways"
+      },
+      {
+       "pl": "hurtownik",
+       "de": "Großhändler",
+       "art": "der",
+       "plural": "Großhändler"
+      },
+      {
+       "pl": "innowacyjny",
+       "de": "innovativ"
+      },
+      {
+       "pl": "katalog",
+       "de": "Katalog",
+       "art": "der",
+       "plural": "Kataloge"
+      },
+      {
+       "pl": "nie tracić czasu",
+       "de": "keine Zeit verschwenden"
+      },
+      {
+       "pl": "wystawa; prezentacja oferty (firm)",
+       "de": "Leistungsschau",
+       "art": "die",
+       "plural": "Leistungsschauen"
+      },
+      {
+       "pl": "warunki dostawy i płatności",
+       "de": "Liefer- und Zahlungsbedingungen (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "logo",
+       "de": "Logo",
+       "art": "das",
+       "plural": "Logos"
+      },
+      {
+       "pl": "próbka; wzór",
+       "de": "Muster",
+       "art": "das",
+       "plural": "Muster"
+      },
+      {
+       "pl": "robić notatki",
+       "de": "Notizen machen"
+      },
+      {
+       "pl": "plakat",
+       "de": "Poster",
+       "art": "das",
+       "plural": "Poster"
+      },
+      {
+       "pl": "zaznaczyć swoją obecność; pokazać się",
+       "de": "Präsenz zeigen"
+      },
+      {
+       "pl": "prezentować produkty",
+       "de": "Produkte präsentieren"
+      },
+      {
+       "pl": "stojak na prospekty",
+       "de": "Prospektständer",
+       "art": "der",
+       "plural": "Prospektständer"
+      },
+      {
+       "pl": "jakość",
+       "de": "Qualität",
+       "art": "die",
+       "plural": "Qualitäten"
+      },
+      {
+       "pl": "zadawać pytania (doprecyzowujące)",
+       "de": "Rückfragen stellen"
+      },
+      {
+       "pl": "sezon",
+       "de": "Saison",
+       "art": "die",
+       "plural": "Saisons"
+      },
+      {
+       "pl": "skupić się na rozmowie",
+       "de": "sich auf das Gespräch konzentrieren"
+      },
+      {
+       "pl": "wymyślić praktyczne rozwiązanie",
+       "de": "sich eine praktische Lösung ausdenken"
+      },
+      {
+       "pl": "dowiadywać się o trendach; śledzić trendy",
+       "de": "sich über Trends informieren"
+      },
+      {
+       "pl": "stoisko",
+       "de": "Stand",
+       "art": "der",
+       "plural": "Stände"
+      },
+      {
+       "pl": "start-up; młoda firma",
+       "de": "Start-up-Unternehmen",
+       "art": "das",
+       "plural": "Start-up-Unternehmen"
+      },
+      {
+       "pl": "lista rzeczy do zrobienia",
+       "de": "To-do-Liste",
+       "art": "die",
+       "plural": "To-do-Listen"
+      },
+      {
+       "pl": "osiągać obroty; generować sprzedaż",
+       "de": "Umsatz machen"
+      },
+      {
+       "pl": "organizator",
+       "de": "Veranstalter",
+       "art": "der",
+       "plural": "Veranstalter"
+      },
+      {
+       "pl": "wizytówka",
+       "de": "Visitenkarte",
+       "art": "die",
+       "plural": "Visitenkarten"
+      },
+      {
+       "pl": "konserwacja; serwis techniczny",
+       "de": "Wartung",
+       "art": "die",
+       "plural": "Wartungen"
+      },
+      {
+       "pl": "upominek reklamowy",
+       "de": "Werbegeschenk",
+       "art": "das",
+       "plural": "Werbegeschenke",
+       "ex": "Werbegeschenke sind kostenlos."
+      },
+      {
+       "pl": "konkurent",
+       "de": "Wettbewerber",
+       "art": "der",
+       "plural": "Wettbewerber"
+      },
+      {
+       "pl": "konkurencyjny (zdolny do konkurowania)",
+       "de": "wettbewerbsfähig"
+      },
+      {
+       "pl": "zgoda; potwierdzenie (np. udziału)",
+       "de": "Zusage",
+       "art": "die",
+       "plural": "Zusagen"
+      }
+     ]
+    },
+    {
+     "id": "12",
+     "title": "Oferty i negocjacje",
+     "cards": [
+      {
+       "pl": "z zakładu (koszty transportu ponosi kupujący)",
+       "de": "ab Werk"
+      },
+      {
+       "pl": "zapytanie (ofertowe)",
+       "de": "Anfrage",
+       "art": "die",
+       "plural": "Anfragen"
+      },
+      {
+       "pl": "być bankrutem; zbankrutować",
+       "de": "bankrott sein"
+      },
+      {
+       "pl": "przy odbiorze towaru",
+       "de": "bei Erhalt der Ware"
+      },
+      {
+       "pl": "cena brutto",
+       "de": "Bruttopreis",
+       "art": "der",
+       "plural": "Bruttopreise"
+      },
+      {
+       "pl": "komunikacja biurowa",
+       "de": "Bürokommunikation",
+       "art": "die"
+      },
+      {
+       "pl": "oferta jest ważna do …",
+       "de": "das Angebot ist gültig bis …"
+      },
+      {
+       "pl": "wymienić towar",
+       "de": "die Ware umtauschen"
+      },
+      {
+       "pl": "dopłata za ekspres; opłata za dostawę ekspresową",
+       "de": "Eilzuschlag",
+       "art": "der",
+       "plural": "Eilzuschläge"
+      },
+      {
+       "pl": "złożyć ofertę; przedstawić ofertę",
+       "de": "ein Angebot unterbreiten (auch: ein Angebot machen)"
+      },
+      {
+       "pl": "negocjować ofertę",
+       "de": "ein Angebot verhandeln"
+      },
+      {
+       "pl": "franco granica (dostawa na koszt sprzedającego do granicy)",
+       "de": "frei Grenze"
+      },
+      {
+       "pl": "dostawa gratis do domu; franco odbiorca",
+       "de": "frei Haus"
+      },
+      {
+       "pl": "najwcześniej",
+       "de": "frühestens"
+      },
+      {
+       "pl": "popularne programy komputerowe",
+       "de": "gängige Computerprogramme"
+      },
+      {
+       "pl": "cena łączna; cena całkowita",
+       "de": "Gesamtpreis",
+       "art": "der",
+       "plural": "Gesamtpreise"
+      },
+      {
+       "pl": "najwyżej; co najwyżej",
+       "de": "höchstens"
+      },
+      {
+       "pl": "w załączniku",
+       "de": "im Anhang"
+      },
+      {
+       "pl": "łącznie z obowiązującym ustawowo podatkiem VAT",
+       "de": "inklusive der gesetzlich geltenden Mehrwertsteuer"
+      },
+      {
+       "pl": "nie udzielać gwarancji",
+       "de": "keine Garantie übernehmen"
+      },
+      {
+       "pl": "koszty dostawy",
+       "de": "Lieferkosten (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "mailing; wysyłka reklamowa",
+       "de": "Mailing",
+       "art": "das",
+       "plural": "Mailings"
+      },
+      {
+       "pl": "co najmniej; przynajmniej",
+       "de": "mindestens"
+      },
+      {
+       "pl": "cena netto",
+       "de": "Nettopreis",
+       "art": "der",
+       "plural": "Nettopreise"
+      },
+      {
+       "pl": "pozyskiwanie nowych klientów",
+       "de": "Neukundengewinnung",
+       "art": "die"
+      },
+      {
+       "pl": "obniżka ceny; upust",
+       "de": "Preisnachlass",
+       "art": "der",
+       "plural": "Preisnachlässe"
+      },
+      {
+       "pl": "rabat; zniżka",
+       "de": "Rabatt",
+       "art": "der",
+       "plural": "Rabatte"
+      },
+      {
+       "pl": "płatność ratalna; spłata w ratach",
+       "de": "Ratenzahlung",
+       "art": "die",
+       "plural": "Ratenzahlungen"
+      },
+      {
+       "pl": "skonto (rabat za szybką płatność)",
+       "de": "Skonto",
+       "art": "das",
+       "plural": "Skontos"
+      },
+      {
+       "pl": "specjalne życzenie; indywidualne zamówienie",
+       "de": "Sonderwunsch",
+       "art": "der",
+       "plural": "Sonderwünsche"
+      },
+      {
+       "pl": "najpóźniej",
+       "de": "spätestens"
+      },
+      {
+       "pl": "oferta niewiążąca",
+       "de": "unverbindliche Angebot",
+       "art": "das",
+       "plural": "unverbindlichen Angebote"
+      },
+      {
+       "pl": "wysyłka",
+       "de": "Versand",
+       "art": "der"
+      },
+      {
+       "pl": "znajomość sprzedaży; wiedza z zakresu sprzedaży",
+       "de": "Vertriebskenntnisse (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "przedpłata; zaliczka",
+       "de": "Vorauszahlung",
+       "art": "die",
+       "plural": "Vorauszahlungen"
+      },
+      {
+       "pl": "dzień roboczy",
+       "de": "Werktag",
+       "art": "der",
+       "plural": "Werktage"
+      },
+      {
+       "pl": "płatne w ciągu … dni",
+       "de": "zahlbar innerhalb von … Tagen"
+      },
+      {
+       "pl": "zorientowany na przyszłość; przyszłościowy",
+       "de": "zukunftsorientiert"
+      },
+      {
+       "pl": "plus obowiązujący ustawowo podatek VAT",
+       "de": "zuzüglich der gesetzlich geltenden Mehrwertsteuer"
+      }
+     ]
+    },
+    {
+     "id": "13",
+     "title": "Zamawianie i płacenie",
+     "cards": [
+      {
+       "pl": "(podzielone) przez",
+       "de": "(geteilt) durch"
+      },
+      {
+       "pl": "jedna ósma",
+       "de": "Achtel",
+       "art": "das",
+       "plural": "Achtel"
+      },
+      {
+       "pl": "nazwa artykułu; opis artykułu",
+       "de": "Artikelbezeichnung",
+       "art": "die",
+       "plural": "Artikelbezeichnungen"
+      },
+      {
+       "pl": "numer artykułu",
+       "de": "Artikelnummer",
+       "art": "die",
+       "plural": "Artikelnummern"
+      },
+      {
+       "pl": "płatność gotówką",
+       "de": "Barzahlung",
+       "art": "die",
+       "plural": "Barzahlungen"
+      },
+      {
+       "pl": "stały klient; obecny klient",
+       "de": "Bestandskunde",
+       "art": "der",
+       "plural": "Bestandskunden"
+      },
+      {
+       "pl": "numer zamówienia",
+       "de": "Bestellnummer",
+       "art": "die",
+       "plural": "Bestellnummern"
+      },
+      {
+       "pl": "budżet",
+       "de": "Budget",
+       "art": "das",
+       "plural": "Budgets"
+      },
+      {
+       "pl": "kwota jest płatna do …",
+       "de": "der Betrag ist fällig zum …"
+      },
+      {
+       "pl": "płatność wpłynęła",
+       "de": "die Zahlung ist eingegangen"
+      },
+      {
+       "pl": "jedna trzecia",
+       "de": "Drittel",
+       "art": "das",
+       "plural": "Drittel"
+      },
+      {
+       "pl": "zostawić wiadomość",
+       "de": "eine Nachricht hinterlassen"
+      },
+      {
+       "pl": "uregulować rachunek; zapłacić fakturę",
+       "de": "eine Rechnung begleichen (auch: eine Rechnung bezahlen)"
+      },
+      {
+       "pl": "kwota w wysokości …",
+       "de": "einen Betrag in Höhe von …"
+      },
+      {
+       "pl": "przelać kwotę",
+       "de": "einen Betrag überweisen"
+      },
+      {
+       "pl": "pobrać kwotę z konta",
+       "de": "einen Betrag vom Konto abbuchen"
+      },
+      {
+       "pl": "być w sprzedaży; być dostępnym (o towarze)",
+       "de": "erhältlich sein"
+      },
+      {
+       "pl": "uznać coś za bezprzedmiotowe (nieaktualne)",
+       "de": "etw. als gegenstandslos betrachten"
+      },
+      {
+       "pl": "równa się",
+       "de": "gleich"
+      },
+      {
+       "pl": "dobrze/źle gospodarować (pieniędzmi)",
+       "de": "gut/schlecht wirtschaften"
+      },
+      {
+       "pl": "zapłacić gotówką",
+       "de": "in bar bezahlen"
+      },
+      {
+       "pl": "przekazać komuś coś (np. wiadomość)",
+       "de": "jmdm. etw. ausrichten",
+       "ex": "Kann ich Herrn Maier etwas ausrichten?"
+      },
+      {
+       "pl": "przecinek",
+       "de": "Komma",
+       "art": "das",
+       "plural": "Kommas"
+      },
+      {
+       "pl": "numer klienta",
+       "de": "Kundennummer",
+       "art": "die",
+       "plural": "Kundennummern"
+      },
+      {
+       "pl": "upomnienie; wezwanie do zapłaty",
+       "de": "Mahnung",
+       "art": "die",
+       "plural": "Mahnungen"
+      },
+      {
+       "pl": "razy",
+       "de": "mal"
+      },
+      {
+       "pl": "minus",
+       "de": "minus"
+      },
+      {
+       "pl": "nowy klient",
+       "de": "Neukunde",
+       "art": "der",
+       "plural": "Neukunden"
+      },
+      {
+       "pl": "internetowy serwis płatności",
+       "de": "Online-Bezahldienst",
+       "art": "der",
+       "plural": "Online-Bezahldienste"
+      },
+      {
+       "pl": "bankowość internetowa",
+       "de": "Onlinebanking",
+       "art": "das"
+      },
+      {
+       "pl": "sklep internetowy",
+       "de": "Onlineshop",
+       "art": "der",
+       "plural": "Onlineshops"
+      },
+      {
+       "pl": "poleceniem zapłaty",
+       "de": "per Lastschrift"
+      },
+      {
+       "pl": "przelewem",
+       "de": "per Überweisung"
+      },
+      {
+       "pl": "plus",
+       "de": "plus"
+      },
+      {
+       "pl": "obawy dotyczące bezpieczeństwa",
+       "de": "Sicherheitsbedenken (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "zostać; pozostawać (np. o pieniądzach)",
+       "de": "übrig sein"
+      },
+      {
+       "pl": "być dostępnym; być do dyspozycji",
+       "de": "verfügbar sein"
+      },
+      {
+       "pl": "sprzedaż wysyłkowa",
+       "de": "Versandhandel",
+       "art": "der"
+      },
+      {
+       "pl": "ćwierć; jedna czwarta",
+       "de": "Viertel",
+       "art": "das",
+       "plural": "Viertel"
+      },
+      {
+       "pl": "odbiorca płatności",
+       "de": "Zahlungsempfänger",
+       "art": "der",
+       "plural": "Zahlungsempfänger"
+      },
+      {
+       "pl": "przypomnienie o płatności",
+       "de": "Zahlungserinnerung",
+       "art": "die",
+       "plural": "Zahlungserinnerungen"
+      },
+      {
+       "pl": "wydać … euro",
+       "de": "… Euro ausgeben"
+      }
+     ]
+    },
+    {
+     "id": "14",
+     "title": "Konflikty i reklamacje",
+     "cards": [
+      {
+       "pl": "wymaganie; wymóg",
+       "de": "Anforderung",
+       "art": "die",
+       "plural": "Anforderungen"
+      },
+      {
+       "pl": "odpowiadać na skargi; odpowiadać na reklamacje",
+       "de": "Beschwerden beantworten"
+      },
+      {
+       "pl": "ocena; opinia (np. w internecie)",
+       "de": "Bewertung",
+       "art": "die",
+       "plural": "Bewertungen"
+      },
+      {
+       "pl": "pracować na granicy możliwości",
+       "de": "bis an die Grenzen arbeiten"
+      },
+      {
+       "pl": "sprawdzić metody pracy",
+       "de": "die Arbeitsweisen überprüfen"
+      },
+      {
+       "pl": "planować poszczególne etapy produkcji",
+       "de": "die einzelnen Produktionsschritte planen"
+      },
+      {
+       "pl": "zwiększyć motywację",
+       "de": "die Motivation steigern"
+      },
+      {
+       "pl": "stale ulepszać produkty",
+       "de": "die Produkte kontinuierlich verbessern"
+      },
+      {
+       "pl": "zapewnić jakość",
+       "de": "die Qualität sicherstellen"
+      },
+      {
+       "pl": "poprawić sytuację gospodarczą",
+       "de": "die wirtschaftliche Situation verbessern"
+      },
+      {
+       "pl": "znaleźć rozwiązanie",
+       "de": "eine Lösung finden"
+      },
+      {
+       "pl": "usunąć skutki jednorazowego incydentu",
+       "de": "einen einmaligen Vorfall beseitigen"
+      },
+      {
+       "pl": "usunąć błąd; naprawić usterkę",
+       "de": "einen Fehler beheben"
+      },
+      {
+       "pl": "przyznać się do błędu",
+       "de": "einen Fehler zugeben"
+      },
+      {
+       "pl": "zaoferować bon (upominkowy)",
+       "de": "einen Gutschein anbieten"
+      },
+      {
+       "pl": "rozczarowanie",
+       "de": "Enttäuschung",
+       "art": "die",
+       "plural": "Enttäuschungen"
+      },
+      {
+       "pl": "żałować czegoś",
+       "de": "etw. bedauern"
+      },
+      {
+       "pl": "uogólniać coś",
+       "de": "etw. verallgemeinern"
+      },
+      {
+       "pl": "przekazać coś dalej",
+       "de": "etw. weitergeben"
+      },
+      {
+       "pl": "naprawić coś; zadośćuczynić za coś",
+       "de": "etw. wiedergutmachen"
+      },
+      {
+       "pl": "coś więcej się nie powtórzy",
+       "de": "etwas wird nicht wieder vorkommen"
+      },
+      {
+       "pl": "wadliwy; błędny",
+       "de": "fehlerhaft"
+      },
+      {
+       "pl": "być zmuszonym coś zrobić",
+       "de": "gezwungen sein, etw. zu tun"
+      },
+      {
+       "pl": "nie polecać kogoś (innym)",
+       "de": "jmdn. nicht weiterempfehlen",
+       "ex": "Ich werde Sie nicht weiterempfehlen."
+      },
+      {
+       "pl": "konsekwencja; skutek",
+       "de": "Konsequenz",
+       "art": "die",
+       "plural": "Konsequenzen"
+      },
+      {
+       "pl": "konstruktywna dyskusja (o spornych kwestiach)",
+       "de": "konstruktive Streitgespräch",
+       "art": "das",
+       "plural": "konstruktiven Streitgespräche"
+      },
+      {
+       "pl": "nie odpowiadać podanym informacjom; być niezgodnym z opisem",
+       "de": "nicht den Angaben entsprechen"
+      },
+      {
+       "pl": "norma",
+       "de": "Norm",
+       "art": "die",
+       "plural": "Normen"
+      },
+      {
+       "pl": "definiować procesy",
+       "de": "Prozesse definieren"
+      },
+      {
+       "pl": "spisywać procesy; dokumentować procesy na piśmie",
+       "de": "Prozesse schriftlich festhalten",
+       "ex": "Jede Firma hält ihre Prozesse schriftlich fest."
+      },
+      {
+       "pl": "system zarządzania jakością",
+       "de": "Qualitätsmanagementsystem",
+       "art": "das",
+       "plural": "Qualitätsmanagementsysteme"
+      },
+      {
+       "pl": "wygrać spór; zostać uznanym za mającego rację",
+       "de": "recht bekommen"
+      },
+      {
+       "pl": "czuć się niekomfortowo (przez coś); odczuwać coś jako uciążliwe",
+       "de": "sich gestört fühlen"
+      },
+      {
+       "pl": "postawić się w sytuacji drugiej osoby",
+       "de": "sich in die Situation des anderen versetzen"
+      },
+      {
+       "pl": "kierować się potrzebami klientów",
+       "de": "sich nach den Bedürfnissen der Kunden richten (sich nach + Dat. richten)"
+      },
+      {
+       "pl": "spór; ostra dyskusja",
+       "de": "Streitgespräch",
+       "art": "das",
+       "plural": "Streitgespräche"
+      },
+      {
+       "pl": "prosić o wyrozumiałość",
+       "de": "um Verständnis bitten"
+      },
+      {
+       "pl": "niesprawiedliwy",
+       "de": "ungerecht"
+      },
+      {
+       "pl": "okazać zrozumienie; okazać wyrozumiałość",
+       "de": "Verständnis zeigen"
+      },
+      {
+       "pl": "incydent; zdarzenie",
+       "de": "Vorfall",
+       "art": "der",
+       "plural": "Vorfälle"
+      },
+      {
+       "pl": "zarzut; wyrzut",
+       "de": "Vorwurf",
+       "art": "der",
+       "plural": "Vorwürfe"
+      }
+     ]
+    },
+    {
+     "id": "15",
+     "title": "Planowanie spotkania",
+     "cards": [
+      {
+       "pl": "porządek obrad; agenda",
+       "de": "Agenda",
+       "art": "die",
+       "plural": "Agenden"
+      },
+      {
+       "pl": "zapowiedź; ogłoszenie",
+       "de": "Ankündigung",
+       "art": "die",
+       "plural": "Ankündigungen"
+      },
+      {
+       "pl": "wniosek",
+       "de": "Antrag",
+       "art": "der",
+       "plural": "Anträge"
+      },
+      {
+       "pl": "perspektywa; spojrzenie w przyszłość",
+       "de": "Ausblick",
+       "art": "der",
+       "plural": "Ausblicke",
+       "ex": "TOP 1 ist „Projektplanung und Ausblick ins neue Jahr“."
+      },
+      {
+       "pl": "projektor",
+       "de": "Beamer",
+       "art": "der",
+       "plural": "Beamer"
+      },
+      {
+       "pl": "raport; sprawozdanie",
+       "de": "Bericht",
+       "art": "der",
+       "plural": "Berichte"
+      },
+      {
+       "pl": "protokół ze spotkania",
+       "de": "Besprechungsprotokoll",
+       "art": "das",
+       "plural": "Besprechungsprotokolle"
+      },
+      {
+       "pl": "materiały na spotkanie",
+       "de": "Besprechungsunterlagen (tylko l.mn.)",
+       "art": "die"
+      },
+      {
+       "pl": "controlling (kontrola finansowa)",
+       "de": "Controlling",
+       "art": "das"
+      },
+      {
+       "pl": "być zdania, że …",
+       "de": "der Ansicht sein, dass …"
+      },
+      {
+       "pl": "przeprowadzić spotkanie; odbyć spotkanie",
+       "de": "ein Meeting abhalten"
+      },
+      {
+       "pl": "przesunąć termin na wcześniej",
+       "de": "einen Termin vorziehen"
+      },
+      {
+       "pl": "protokół ustaleń (zawierający tylko wyniki)",
+       "de": "Ergebnisprotokoll",
+       "art": "das",
+       "plural": "Ergebnisprotokolle"
+      },
+      {
+       "pl": "flipchart",
+       "de": "Flipchart",
+       "art": "das",
+       "plural": "Flipcharts"
+      },
+      {
+       "pl": "dostęp do internetu",
+       "de": "Internetzugang",
+       "art": "der",
+       "plural": "Internetzugänge"
+      },
+      {
+       "pl": "bilans roczny",
+       "de": "Jahresbilanz",
+       "art": "die",
+       "plural": "Jahresbilanzen"
+      },
+      {
+       "pl": "niecały; prawie (np. knapp 50 %)",
+       "de": "knapp"
+      },
+      {
+       "pl": "ekran (projekcyjny)",
+       "de": "Leinwand",
+       "art": "die",
+       "plural": "Leinwände"
+      },
+      {
+       "pl": "wysyłać e-mailem; mailować",
+       "de": "mailen"
+      },
+      {
+       "pl": "zebranie pracowników",
+       "de": "Mitarbeiterbesprechung",
+       "art": "die",
+       "plural": "Mitarbeiterbesprechungen"
+      },
+      {
+       "pl": "karta moderacyjna (do warsztatów)",
+       "de": "Moderationskarte",
+       "art": "die",
+       "plural": "Moderationskarten"
+      },
+      {
+       "pl": "walizka moderatora (z materiałami do warsztatów)",
+       "de": "Moderationskoffer",
+       "art": "der",
+       "plural": "Moderationskoffer"
+      },
+      {
+       "pl": "dopytywać; zapytać ponownie",
+       "de": "nachfragen"
+      },
+      {
+       "pl": "zrozumieć (czyjś tok myślenia); odtworzyć (w myślach)",
+       "de": "nachvollziehen"
+      },
+      {
+       "pl": "przyłącze sieciowe; gniazdo sieciowe",
+       "de": "Netzwerkanschluss",
+       "art": "der",
+       "plural": "Netzwerkanschlüsse"
+      },
+      {
+       "pl": "tablica korkowa; tablica ogłoszeń",
+       "de": "Pinnwand",
+       "art": "die",
+       "plural": "Pinnwände"
+      },
+      {
+       "pl": "prognoza",
+       "de": "Prognose",
+       "art": "die",
+       "plural": "Prognosen",
+       "ex": "Der Vertrieb gibt eine Prognose über die Preisentwicklung."
+      },
+      {
+       "pl": "prezentacja projektu",
+       "de": "Projektvorstellung",
+       "art": "die",
+       "plural": "Projektvorstellungen"
+      },
+      {
+       "pl": "protokołować; sporządzać protokół",
+       "de": "protokollieren"
+      },
+      {
+       "pl": "zestawienie kwartalne",
+       "de": "Quartalsaufstellung",
+       "art": "die",
+       "plural": "Quartalsaufstellungen"
+      },
+      {
+       "pl": "wskaźnik; odsetek",
+       "de": "Quote",
+       "art": "die",
+       "plural": "Quoten"
+      },
+      {
+       "pl": "podsumowanie (minionego okresu); spojrzenie wstecz",
+       "de": "Rückblick",
+       "art": "der",
+       "plural": "Rückblicke"
+      },
+      {
+       "pl": "posiedzenie; zebranie",
+       "de": "Sitzung",
+       "art": "die",
+       "plural": "Sitzungen"
+      },
+      {
+       "pl": "sala konferencyjna",
+       "de": "Tagungsraum",
+       "art": "der",
+       "plural": "Tagungsräume"
+      },
+      {
+       "pl": "spotkanie zespołu",
+       "de": "Teambesprechung",
+       "art": "die",
+       "plural": "Teambesprechungen"
+      },
+      {
+       "pl": "punkt porządku obrad",
+       "de": "TOP (Tagesordnungspunkt)",
+       "art": "der",
+       "plural": "TOPs"
+      },
+      {
+       "pl": "około; mniej więcej",
+       "de": "ungefähr (auch: ca.)"
+      },
+      {
+       "pl": "protokół przebiegu (szczegółowy)",
+       "de": "Verlaufsprotokoll",
+       "art": "das",
+       "plural": "Verlaufsprotokolle"
+      },
+      {
+       "pl": "spotkanie wstępne; rozmowa przygotowawcza",
+       "de": "Vorbesprechung",
+       "art": "die",
+       "plural": "Vorbesprechungen"
+      },
+      {
+       "pl": "tablica suchościeralna",
+       "de": "Whiteboard",
+       "art": "das",
+       "plural": "Whiteboards"
+      },
+      {
+       "pl": "sprzeciwiać się; zaprzeczać",
+       "de": "widersprechen"
+      },
+      {
+       "pl": "zgadzać się; wyrażać zgodę",
+       "de": "zustimmen"
+      }
+     ]
+    },
+    {
+     "id": "16",
+     "title": "Przepisy w miejscu pracy",
+     "cards": [
+      {
+       "pl": "osłona; pokrywa",
+       "de": "Abdeckung",
+       "art": "die",
+       "plural": "Abdeckungen"
+      },
+      {
+       "pl": "aktualizować",
+       "de": "aktualisieren"
+      },
+      {
+       "pl": "styk przyłączeniowy",
+       "de": "Anschlusskontakt",
+       "art": "der",
+       "plural": "Anschlusskontakte",
+       "ex": "Beachten Sie die richtige Position der Anschlusskontakte."
+      },
+      {
+       "pl": "obuwie ochronne (but ochronny)",
+       "de": "Arbeitsschutzschuh",
+       "art": "der",
+       "plural": "Arbeitsschutzschuhe"
+      },
+      {
+       "pl": "niezdolność do pracy",
+       "de": "Arbeitsunfähigkeit",
+       "art": "die"
+      },
+      {
+       "pl": "grupa zawodowa",
+       "de": "Berufsgruppe",
+       "art": "die",
+       "plural": "Berufsgruppen"
+      },
+      {
+       "pl": "przepis; postanowienie",
+       "de": "Bestimmung",
+       "art": "die",
+       "plural": "Bestimmungen"
+      },
+      {
+       "pl": "konieczność wynikająca z potrzeb zakładu pracy",
+       "de": "betriebliche Notwendigkeit",
+       "art": "die",
+       "plural": "betrieblichen Notwendigkeiten"
+      },
+      {
+       "pl": "krwawienie",
+       "de": "Blutung",
+       "art": "die",
+       "plural": "Blutungen"
+      },
+      {
+       "pl": "stracić równowagę",
+       "de": "das Gleichgewicht verlieren"
+      },
+      {
+       "pl": "wyświetlacz",
+       "de": "Display",
+       "art": "das",
+       "plural": "Displays"
+      },
+      {
+       "pl": "zatrzaskiwać się; wskakiwać na miejsce",
+       "de": "einrasten"
+      },
+      {
+       "pl": "konfigurować; urządzać",
+       "de": "einrichten"
+      },
+      {
+       "pl": "udzielić pierwszej pomocy",
+       "de": "Erste Hilfe leisten"
+      },
+      {
+       "pl": "osoba udzielająca pierwszej pomocy",
+       "de": "Ersthelfer",
+       "art": "der",
+       "plural": "Ersthelfer"
+      },
+      {
+       "pl": "osoba udzielająca pierwszej pomocy (kobieta)",
+       "de": "Ersthelferin",
+       "art": "die",
+       "plural": "Ersthelferinnen"
+      },
+      {
+       "pl": "ewakuacja",
+       "de": "Evakuierung",
+       "art": "die",
+       "plural": "Evakuierungen"
+      },
+      {
+       "pl": "droga ewakuacyjna",
+       "de": "Fluchtweg (auch: der Rettungsweg)",
+       "art": "der",
+       "plural": "Fluchtwege"
+      },
+      {
+       "pl": "zwolnienie z obowiązku świadczenia pracy",
+       "de": "Freistellung",
+       "art": "die",
+       "plural": "Freistellungen"
+      },
+      {
+       "pl": "odbiór nadgodzin (czasem wolnym)",
+       "de": "Freizeitausgleich",
+       "art": "der"
+      },
+      {
+       "pl": "ochrona słuchu; ochronniki słuchu",
+       "de": "Gehörschutz",
+       "art": "der"
+      },
+      {
+       "pl": "pobierać (z internetu); ściągać",
+       "de": "herunterladen"
+      },
+      {
+       "pl": "narażać na niebezpieczeństwo",
+       "de": "in Gefahr bringen"
+      },
+      {
+       "pl": "rok kalendarzowy",
+       "de": "Kalenderjahr",
+       "art": "das",
+       "plural": "Kalenderjahre"
+      },
+      {
+       "pl": "nawigować; poruszać się (np. po menu)",
+       "de": "navigieren"
+      },
+      {
+       "pl": "wyjście awaryjne",
+       "de": "Notausgang",
+       "art": "der",
+       "plural": "Notausgänge"
+      },
+      {
+       "pl": "strzałka",
+       "de": "Pfeil",
+       "art": "der",
+       "plural": "Pfeile"
+      },
+      {
+       "pl": "rana tłuczona; rozcięcie skóry",
+       "de": "Platzwunde",
+       "art": "die",
+       "plural": "Platzwunden"
+      },
+      {
+       "pl": "kod QR",
+       "de": "QR-Code",
+       "art": "der",
+       "plural": "QR-Codes"
+      },
+      {
+       "pl": "karetka pogotowia",
+       "de": "Rettungswagen",
+       "art": "der",
+       "plural": "Rettungswagen"
+      },
+      {
+       "pl": "ryzyko poślizgnięcia się",
+       "de": "Rutschgefahr",
+       "art": "die"
+      },
+      {
+       "pl": "miejsce zbiórki",
+       "de": "Sammelstelle",
+       "art": "die",
+       "plural": "Sammelstellen"
+      },
+      {
+       "pl": "ratownik medyczny; sanitariusz",
+       "de": "Sanitäter",
+       "art": "der",
+       "plural": "Sanitäter"
+      },
+      {
+       "pl": "ratowniczka medyczna; sanitariuszka",
+       "de": "Sanitäterin",
+       "art": "die",
+       "plural": "Sanitäterinnen"
+      },
+      {
+       "pl": "wyposażenie ochronne; środki ochrony osobistej",
+       "de": "Schutzausrüstung",
+       "art": "die",
+       "plural": "Schutzausrüstungen"
+      },
+      {
+       "pl": "okulary ochronne",
+       "de": "Schutzbrille",
+       "art": "die",
+       "plural": "Schutzbrillen"
+      },
+      {
+       "pl": "kask ochronny",
+       "de": "Schutzhelm",
+       "art": "der",
+       "plural": "Schutzhelme"
+      },
+      {
+       "pl": "przestrzegać przepisów bezpieczeństwa",
+       "de": "Sicherheitsvorschriften befolgen"
+      },
+      {
+       "pl": "lokalizacja; miejsce (położenie)",
+       "de": "Standort",
+       "art": "der",
+       "plural": "Standorte"
+      },
+      {
+       "pl": "ryzyko potknięcia się",
+       "de": "Stolpergefahr",
+       "art": "die"
+      },
+      {
+       "pl": "ryzyko upadku",
+       "de": "Sturzgefahr",
+       "art": "die"
+      },
+      {
+       "pl": "ekran dotykowy",
+       "de": "Touchscreen",
+       "art": "der",
+       "plural": "Touchscreens"
+      },
+      {
+       "pl": "port USB; gniazdo USB",
+       "de": "USB-Anschluss",
+       "art": "der",
+       "plural": "USB-Anschlüsse"
+      },
+      {
+       "pl": "powiększać; przybliżać (obraz)",
+       "de": "zoomen"
+      }
+     ]
+    },
+    {
+     "id": "17",
+     "title": "Wszystko o umowie o pracę",
+     "cards": [
+      {
+       "pl": "upływ okresu wypowiedzenia",
+       "de": "Ablauf der Kündigungsfrist",
+       "art": "der"
+      },
+      {
+       "pl": "upomnienie (formalne, od pracodawcy)",
+       "de": "Abmahnung",
+       "art": "die",
+       "plural": "Abmahnungen"
+      },
+      {
+       "pl": "potrącać; odejmować",
+       "de": "abziehen"
+      },
+      {
+       "pl": "zaliczenie pozostałego urlopu",
+       "de": "Anrechnung des Resturlaubs",
+       "art": "die"
+      },
+      {
+       "pl": "ubezpieczenie na wypadek bezrobocia",
+       "de": "Arbeitslosenversicherung",
+       "art": "die",
+       "plural": "Arbeitslosenversicherungen"
+      },
+      {
+       "pl": "zaświadczenie lekarskie",
+       "de": "ärztliche Bescheinigung",
+       "art": "die",
+       "plural": "ärztlichen Bescheinigungen"
+      },
+      {
+       "pl": "z przyczyn dotyczących zakładu pracy",
+       "de": "aus betrieblichen Gründen"
+      },
+      {
+       "pl": "zezwolenie wyjątkowe",
+       "de": "Ausnahmegenehmigung",
+       "art": "die",
+       "plural": "Ausnahmegenehmigungen"
+      },
+      {
+       "pl": "awans",
+       "de": "Beförderung",
+       "art": "die",
+       "plural": "Beförderungen"
+      },
+      {
+       "pl": "na czas określony; terminowy",
+       "de": "befristet"
+      },
+      {
+       "pl": "obustronnie; z obu stron",
+       "de": "beiderseits"
+      },
+      {
+       "pl": "załoga; personel",
+       "de": "Belegschaft",
+       "art": "die",
+       "plural": "Belegschaften"
+      },
+      {
+       "pl": "wypowiedzenie z przyczyn ekonomicznych (dotyczących zakładu pracy)",
+       "de": "betriebsbedingte Kündigung",
+       "art": "die",
+       "plural": "betriebsbedingten Kündigungen"
+      },
+      {
+       "pl": "wynagrodzenie brutto",
+       "de": "Bruttovergütung",
+       "art": "die",
+       "plural": "Bruttovergütungen"
+      },
+      {
+       "pl": "przedłużyć umowę",
+       "de": "den Vertrag verlängern"
+      },
+      {
+       "pl": "potrącać (z wynagrodzenia); zatrzymywać",
+       "de": "einbehalten"
+      },
+      {
+       "pl": "coś wymaga formy pisemnej",
+       "de": "etwas bedarf der Schriftform"
+      },
+      {
+       "pl": "dalsze wypłacanie wynagrodzenia",
+       "de": "Fortzahlung des Gehalts (auch: die Fortzahlung der Vergütung)",
+       "art": "die"
+      },
+      {
+       "pl": "zwolnienie z obowiązku świadczenia pracy",
+       "de": "Freistellung",
+       "art": "die",
+       "plural": "Freistellungen"
+      },
+      {
+       "pl": "cecha przywódcza; umiejętność kierownicza",
+       "de": "Führungsqualität",
+       "art": "die",
+       "plural": "Führungsqualitäten"
+      },
+      {
+       "pl": "równouprawnienie",
+       "de": "Gleichberechtigung",
+       "art": "die"
+      },
+      {
+       "pl": "praca na zlecenie (za honorarium)",
+       "de": "Honorartätigkeit",
+       "art": "die",
+       "plural": "Honorartätigkeiten"
+      },
+      {
+       "pl": "pracować zdalnie (z domu)",
+       "de": "im Homeoffice arbeiten"
+      },
+      {
+       "pl": "integracja",
+       "de": "Integration",
+       "art": "die"
+      },
+      {
+       "pl": "sprawa wewnętrzna",
+       "de": "interne Angelegenheit",
+       "art": "die",
+       "plural": "internen Angelegenheiten"
+      },
+      {
+       "pl": "podatek kościelny",
+       "de": "Kirchensteuer",
+       "art": "die",
+       "plural": "Kirchensteuern"
+      },
+      {
+       "pl": "wyznanie",
+       "de": "Konfession",
+       "art": "die",
+       "plural": "Konfessionen"
+      },
+      {
+       "pl": "podatek od wynagrodzenia",
+       "de": "Lohnsteuer",
+       "art": "die",
+       "plural": "Lohnsteuern"
+      },
+      {
+       "pl": "praca dorywcza poniżej 603 Euro miesięcznie",
+       "de": "Minijob",
+       "art": "der",
+       "plural": "Minijobs"
+      },
+      {
+       "pl": "następca",
+       "de": "Nachfolger",
+       "art": "der",
+       "plural": "Nachfolger"
+      },
+      {
+       "pl": "następczyni",
+       "de": "Nachfolgerin",
+       "art": "die",
+       "plural": "Nachfolgerinnen"
+      },
+      {
+       "pl": "praca dodatkowa; zajęcie dodatkowe",
+       "de": "Nebentätigkeit",
+       "art": "die",
+       "plural": "Nebentätigkeiten"
+      },
+      {
+       "pl": "zarobek netto",
+       "de": "Nettoverdienst",
+       "art": "der",
+       "plural": "Nettoverdienste"
+      },
+      {
+       "pl": "ubezpieczenie pielęgnacyjne",
+       "de": "Pflegeversicherung",
+       "art": "die",
+       "plural": "Pflegeversicherungen"
+      },
+      {
+       "pl": "regularny tygodniowy czas pracy",
+       "de": "regelmäßige wöchentliche Arbeitszeit",
+       "art": "die",
+       "plural": "regelmäßigen wöchentlichen Arbeitszeiten"
+      },
+      {
+       "pl": "ubezpieczenie emerytalne",
+       "de": "Rentenversicherung",
+       "art": "die",
+       "plural": "Rentenversicherungen"
+      },
+      {
+       "pl": "osoba z ciężką niepełnosprawnością",
+       "de": "Schwerbehinderte (auch: die Schwerbehinderte)",
+       "art": "der",
+       "plural": "Schwerbehinderten"
+      },
+      {
+       "pl": "zgłosić się jako osoba poszukująca pracy",
+       "de": "sich arbeitssuchend melden",
+       "ex": "Sie sind dazu verpflichtet, sich bei der Agentur für Arbeit arbeitssuchend zu melden."
+      },
+      {
+       "pl": "dodatek solidarnościowy (podatek)",
+       "de": "Soli (Solidaritätszuschlag)",
+       "art": "der"
+      },
+      {
+       "pl": "okres karencji (wstrzymanie zasiłku dla bezrobotnych)",
+       "de": "Sperrzeit",
+       "art": "die",
+       "plural": "Sperrzeiten"
+      },
+      {
+       "pl": "klasa podatkowa",
+       "de": "Steuerklasse",
+       "art": "die",
+       "plural": "Steuerklassen"
+      },
+      {
+       "pl": "umowa o dzieło",
+       "de": "Werkvertrag",
+       "art": "der",
+       "plural": "Werkverträge"
+      },
+      {
+       "pl": "praca tymczasowa (przez agencję)",
+       "de": "Zeitarbeit",
+       "art": "die"
+      }
+     ]
+    }
+   ]
   }
  ]
 };
