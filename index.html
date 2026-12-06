@@ -119,6 +119,7 @@ function splitDe(de){
   return m && m[1] ? {word:m[1], forms:m[2]} : {word:de, forms:''};
 }
 function pluralWord(n){ return n===1?'fiszka':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?'fiszki':'fiszek'; }
+function lessonWord(n){ return n===1?'lekcja':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?'lekcje':'lekcji'; }
 
 // ---- routing: #/ , #/a1-1 , #/a1-1/1
 function route(){
@@ -148,7 +149,7 @@ function levels(){
       <button class="item" data-go="#/${l.id}">
         <div class="badge">${esc(l.name)}</div>
         <div class="grow"><div class="t">Poziom ${esc(l.name)}</div>
-        <div class="m">${l.lessons.length} ${l.lessons.length===1?'lekcja':'lekcje'}</div></div>
+        <div class="m">${l.lessons.length} ${lessonWord(l.lessons.length)}</div></div>
         <span class="chev">›</span>
       </button>`).join('')}
     </div>`;
