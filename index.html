@@ -288,15 +288,14 @@ a.btn,a.tab,a.more{text-decoration:none;color:inherit}
 }
 @media (max-width:899px){.sgrid{display:flex;flex-direction:column}}
 
-/* ---------- kod ucznia ---------- */
+/* ---------- konto ucznia ---------- */
 .kbar{display:flex;justify-content:flex-end;margin:-40px 0 -4px}
 .kchip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:2px solid var(--line);border-radius:999px;background:var(--surface);box-shadow:var(--sh-sm);text-align:left;position:relative;z-index:31}
-.kchip:active,.kcopy:active{transform:translate(2px,2px);box-shadow:none}
+.kchip:active{transform:translate(2px,2px);box-shadow:none}
 .kkey{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);background:var(--accent);display:grid;place-items:center;flex:none}
 .kkey .icon{width:16px;height:16px}
 .kkey.big{width:40px;height:40px;border-width:2px}.kkey.big .icon{width:20px;height:20px}
 .ksave .t3{font-size:16px;line-height:1.25}
-.kchip.new .kkey{background:var(--surface)}
 .kt{display:flex;flex-direction:column;line-height:1.15}
 .kt small{font:800 9px/1.3 var(--disp);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
 .kt b{font:700 14px/1.2 var(--sans);letter-spacing:.04em}
@@ -306,10 +305,6 @@ a.btn,a.tab,a.more{text-decoration:none;color:inherit}
 .khead{display:flex;align-items:center;gap:10px}.khead .t2{flex:1;margin:0}
 .kic{width:32px;height:32px;display:grid;place-items:center;flex:none}
 .kp{margin:0;font:400 14px/1.45 var(--sans);color:var(--ink2)}
-.kbox{display:flex;gap:10px;align-items:stretch}
-.kcode{flex:1;min-width:0;display:flex;align-items:center;min-height:56px;padding:0 16px;border:2px solid var(--line);border-radius:16px;background:var(--surface2);font:700 22px/1 var(--disp);letter-spacing:.05em;white-space:nowrap;-webkit-user-select:all;user-select:all}
-.kcopy{width:56px;flex:none;display:grid;place-items:center;border:2px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--sh-sm)}
-.kcopy.ok{background:var(--accent)}
 .kok{display:flex;align-items:center;gap:6px;margin:0;font:700 14px var(--sans)}.kok .icon{width:18px;height:18px}
 .ktip{display:flex;gap:10px;padding:12px 14px;border:1.5px solid var(--line);border-radius:16px;background:var(--selected)}
 .ktip p{margin:0;font:400 14px/1.45 var(--sans)}
@@ -321,12 +316,21 @@ a.btn,a.tab,a.more{text-decoration:none;color:inherit}
 .kerr{margin:0;font:500 14px/1.4 var(--sans);color:var(--crit)}
 .ksave{padding:16px;display:flex;flex-direction:column;gap:12px}
 .ktop{display:flex;align-items:center;gap:12px}.ktop>div{display:flex;flex-direction:column;gap:2px}
-.ksave .kcode{font-size:20px}
 .kfoot{display:flex;justify-content:flex-end}
 .khome{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .kwrap{position:relative;z-index:30;flex:none}
 .kbg{position:fixed;inset:0;z-index:29}
 .kpop{position:absolute;right:0;top:calc(100% + 12px);width:400px;z-index:32;background:var(--surface);border:2px solid var(--line);border-radius:20px;box-shadow:var(--sh-modal);padding:20px;display:flex;flex-direction:column;gap:16px;text-align:left}
+.kkey.ini{font:800 14px/1 var(--disp)}
+.kt b{max-width:min(56vw,240px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kin.mail{font:500 18px var(--sans);letter-spacing:0;text-transform:none}
+.kbtns{display:flex;flex-direction:column;gap:12px}
+.btn.kbtn{min-height:52px;font-size:15px;box-shadow:var(--sh-sm)}
+.glogo{width:20px;height:20px;flex:none}
+.btn.danger{background:var(--crit);color:#fff}
+.klink.center{align-self:center}
+.kpriv{margin:0}.kpriv a{color:var(--link);font-weight:700;text-underline-offset:3px}
+@media (min-width:900px){.ksheet{left:0;right:0;margin:0 auto;width:480px;bottom:32px;border-bottom:2px solid var(--line);border-radius:24px;box-shadow:var(--sh-modal);padding-bottom:24px}.ksheet .khandle{display:none}}
 </style>
 </head>
 <body>
@@ -347,8 +351,8 @@ const ICONS={
  cards:'<rect x="4" y="6.5" width="10" height="13" rx="2" transform="rotate(-12 9 13)"/><path d="M14.5 5.5l4.5 1.5-3.5 11"/>',
  rosette:'<circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5L7 20l5-2.5 5 2.5-1.8-6.5"/>',bulb:'<path d="M9 17h6M10 20.5h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.7.5 1.1v.5h6V15c0-.4.2-.8.5-1.1A6 6 0 0012 3z"/>',
  pencil:'<path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5z"/><path d="M13.5 7l3 3"/>',
- key:'<path d="M2.6 17.4A2 2 0 002 18.8V21a1 1 0 001 1h3a1 1 0 001-1v-1a1 1 0 011-1h1a1 1 0 001-1v-1a1 1 0 011-1h.2a2 2 0 001.4-.6l.8-.8a6.5 6.5 0 10-4-4z"/><path d="M16.5 7.5h.01"/>',
- copy:'<rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16a2 2 0 01-2-2V4a2 2 0 012-2h10a2 2 0 012 2"/>'
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0115 0"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/>'
 };
 const I=(n,c="icon")=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -378,7 +382,7 @@ function setLevel(v){S.level=v;try{localStorage.setItem(LKEY,v)}catch(e){}}
 /* ---------- adresy (#/…) ---------- */
 function go(h,replace){const full="#"+h;if(location.hash===full){route();return}if(replace)location.replace(full);else location.hash=full}
 function route(){
-  D=mq.matches;FB=null;MODAL=null;KOD=null;KCOPIED=false;
+  D=mq.matches;FB=null;MODAL=null;ACC=null;NUDGE_OFF=false;
   const p=location.hash.replace(/^#\/?/,"").split("/").filter(Boolean).map(s=>{try{return decodeURIComponent(s)}catch(e){return s}});
   if(p[0]==="sciezka")S.view="path";
   else if(p[0]==="temat"&&T(p[1])){S.topic=p[1];S.view=p[2]==="ukonczony"?"topicDone":"topic";if(S.view==="topic"&&T(p[1]).level!==S.level)setLevel(T(p[1]).level)}
@@ -449,7 +453,7 @@ function lessonRow(x,i,desk){const p=prog(x.lesson.id),ok=isDone(p);
 
 /* ---------- ekrany: przeglądanie ---------- */
 function vHome(){const ts=levelTopics(),passed=ts.reduce((n,t)=>n+t.lessons.filter(x=>prog(x.lesson.id).status==="pass").length,0),c=contInfo(),f=fiszkiStats();
-  return `<section class="screen browse">${hdr("start")}<div class="body top"><div class="khome"><div><h1 class="t1">Cześć! Co dziś ćwiczymy?</h1><p class="muted" style="margin:6px 0 0">${c?"Wróć do przerwanej lekcji albo wybierz sekcję.":"Wybierz sekcję i zaczynamy."}</p></div>${`<div class="kwrap">${kodChip()}${kodPop()}</div>`}</div>${c?contCard(c):""}
+  return `<section class="screen browse">${hdr("start")}<div class="body top"><div class="khome"><div><h1 class="t1">Cześć! Co dziś ćwiczymy?</h1><p class="muted" style="margin:6px 0 0">${c?"Wróć do przerwanej lekcji albo wybierz sekcję.":"Wybierz sekcję i zaczynamy."}</p></div>${`<div class="kwrap">${accChip()}${accPop()}</div>`}</div>${c?contCard(c):""}
   <div class="home-sec"><div class="card scard"><div class="row"><span class="ic">${I("school")}</span><div><div class="cap brand">Gramatyka</div><h2 class="t1">Lekcje</h2></div></div><p class="muted">Krótka teoria na kartach i test na koniec. Jedna lekcja to ok. 10 minut.</p><div class="chips"><span class="chip">Poziom ${S.level}</span><span class="chip">${ts.length} ${plural(ts.length,"temat","tematy","tematów")}</span><span class="chip">${passed} ${plural(passed,"zaliczona","zaliczone","zaliczonych")}</span></div><a class="btn primary" href="#/sciezka">Otwórz Moją ścieżkę</a></div>
   <div class="card scard"><div class="row"><span class="ic bank">${I("cards")}</span><div><div class="cap brand">Słownictwo</div><h2 class="t1">Bank słów</h2></div></div><p class="muted">Fiszki ze słówkami z podręczników, od A1 do B2. Nieznane słowa wracają, aż je zapamiętasz.</p><div class="chips"><span class="chip">${f.cards} ${plural(f.cards,"fiszka","fiszki","fiszek")}</span><span class="chip">${f.levels} ${plural(f.levels,"poziom","poziomy","poziomów")}</span></div><a class="btn primary" href="#/slowa">Ucz się słówek</a></div></div>
   ${ts.length?`<div class="row-between"><h2 class="t2">Moja ścieżka · ${S.level}</h2><a class="more" href="#/sciezka">Wszystkie tematy${I("chev")}</a></div><div class="tgrid">${ts.map(t=>topicCard(t)).join("")}</div>`:""}</div></section>`}
@@ -504,23 +508,22 @@ function vLevel(){if(D)return vBankSplit();const l=lvById(S.bankLv),s=lvStats(l)
 function vBankSplit(){const l=lvById(S.bankLv)||lvById(lastBankLv())||F.levels[0];const s=lvStats(l);
   return `<section class="screen browse">${hdr("bank")}<div class="body top"><h1 class="t1">Bank słów</h1><div class="split"><div class="col">${helloSmall()}<span class="lbl">Wybierz poziom</span>${F.levels.map(x=>lvRowSm(x,x===l)).join("")}</div><div class="card detail"><span class="cap brand">Poziom · ${esc(l.name)}</span><h2 class="t1">Poziom ${esc(l.name)}</h2>${l.subtitle?`<p class="muted">${esc(l.subtitle)}</p>`:""}<div class="chips"><span class="chip">${zestawow(s.sets)}</span><span class="chip">${fiszek(s.n)}</span><span class="chip">umiesz ${s.known}</span></div><hr><span class="lbl">Zestawy</span><div class="sgrid">${l.lessons.map(x=>setRow(l,x,true)).join("")}</div></div></div></div></section>`}
 
-/* ---------- kod ucznia: ten sam postęp na innych urządzeniach ----------
-   Postęp (lekcje:v1 + known:*) trafia do Firestore (REST, bez SDK) pod dokumentem postep/<kod>.
-   Bez uzupełnionego FIREBASE kod i tak powstaje i jest widoczny, tylko nic się nie wysyła. */
-const FIREBASE={projectId:"deutsch-mit-piotr",apiKey:"AIzaSyDB2r3sbvfJ3X1s_mLjMu5Qp3fkIy9G8pA"}; /* klucz webowy jest jawny z założenia; dostępu pilnują reguły Firestore */
-const SYNC=!!(FIREBASE.projectId&&FIREBASE.apiKey);
-const KOD_KEY="kod:v1",KOD_SAVED="kod:zapisany",KOD_NEW="kod:nowy";
+/* ---------- konto ucznia: ten sam postęp na każdym urządzeniu ----------
+   Logowanie: Google albo link w mailu (Firebase Auth, SDK z gstatic, ładowane dopiero gdy potrzebne).
+   Postęp (lekcje:v1 + known:*) leży w Firestore pod konta/<uid> (REST z tokenem logowania).
+   Konto jest opcjonalne: bez logowania wszystko działa lokalnie. */
+const FIREBASE={projectId:"deutsch-mit-piotr",apiKey:"AIzaSyDB2r3sbvfJ3X1s_mLjMu5Qp3fkIy9G8pA",authDomain:"deutsch-mit-piotr.firebaseapp.com"}; /* klucz webowy jest jawny z założenia; dostępu pilnują reguły Firestore */
+const FB_SDK="https://www.gstatic.com/firebasejs/13.4.0/";
+const ACC_KEY="konto:v1",EMAIL_KEY="konto:email",NUDGE_KEY="konto:zacheta",REDIR_KEY="konto:przekierowanie";
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const lsSet=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
-let KOD=null,KCOPIED=false; /* KOD: otwarte okno {mode:"show"|"enter",copied,val,err,busy}; KCOPIED: skopiowano na tym ekranie wyniku */
-const myCode=()=>lsGet(KOD_KEY);
-const codeSaved=()=>lsGet(KOD_SAVED)==="1";
-const CODE_ABC="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; /* bez O/0 i I/1 */
-function newCode(){const d=new Date(),mmyy=String(d.getMonth()+1).padStart(2,"0")+String(d.getFullYear()).slice(-2);const r=new Uint32Array(6);crypto.getRandomValues(r);return "D-"+mmyy+"-"+[...r].map(x=>CODE_ABC[x%32]).join("")}
-function normCode(v){const t=String(v||"").toUpperCase().replace(/[^A-Z0-9]/g,"");const m=t.match(/^D(\d{4})([A-Z0-9]{6})$/);return m?"D-"+m[1]+"-"+m[2]:null}
-function knownKeys(){const out=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith("known:"))out.push(k)}}catch(e){}return out}
+["kod:v1","kod:nowy","kod:zapisany"].forEach(k=>lsSet(k,null)); /* po dawnym kodzie ucznia */
+let ACC=null; /* otwarte okno konta: {mode:"login"|"email"|"sent"|"account"|"del"|"nudge"|"confirm",val,err,busy,n,email,link} */
+let USER=null;try{USER=JSON.parse(lsGet(ACC_KEY))}catch(e){} /* {uid,email,name}: zapamiętane, żeby przycisk konta nie mrugał przy starcie */
+let NUDGE_OFF=false; /* „Nie teraz” na karcie pod wynikiem lekcji (do następnego ekranu) */
+const knownKeys=()=>{const out=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith("known:"))out.push(k)}}catch(e){}return out};
 const readArr=k=>{try{const a=JSON.parse(localStorage.getItem(k));return Array.isArray(a)?a:[]}catch(e){return[]}};
-function hasProgress(){return Object.values(P).some(p=>p&&p.status&&p.status!=="new")||knownKeys().some(k=>readArr(k).length>0)}
+const totalKnown=()=>knownKeys().reduce((n,k)=>n+readArr(k).length,0);
 function snapshot(){const lekcje={},known={};for(const [id,p] of Object.entries(P))if(p&&p.status&&p.status!=="new")lekcje[id]=p;for(const k of knownKeys()){const a=readArr(k);if(a.length)known[k.slice(6)]=a}return{v:1,lekcje,known}}
 const RANK={new:0,active:1,done:2,pass:3};
 function mergeLesson(a,b){if(!a||!b)return a||b;const ta=a.t||0,tb=b.t||0,pickB=tb>ta||(tb===ta&&(RANK[b.status]||0)>(RANK[a.status]||0));
@@ -535,48 +538,105 @@ function applyRemote(r){if(!r||typeof r!=="object")return;
   for(const [k,arr] of Object.entries(r.known||{})){if(!Array.isArray(arr))continue;const key="known:"+k,u=[...new Set([...readArr(key),...arr])];try{localStorage.setItem(key,JSON.stringify(u))}catch(e){}
     if(S.st&&knownKey(S.st.lv.id,S.st.set.id)===key){const s=new Set(arr);S.st.set.cards.forEach((c,i)=>{if(s.has(c.de))S.st.known.add(i)})}}
 }
-const docUrl=(c,q)=>"https://firestore.googleapis.com/v1/projects/"+FIREBASE.projectId+"/databases/(default)/documents/postep/"+encodeURIComponent(c)+"?key="+FIREBASE.apiKey+(q||"");
-async function pull(c){const r=await fetch(docUrl(c));if(r.status===404)return null;if(!r.ok)throw new Error("http "+r.status);const j=await r.json();return JSON.parse(j.fields.data.stringValue)}
-async function pushNow(keepalive,tries=0){if(!SYNC)return;const c=myCode();if(!c)return;const isNew=lsGet(KOD_NEW)==="1";
+/* Firebase Auth: ładowane przy starcie tylko dla zalogowanych; inaczej dopiero gdy na ekranie jest przycisk logowania */
+let fbP=null;
+function fb(){if(fbP)return fbP;
+  fbP=(async()=>{const [a,u]=await Promise.all([import(FB_SDK+"firebase-app.js"),import(FB_SDK+"firebase-auth.js")]);
+    const auth=u.getAuth(a.initializeApp({apiKey:FIREBASE.apiKey,authDomain:FIREBASE.authDomain,projectId:FIREBASE.projectId}));auth.languageCode="pl";
+    if(u.isSignInWithEmailLink(auth,location.href)){const link=location.href,email=lsGet(EMAIL_KEY);history.replaceState(null,"",location.pathname+location.hash);
+      if(email){try{await u.signInWithEmailLink(auth,email,link);lsSet(EMAIL_KEY,null)}catch(e){toast("Ten link już wygasł albo był użyty. Wyślij nowy.")}}
+      else{ACC={mode:"confirm",val:"",link};render()}}
+    if(lsGet(REDIR_KEY)){lsSet(REDIR_KEY,null);try{await u.getRedirectResult(auth)}catch(e){}}
+    u.onAuthStateChanged(auth,user=>{onUser(user)});
+    return{u,auth}})();
+  fbP.catch(()=>{fbP=null});return fbP}
+let TOKEN=null;
+async function token(){const {auth}=await fb();const u=auth.currentUser;if(!u)throw new Error("auth");TOKEN=await u.getIdToken();return TOKEN}
+const docUrl=()=>"https://firestore.googleapis.com/v1/projects/"+FIREBASE.projectId+"/databases/(default)/documents/konta/"+encodeURIComponent(USER.uid);
+async function pullMerge(){const r=await fetch(docUrl(),{headers:{Authorization:"Bearer "+await token()}});
+  if(r.ok){const j=await r.json();const before=JSON.stringify(snapshot());applyRemote(JSON.parse(j.fields.data.stringValue));if(JSON.stringify(snapshot())!==before)render()}
+  else if(r.status!==404)throw new Error("http "+r.status);
+  await pushNow()}
+async function pushNow(keepalive){if(!USER)return;const t=keepalive&&TOKEN?TOKEN:await token();
   const body=JSON.stringify({fields:{data:{stringValue:JSON.stringify(snapshot())},updated:{timestampValue:new Date().toISOString()}}});
-  const r=await fetch(docUrl(c,isNew?"&currentDocument.exists=false":""),{method:"PATCH",headers:{"Content-Type":"application/json"},body,keepalive:!!keepalive&&body.length<60000});
-  if(r.ok){if(isNew)lsSet(KOD_NEW,null);return}
-  if(isNew&&tries<3){let st="";try{st=(await r.json()).error.status}catch(e){}
-    if(st==="FAILED_PRECONDITION"||st==="ALREADY_EXISTS"){lsSet(KOD_KEY,newCode());return pushNow(keepalive,tries+1)}} /* taki kod już jest: losujemy inny */
-}
+  const r=await fetch(docUrl(),{method:"PATCH",headers:{"Content-Type":"application/json",Authorization:"Bearer "+t},body,keepalive:!!keepalive&&body.length<60000});
+  if(!r.ok)throw new Error("http "+r.status)}
 let pushT=null;
-function schedulePush(){if(!SYNC)return;clearTimeout(pushT);pushT=setTimeout(()=>{pushT=null;pushNow().catch(()=>{})},2500)}
+function schedulePush(){clearTimeout(pushT);pushT=setTimeout(()=>{pushT=null;pushNow().catch(()=>{})},2500)}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&pushT){clearTimeout(pushT);pushT=null;pushNow(true).catch(()=>{})}});
-/* kod powstaje przy pierwszym postępie */
-function afterChange(){if(!myCode()&&hasProgress()){lsSet(KOD_KEY,newCode());lsSet(KOD_NEW,"1")}if(myCode())schedulePush()}
-async function syncStart(){afterChange();const c=myCode();if(!SYNC||!c||lsGet(KOD_NEW)==="1")return;
-  try{const r=await pull(c);if(r){const before=JSON.stringify(snapshot());applyRemote(r);if(JSON.stringify(snapshot())!==before&&!KOD)render()}schedulePush()}catch(e){}}
-async function copyCode(){const c=myCode();try{await navigator.clipboard.writeText(c);return true}catch(e){}
-  try{const t=document.createElement("textarea");t.value=c;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();const ok=document.execCommand("copy");t.remove();return ok}catch(e){return false}}
-async function kodConnect(){if(!KOD||KOD.busy)return;const v=normCode(KOD.val);
-  const fail=m=>{KOD.busy=false;KOD.err=m;render()};
-  if(!v)return fail("Kod wygląda tak: D-1226-K7QM9P. Sprawdź, czy wpisałeś go w całości.");
-  if(v===myCode())return fail("To jest kod z tego urządzenia. Wpisz kod z innego urządzenia.");
-  if(!SYNC)return fail("Łączenie postępu jeszcze nie działa. Spróbuj za kilka dni.");
-  KOD.busy=true;KOD.err=null;render();
-  try{const r=await pull(v);if(!r)return fail("Nie znamy takiego kodu. Sprawdź, czy nie ma literówki.");
-    applyRemote(r);lsSet(KOD_KEY,v);lsSet(KOD_NEW,null);lsSet(KOD_SAVED,"1");KOD=null;pushNow().catch(()=>{});toast("Postęp połączony. Ten kod działa teraz też tutaj.")}
-  catch(e){fail("Brak połączenia z internetem. Spróbuj jeszcze raz.")}}
+function afterChange(){if(USER)schedulePush()}
+async function onUser(user){
+  if(!user){if(USER){USER=null;lsSet(ACC_KEY,null);render()}return}
+  const fresh=!(USER&&USER.uid===user.uid);
+  USER={uid:user.uid,email:user.email||"",name:user.displayName||""};lsSet(ACC_KEY,JSON.stringify(USER));
+  if(fresh){ACC=null;NUDGE_OFF=false}
+  try{await pullMerge()}catch(e){}
+  if(fresh)toast("Zalogowano. Postęp zapisany na koncie.");else render()}
+function syncStart(){if(USER||lsGet(REDIR_KEY)||/[?&]oobCode=/.test(location.search))fb().catch(()=>{})}
+/* akcje logowania */
+const accFail=m=>{if(ACC){ACC.busy=false;ACC.err=m;render()}else toast(m)};
+async function signGoogle(){let x;try{x=await fb()}catch(e){return toast("Brak połączenia z internetem. Spróbuj jeszcze raz.")}
+  const {u,auth}=x,prov=new u.GoogleAuthProvider();
+  try{await u.signInWithPopup(auth,prov)}
+  catch(e){const c=e&&e.code||"";
+    if(c==="auth/popup-blocked"||c==="auth/operation-not-supported-in-this-environment"){lsSet(REDIR_KEY,"1");try{await u.signInWithRedirect(auth,prov)}catch(e2){lsSet(REDIR_KEY,null);accFail("Nie udało się otworzyć logowania Google. Spróbuj przez e-mail.")}}
+    else if(c!=="auth/popup-closed-by-user"&&c!=="auth/cancelled-popup-request")accFail(c==="auth/network-request-failed"?"Brak połączenia z internetem. Spróbuj jeszcze raz.":"Nie udało się zalogować przez Google. Spróbuj jeszcze raz albo przez e-mail.")}}
+const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+async function sendLink(resend){if(!ACC||ACC.busy)return;const email=(resend?ACC.email:String(ACC.val||"")).trim();
+  if(!okEmail(email))return accFail("Sprawdź adres e-mail. Powinien wyglądać tak: imie@gmail.com.");
+  ACC.busy=true;ACC.err=null;render();
+  try{const {u,auth}=await fb();await u.sendSignInLinkToEmail(auth,email,{url:location.origin+location.pathname,handleCodeInApp:true});
+    lsSet(EMAIL_KEY,email);ACC={mode:"sent",email};if(resend)toast("Wysłaliśmy nowy link.");else render()}
+  catch(e){const c=e&&e.code||"";accFail(c==="auth/invalid-email"?"Sprawdź adres e-mail.":c==="auth/quota-exceeded"||c==="auth/too-many-requests"?"Za dużo prób. Spróbuj za kilka minut.":"Nie udało się wysłać linku. Sprawdź internet i spróbuj jeszcze raz.")}}
+async function confirmLink(){if(!ACC||ACC.busy)return;const email=String(ACC.val||"").trim();
+  if(!okEmail(email))return accFail("Sprawdź adres e-mail.");
+  ACC.busy=true;ACC.err=null;render();
+  try{const {u,auth}=await fb();await u.signInWithEmailLink(auth,email,ACC.link);lsSet(EMAIL_KEY,null)}
+  catch(e){accFail(e&&e.code==="auth/invalid-email"?"To nie ten adres. Wpisz e-mail, na który przyszedł link.":"Ten link już wygasł albo był użyty. Wyślij nowy.")}}
+function clearLocal(){P={};try{localStorage.removeItem(KEY)}catch(e){}knownKeys().forEach(k=>lsSet(k,null));lsSet(NUDGE_KEY,null);S.st=null}
+async function signOutNow(){if(!ACC||ACC.busy)return;ACC.busy=true;ACC.err=null;render();
+  try{clearTimeout(pushT);pushT=null;await pushNow()}catch(e){return accFail("Nie udało się zapisać postępu na koncie. Sprawdź internet i spróbuj jeszcze raz.")}
+  try{const {u,auth}=await fb();await u.signOut(auth)}catch(e){}
+  USER=null;lsSet(ACC_KEY,null);clearLocal();ACC=null;toast("Wylogowano. Twój postęp czeka na koncie.")}
+async function deleteNow(){if(!ACC||ACC.busy)return;ACC.busy=true;ACC.err=null;render();
+  try{const {auth}=await fb();const user=auth.currentUser;if(!user)throw new Error("auth");
+    clearTimeout(pushT);pushT=null;
+    const r=await fetch(docUrl(),{method:"DELETE",headers:{Authorization:"Bearer "+await token()}});if(!r.ok&&r.status!==404)throw new Error("http "+r.status);
+    try{await user.delete()}catch(e){if(e&&e.code==="auth/requires-recent-login"){const {u}=await fb();await u.signOut(auth);USER=null;lsSet(ACC_KEY,null);ACC={mode:"login",err:"Dla bezpieczeństwa zaloguj się jeszcze raz, a potem od razu kliknij „Usuń konto”."};render();return}throw e}
+    USER=null;lsSet(ACC_KEY,null);ACC=null;toast("Konto usunięte. Postęp na tym urządzeniu został.")}
+  catch(e){accFail("Nie udało się usunąć konta. Sprawdź internet i spróbuj jeszcze raz.")}}
+/* zachęta w fiszkach: od razu po 10. i 20. znanym słowie (suma ze wszystkich zestawów), każda raz */
+function checkNudge(){if(USER||ACC)return;const n=totalKnown(),seen=+(lsGet(NUDGE_KEY)||0);
+  for(const t of [20,10])if(n>=t&&seen<t){lsSet(NUDGE_KEY,String(t));ACC={mode:"nudge",n};fb().catch(()=>{});return}}
 /* widoki */
-const kodChip=()=>!myCode()?`<button class="kchip new" data-a="kodOpen" aria-haspopup="dialog" aria-expanded="${!!KOD}"><span class="kkey">${I("key")}</span><span class="kt"><small>Kod ucznia</small><b>Masz kod? Wpisz go</b></span></button>`:`<button class="kchip" data-a="kodOpen" aria-haspopup="dialog" aria-expanded="${!!KOD}" aria-label="Kod ucznia ${esc(myCode())}"><span class="kkey">${I("key")}</span><span class="kt"><small>Kod ucznia</small><b>${esc(myCode())}</b></span></button>`;
-const kbar=()=>`<div class="kbar">${kodChip()}</div>`;
-const codeBox=(copied,act)=>`<div class="kbox"><span class="kcode">${esc(myCode())}</span><button class="kcopy ${copied?"ok":""}" data-a="${act}" aria-label="${copied?"Skopiowano":"Kopiuj kod"}">${I(copied?"check":"copy")}</button></div>`;
-function kodPanel(){
-  if(KOD.mode==="enter")return `<div class="khead">${myCode()?`<button class="kic" data-a="kodBack" aria-label="Wróć">${I("left")}</button>`:""}<h2 class="t2">Masz już kod?</h2><button class="kic" data-a="kodClose" aria-label="Zamknij">${I("x")}</button></div><p class="kp">Wpisz kod z innego urządzenia. Postęp z obu urządzeń połączy się, nic nie przepadnie.</p><label class="lbl" for="kodin" style="color:var(--ink)">Kod ucznia</label><input id="kodin" class="kin ${KOD.err?"err":""}" value="${esc(KOD.val||"")}" placeholder="D-1226-K7QM9P" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" ${KOD.err?'aria-invalid="true" aria-describedby="koderr"':""}>${KOD.err?`<p class="kerr" id="koderr" role="alert">${esc(KOD.err)}</p>`:`<p class="foot-n" style="margin:0">Kod wygląda tak: D-1226-K7QM9P. Wielkość liter nie ma znaczenia.</p>`}<button class="btn primary" data-a="kodConnect" ${KOD.busy?"disabled":""}>${KOD.busy?"Łączę…":"Połącz postęp"}</button>`;
-  return `<div class="khead"><h2 class="t2">Twój kod ucznia</h2><button class="kic" data-a="kodClose" aria-label="Zamknij">${I("x")}</button></div><p class="kp">Dzięki niemu wrócisz do swoich fiszek i lekcji na innym urządzeniu albo w innej przeglądarce.</p>${codeBox(KOD.copied,"kodCopy")}${KOD.copied?`<p class="kok" role="status">${I("check")}Skopiowano do schowka</p>`:""}<div class="ktip">${I("bulb")}<p>Zapisz kod w notatkach, zrób zrzut ekranu albo wyślij go sobie mailem. Bez kodu nie odzyskasz postępu.</p></div><button class="klink" data-a="kodEnter">Masz już kod z innego urządzenia? Wpisz go</button>`}
-function vKod(){if(!KOD||(D&&S.view==="home"))return"";return `<div class="kov" data-a="kodClose"></div><div class="ksheet" role="dialog" aria-modal="true" aria-label="Kod ucznia"><span class="khandle"></span>${kodPanel()}</div>`}
-const kodPop=()=>KOD&&D?`<div class="kbg" data-a="kodClose"></div><div class="kpop" role="dialog" aria-label="Kod ucznia">${kodPanel()}</div>`:"";
-function saveCard(){if(!myCode()||(codeSaved()&&!KCOPIED))return"";
-  return `<div class="card ksave"><div class="ktop"><span class="kkey big">${I("key")}</span><div><div class="t3">Nie strać postępu, zapisz kod</div><span class="foot-n">Z nim wrócisz do nauki na innym urządzeniu.</span></div></div>${codeBox(KCOPIED,"kodCopyCard")}<div class="kfoot">${KCOPIED?`<span class="kok" role="status">${I("check")}Skopiowano do schowka</span>`:`<button class="klink" data-a="kodSaved">Mam zapisany</button>`}</div></div>`}
+const GLOGO='<svg class="glogo" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 01-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0012 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 010-4.6V6.6h-4a12 12 0 000 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 001.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>';
+const accName=()=>USER?(USER.email||USER.name||"Twoje konto"):"";
+const accChip=()=>USER?`<button class="kchip" data-a="accOpen" aria-haspopup="dialog" aria-expanded="${!!ACC}" aria-label="Twoje konto: ${esc(accName())}"><span class="kkey ini">${esc(accName().charAt(0).toUpperCase())}</span><span class="kt"><small>Twoje konto</small><b>${esc(accName())}</b></span></button>`
+  :`<button class="kchip" data-a="accOpen" aria-haspopup="dialog" aria-expanded="${!!ACC}"><span class="kkey">${I("user")}</span><span class="kt"><small>Zapisz postęp</small><b>Zaloguj się</b></span></button>`;
+const kbar=()=>`<div class="kbar">${accChip()}</div>`;
+const loginBtns=()=>`<div class="kbtns"><button class="btn kbtn" data-a="accGoogle">${GLOGO}Kontynuuj z Google</button><button class="btn kbtn" data-a="accEmail">${I("mail")}Zaloguj się przez e-mail</button></div>`;
+const khead=(title,back)=>`<div class="khead">${back?`<button class="kic" data-a="accMode" data-v="${back}" aria-label="Wróć">${I("left")}</button>`:""}<h2 class="t2">${title}</h2><button class="kic" data-a="accClose" aria-label="Zamknij">${I("x")}</button></div>`;
+const kerr=()=>ACC.err?`<p class="kerr" id="accerr" role="alert">${esc(ACC.err)}</p>`:"";
+const mailIn=()=>`<input id="accin" class="kin mail ${ACC.err?"err":""}" type="email" inputmode="email" value="${esc(ACC.val||"")}" placeholder="imie@gmail.com" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" ${ACC.err?'aria-invalid="true" aria-describedby="accerr"':""}>`;
+const PRIV=`<a href="prywatnosc.html" target="_blank" rel="noopener">politykę prywatności</a>`;
+function accPanel(){const m=ACC.mode,busy=ACC.busy?"disabled":"";
+  if(m==="email")return `${khead("Logowanie przez e-mail","login")}<p class="kp">Wpisz swój e-mail. Wyślemy Ci link do logowania, bez hasła.</p><label class="lbl" for="accin" style="color:var(--ink)">Twój e-mail</label>${mailIn()}${ACC.err?kerr():`<p class="foot-n" style="margin:0">Nie masz jeszcze konta? Założymy je automatycznie.</p>`}<button class="btn primary" data-a="accSend" ${busy}>${ACC.busy?"Wysyłam…":"Wyślij link"}</button>`;
+  if(m==="sent")return `${khead("Sprawdź skrzynkę","email")}<p class="kp">Wysłaliśmy link na adres <b>${esc(ACC.email)}</b>. Kliknij go na tym urządzeniu, a od razu się zalogujesz.</p><div class="ktip">${I("mail")}<p>Nie widzisz maila? Zajrzyj do folderu Spam albo Oferty. Link działa przez godzinę.</p></div>${kerr()}<button class="btn" data-a="accResend" ${busy}>${ACC.busy?"Wysyłam…":"Wyślij ponownie"}</button>`;
+  if(m==="confirm")return `${khead("Potwierdź e-mail")}<p class="kp">Link otworzył się w innej przeglądarce albo na innym urządzeniu. Wpisz e-mail, na który go wysłaliśmy.</p><label class="lbl" for="accin" style="color:var(--ink)">Twój e-mail</label>${mailIn()}${kerr()}<button class="btn primary" data-a="accConfirm" ${busy}>${ACC.busy?"Loguję…":"Zaloguj się"}</button>`;
+  if(m==="account")return `${khead("Twoje konto")}<p class="kp">Zalogowano jako <b>${esc(accName())}</b>. Na innym urządzeniu zaloguj się tym samym kontem.</p><p class="kok">${I("check")}Postęp zapisany na koncie</p>${kerr()}<button class="btn" data-a="accOut" ${busy}>${ACC.busy?"Zapisuję…":"Wyloguj się"}</button><button class="klink" data-a="accMode" data-v="del">Usuń konto</button>`;
+  if(m==="del")return `${khead("Usunąć konto?","account")}<p class="kp">Usuniemy Twoje konto i postęp zapisany na koncie. Tego nie da się cofnąć. Postęp na tym urządzeniu zostanie.</p>${kerr()}<button class="btn danger" data-a="accDel" ${busy}>${ACC.busy?"Usuwam…":"Usuń konto na zawsze"}</button><button class="btn" data-a="accMode" data-v="account">Anuluj</button>`;
+  if(m==="nudge")return `${khead(`Znasz już ${ACC.n} ${plural(ACC.n,"słowo","słowa","słów")}!`)}<p class="kp">Zaloguj się, aby nie stracić postępu. Twoje fiszki będą czekać na każdym urządzeniu.</p>${kerr()}${loginBtns()}<button class="klink center" data-a="accClose">Nie teraz</button>`;
+  return `${khead("Zapisz postęp na koncie")}<p class="kp">Zaloguj się, a fiszki i lekcje poczekają na Ciebie na każdym urządzeniu i w każdej przeglądarce.</p>${kerr()}${loginBtns()}<p class="foot-n kpriv">Logując się, akceptujesz ${PRIV}.</p>`}
+const accLabel=()=>({account:"Twoje konto",del:"Usuń konto",nudge:"Zapisz postęp"}[ACC.mode]||"Logowanie");
+const inPop=()=>D&&S.view==="home"&&!["nudge","confirm"].includes(ACC.mode);
+function vAcc(){if(!ACC||inPop())return"";return `<div class="kov" data-a="accClose"></div><div class="ksheet" role="dialog" aria-modal="true" aria-label="${accLabel()}"><span class="khandle"></span>${accPanel()}</div>`}
+const accPop=()=>ACC&&inPop()?`<div class="kbg" data-a="accClose"></div><div class="kpop" role="dialog" aria-label="${accLabel()}">${accPanel()}</div>`:"";
+function loginCard(){if(USER||NUDGE_OFF)return"";
+  return `<div class="card ksave"><div class="ktop"><span class="kkey big">${I("user")}</span><div><div class="t3">Nie strać postępu, zaloguj się</div><span class="foot-n">Zapiszemy Twoje wyniki na koncie. Bez hasła.</span></div></div>${loginBtns()}<div class="kfoot"><button class="klink" data-a="accLater">Nie teraz</button></div></div>`}
 /* nauka fiszek: runda = przetasowane nieznane słówka (albo wszystkie, gdy wszystkie znane) */
 const shuffleR=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function splitDe(de){const m=de.match(/^(.*?)\s*\((.+)\)\s*$/);return m&&m[1]?{word:m[1],forms:m[2]}:{word:de,forms:""}}
-function startStudy(l,x,ids){KCOPIED=false;const saved=getKnown(l.id,x.id),all=x.cards.map((_,i)=>i),known=new Set(all.filter(i=>saved.has(x.cards[i].de)));
+function startStudy(l,x,ids){const saved=getKnown(l.id,x.id),all=x.cards.map((_,i)=>i),known=new Set(all.filter(i=>saved.has(x.cards[i].de)));
   if(!ids){const todo=all.filter(i=>!known.has(i));ids=todo.length?todo:all}
   S.st={lv:l,set:x,known,all,deck:shuffleR(ids),pos:0,flipped:false,seen:false,rk:0,rt:ids.length,done:false}}
 function saveKnown(st){try{localStorage.setItem(knownKey(st.lv.id,st.set.id),JSON.stringify([...st.known].map(i=>st.set.cards[i].de)))}catch(e){}afterChange()}
@@ -591,9 +651,9 @@ function vStudy(){const st=S.st;if(st.done)return vRoundDone();
   </div></div></div>
   <div class="foot answers"><span class="keys"><kbd>Spacja</kbd> odwróć · <kbd>←</kbd><kbd>→</kbd> odpowiedź · <kbd>S</kbd> wymowa</span><button class="btn" data-a="ans" data-v="0" ${en}>Jeszcze nie</button><button class="btn primary" data-a="ans" data-v="1" ${en}>Umiem</button></div></section>`}
 function vRoundDone(){const st=S.st,missing=st.all.filter(i=>!st.known.has(i)),m=missing.length;
-  return `<section class="screen lesson mid"><header class="lbar" style="padding-bottom:0"><button class="x" data-a="nav" data-v="/slowa/${st.lv.id}" aria-label="Zamknij">${I("x")}</button></header><div class="body"><div class="hero">${I(m?"cards":"rosette")}</div><h1 class="t1 center">${m?"Runda zakończona!":"Umiesz cały zestaw!"}</h1><div class="big center">${st.rk} / ${st.rt}</div><p class="small muted center" style="margin:0">${m?`Do powtórki ${plural(m,"została","zostały","zostało")} ${fiszek(m)}.`:"Umiesz wszystkie słówka z tego zestawu."}</p><div class="acts-col">${m?`<button class="btn primary" data-a="again">Powtórz nieznane (${m})</button>`:""}<button class="btn ${m?"":"primary"}" data-a="allAgain">Wszystkie od nowa</button><button class="btn" data-a="nav" data-v="/slowa/${st.lv.id}">Wróć do zestawów</button></div>${saveCard()||`<div class="card invite"><img src="piotr.jpg" alt="Piotr" width="44" height="44"><div><div class="lbl" style="color:var(--ink)">Chcesz więcej niemieckiego?</div><span class="foot-n">Ciekawostki i wskazówki wrzucam na TikToka.</span></div><a class="tt inv" href="${TIKTOK}" target="_blank" rel="noopener">Obczaj</a></div>`}</div></section>`}
+  return `<section class="screen lesson mid"><header class="lbar" style="padding-bottom:0"><button class="x" data-a="nav" data-v="/slowa/${st.lv.id}" aria-label="Zamknij">${I("x")}</button></header><div class="body"><div class="hero">${I(m?"cards":"rosette")}</div><h1 class="t1 center">${m?"Runda zakończona!":"Umiesz cały zestaw!"}</h1><div class="big center">${st.rk} / ${st.rt}</div><p class="small muted center" style="margin:0">${m?`Do powtórki ${plural(m,"została","zostały","zostało")} ${fiszek(m)}.`:"Umiesz wszystkie słówka z tego zestawu."}</p><div class="acts-col">${m?`<button class="btn primary" data-a="again">Powtórz nieznane (${m})</button>`:""}<button class="btn ${m?"":"primary"}" data-a="allAgain">Wszystkie od nowa</button><button class="btn" data-a="nav" data-v="/slowa/${st.lv.id}">Wróć do zestawów</button></div><div class="card invite"><img src="piotr.jpg" alt="Piotr" width="44" height="44"><div><div class="lbl" style="color:var(--ink)">Chcesz więcej niemieckiego?</div><span class="foot-n">Ciekawostki i wskazówki wrzucam na TikToka.</span></div><a class="tt inv" href="${TIKTOK}" target="_blank" rel="noopener">Obczaj</a></div></div></section>`}
 function flip(){const st=S.st;st.flipped=!st.flipped;st.seen=true;const el=document.getElementById("fc");if(el)el.classList.toggle("flipped",st.flipped);app.querySelectorAll('[data-a="ans"]').forEach(b=>b.disabled=false)}
-function answer(ok){const st=S.st,i=st.deck[st.pos];if(ok){st.known.add(i);st.rk++}else st.known.delete(i);saveKnown(st);
+function answer(ok){const st=S.st,i=st.deck[st.pos];if(ok){st.known.add(i);st.rk++}else st.known.delete(i);saveKnown(st);if(ok)checkNudge();
   st.pos++;st.flipped=false;st.seen=false;if(st.pos>=st.deck.length)st.done=true;render();top()}
 function bindStudySwipe(){const el=document.getElementById("fc");if(!el)return;let sx=null;
   el.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
@@ -626,20 +686,21 @@ function vExercise(){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,ex=les.
   const it=exItems(les,pos.ex)[pos.item];
   return ex.type==="sentence_builder"?vSentence(les,pos,ex,it):vSort(les,pos,ex,it)}
 function vResult(){const les=L(S.lesson).x.lesson,p=prog(les.id),r=p.last;const pass=r.pct>=60;const errs=r.res.filter(e=>!e.ok);
-  return `<section class="screen lesson mid"><header class="lbar" style="padding-bottom:0"><button class="x" data-a="nav" data-v="/sciezka" aria-label="Zamknij">${I("x")}</button></header><div class="body"><div class="hero ${pass?"":"neutral"}">${I(pass?"rosette":"check")}</div><h1 class="t1 center">${pass?"Zaliczone!":"Lekcja ukończona"}</h1><div class="big center">${r.pct}%</div><p class="small muted center" style="margin:0">${r.ok} z ${r.n} odpowiedzi poprawnych${pass?"":". Do zaliczenia potrzeba 60%. Możesz powtórzyć lekcję albo iść dalej."}</p>${errs.length?`<div class="card errs"><div class="t3">Twoje błędy (${errs.length})</div>${errs.map(e=>`<div class="e"><span class="foot-n">${esc(e.q)}</span><strong>${e.a}</strong></div>`).join("")}</div>`:`<div class="card errs"><div class="t3">Bez ani jednego błędu</div><span class="small muted">Wszystkie odpowiedzi poprawne.</span></div>`}${saveCard()}</div><div class="foot"><button class="btn" data-a="begin" data-v="${les.id}">Powtórz lekcję</button><button class="btn primary" data-a="afterResult">Dalej</button></div></section>`}
+  return `<section class="screen lesson mid"><header class="lbar" style="padding-bottom:0"><button class="x" data-a="nav" data-v="/sciezka" aria-label="Zamknij">${I("x")}</button></header><div class="body"><div class="hero ${pass?"":"neutral"}">${I(pass?"rosette":"check")}</div><h1 class="t1 center">${pass?"Zaliczone!":"Lekcja ukończona"}</h1><div class="big center">${r.pct}%</div><p class="small muted center" style="margin:0">${r.ok} z ${r.n} odpowiedzi poprawnych${pass?"":". Do zaliczenia potrzeba 60%. Możesz powtórzyć lekcję albo iść dalej."}</p>${errs.length?`<div class="card errs"><div class="t3">Twoje błędy (${errs.length})</div>${errs.map(e=>`<div class="e"><span class="foot-n">${esc(e.q)}</span><strong>${e.a}</strong></div>`).join("")}</div>`:`<div class="card errs"><div class="t3">Bez ani jednego błędu</div><span class="small muted">Wszystkie odpowiedzi poprawne.</span></div>`}${loginCard()}</div><div class="foot"><button class="btn" data-a="begin" data-v="${les.id}">Powtórz lekcję</button><button class="btn primary" data-a="afterResult">Dalej</button></div></section>`}
 function vTopicDone(){const t=T(S.topic);const nt=TOPICS[TOPICS.indexOf(t)+1];
   const passed=t.lessons.filter(x=>prog(x.lesson.id).status==="pass").length,n=t.lessons.length;
-  return `<section class="screen lesson mid"><div class="body top" style="padding-top:72px"><div class="hero">${I("check")}</div><h1 class="t1 center">Temat ukończony!</h1><p class="muted center" style="margin:0">${esc(t.title)} · ${passed} z ${n} ${plural(n,"lekcji","lekcji","lekcji")} ${passed===1?"zaliczona":"zaliczone"}. ${esc(t.done)}</p>${nt?`<span class="cap" style="margin-top:8px">Następna lekcja w ścieżce</span><button class="card lrow" data-a="start" data-v="${nt.lessons[0].lesson.id}"><span class="num">1</span><div><div class="t3">${esc(nt.lessons[0].short)}</div><div class="foot-n">${esc(nt.title)} · lekcja 1 · ~${nt.lessons[0].min} min</div></div>${I("chev")}</button>`:`<div class="card" style="padding:16px"><div class="t3">To na razie wszystkie tematy</div><p class="small muted" style="margin:4px 0 0">Kolejne tematy pojawią się w ścieżce wkrótce.</p></div>`}${saveCard()}</div><div class="foot">${nt?`<button class="btn" data-a="nav" data-v="/">Wróć do ekranu głównego</button><button class="btn primary" data-a="start" data-v="${nt.lessons[0].lesson.id}">Następna lekcja</button>`:`<button class="btn primary" data-a="nav" data-v="/">Wróć do ekranu głównego</button>`}</div></section>`}
+  return `<section class="screen lesson mid"><div class="body top" style="padding-top:72px"><div class="hero">${I("check")}</div><h1 class="t1 center">Temat ukończony!</h1><p class="muted center" style="margin:0">${esc(t.title)} · ${passed} z ${n} ${plural(n,"lekcji","lekcji","lekcji")} ${passed===1?"zaliczona":"zaliczone"}. ${esc(t.done)}</p>${nt?`<span class="cap" style="margin-top:8px">Następna lekcja w ścieżce</span><button class="card lrow" data-a="start" data-v="${nt.lessons[0].lesson.id}"><span class="num">1</span><div><div class="t3">${esc(nt.lessons[0].short)}</div><div class="foot-n">${esc(nt.title)} · lekcja 1 · ~${nt.lessons[0].min} min</div></div>${I("chev")}</button>`:`<div class="card" style="padding:16px"><div class="t3">To na razie wszystkie tematy</div><p class="small muted" style="margin:4px 0 0">Kolejne tematy pojawią się w ścieżce wkrótce.</p></div>`}</div><div class="foot">${nt?`<button class="btn" data-a="nav" data-v="/">Wróć do ekranu głównego</button><button class="btn primary" data-a="start" data-v="${nt.lessons[0].lesson.id}">Następna lekcja</button>`:`<button class="btn primary" data-a="nav" data-v="/">Wróć do ekranu głównego</button>`}</div></section>`}
 function vModal(){if(!MODAL)return"";const les=L(S.lesson).x.lesson;const cards=MODAL.map(id=>les.theory_cards.find(c=>c.id===id)).filter(Boolean);
   return `<div class="modal" data-a="closeModal"><div class="panel" role="dialog" aria-modal="true" aria-label="Karta z teorii"><div class="body">${cards.map(c=>theoryCard(les,c)).join("")}</div><div class="foot"><button class="btn primary" data-a="closeModal">Wróć do zadania</button></div></div></div>`}
 
 function render(){
   const v={bank:vBank,level:vLevel,study:vStudy,home:vHome,path:vPath,topic:vTopic,start:vStart,theory:vTheory,exIntro:vExIntro,ex:vExercise,result:vResult,topicDone:vTopicDone}[S.view]||vPath;
-  app.innerHTML=v()+vModal()+vKod()+(TOAST?`<div class="toast" role="status">${esc(TOAST)}</div>`:"");
+  app.innerHTML=v()+vModal()+vAcc()+(TOAST?`<div class="toast" role="status">${esc(TOAST)}</div>`:"");
   const a=document.getElementById("act");if(a)a.scrollIntoView({block:"center",behavior:"smooth"});
   const sh=app.querySelector(".sheet");if(sh){const b=app.querySelector(".screen .body");if(b)b.style.paddingBottom=(sh.offsetHeight+16)+"px"}
   bindDrag();bindSwipe();bindStudySwipe();
-  const ki=document.getElementById("kodin");if(ki){ki.focus();const n=ki.value.length;try{ki.setSelectionRange(n,n)}catch(e){}}
+  const ki=document.getElementById("accin");if(ki&&document.activeElement!==ki){ki.focus();const n=ki.value.length;try{ki.setSelectionRange(n,n)}catch(e){}}
+  if(!USER&&app.querySelector('[data-a="accGoogle"]'))fb().catch(()=>{}); /* SDK gotowe zanim uczeń kliknie (okno Google musi otworzyć się od razu) */
 }
 
 /* ---------- przebieg lekcji ---------- */
@@ -689,14 +750,17 @@ const acts={
   reshuffle:()=>{const st=S.st;if(st.pos>=st.deck.length-1)return;const j=st.pos+1+Math.floor(Math.random()*(st.deck.length-st.pos-1));[st.deck[st.pos],st.deck[j]]=[st.deck[j],st.deck[st.pos]];st.flipped=false;st.seen=false},
   again:()=>{const st=S.st;startStudy(st.lv,st.set,st.all.filter(i=>!st.known.has(i)));top()},
   allAgain:()=>{const st=S.st;st.known.clear();saveKnown(st);startStudy(st.lv,st.set,st.all);top()},
-  kodOpen:()=>{KOD=KOD?null:{mode:myCode()?"show":"enter",val:""}},
-  kodClose:()=>{KOD=null},
-  kodEnter:()=>{KOD={mode:"enter",val:""}},
-  kodBack:()=>{KOD={mode:"show"}},
-  kodCopy:()=>{copyCode().then(()=>{lsSet(KOD_SAVED,"1");if(KOD)KOD.copied=true;render()});return false},
-  kodCopyCard:()=>{copyCode().then(()=>{lsSet(KOD_SAVED,"1");KCOPIED=true;render()});return false},
-  kodSaved:()=>{lsSet(KOD_SAVED,"1")},
-  kodConnect:()=>{kodConnect();return false},
+  accOpen:()=>{ACC=ACC?null:{mode:USER?"account":"login"}},
+  accClose:()=>{ACC=null},
+  accMode:v=>{ACC={mode:v,val:v==="email"?(lsGet(EMAIL_KEY)||""):"",email:ACC&&ACC.email}},
+  accEmail:()=>{ACC={mode:"email",val:lsGet(EMAIL_KEY)||""}},
+  accGoogle:()=>{signGoogle();return false},
+  accSend:()=>{sendLink(false);return false},
+  accResend:()=>{sendLink(true);return false},
+  accConfirm:()=>{confirmLink();return false},
+  accOut:()=>{signOutNow();return false},
+  accDel:()=>{deleteNow();return false},
+  accLater:()=>{NUDGE_OFF=true},
   afterResult:()=>{const {t,i}=L(S.lesson),nx=t.lessons[i+1];if(nx)go("/lekcja/"+nx.lesson.id);else go("/temat/"+t.id+"/ukonczony")}
 };
 function answerSort(a){const les=L(S.lesson).x.lesson,pos=prog(les.id).pos,it=exItems(les,pos.ex)[pos.item];const ok=a===it.answer;
@@ -722,7 +786,7 @@ document.addEventListener("keydown",e=>{
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   if(e.key==="Escape"&&MODAL){MODAL=null;render();return}
   if(MODAL)return;
-  if(KOD){if(e.key==="Escape"){KOD=null;render()}else if(e.key==="Enter"&&e.target.id==="kodin"){e.preventDefault();kodConnect()}return}
+  if(ACC){if(e.key==="Escape"){ACC=null;render()}else if(e.key==="Enter"&&e.target.id==="accin"){e.preventDefault();ACC.mode==="confirm"?confirmLink():sendLink(false)}return}
   if(S.view==="study"&&S.st&&!S.st.done){const k=e.key,ae=document.activeElement;
     if(k===" "||k==="Enter"){if(ae&&ae.closest&&ae.closest("button,a")&&ae.id!=="fc")return;e.preventDefault();flip();return}
     if(S.st.flipped&&k==="ArrowLeft"){answer(false);return}
@@ -738,7 +802,7 @@ document.addEventListener("keydown",e=>{
   if(e.key==="Enter"){const ae=document.activeElement;if(ae&&ae!==document.body&&ae.closest("button,a"))return;
     const b=app.querySelector(".sheet .btn.primary")||app.querySelector(".foot .btn.primary:not(:disabled)");if(b){e.preventDefault();b.click()}}
 });
-app.addEventListener("input",e=>{if(e.target.id==="kodin"&&KOD)KOD.val=e.target.value});
+app.addEventListener("input",e=>{if(e.target.id==="accin"&&ACC){ACC.val=e.target.value;if(ACC.err){ACC.err=null;e.target.classList.remove("err")}}});
 window.addEventListener("hashchange",route);
 mq.addEventListener("change",route);
 route();
